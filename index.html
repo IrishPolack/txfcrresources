@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legislative Tracker | TXFCR</title>
+<style>
+/* STANDALONE PAGE ONLY: remove this line if pasted into a Squarespace Code Block */
+html,body{margin:0;background:#fff}
+/* 1. BRAND VARIABLES (colors, fonts, adjustable sizes) */
+#tfcr-app{--tfcr-navy:#09264D;--tfcr-crimson:#C8102E;--tfcr-crimson-hover:#A50D26;--tfcr-gray:#F3F5F8;--tfcr-border:#D5DAE1;--tfcr-muted:#707070;--tfcr-text:#20252B;--tfcr-navy-text:#E1E7EF;
+--tfcr-heading-font:var(--heading-font-font-family,"orpheus-pro",Georgia,serif);
+--tfcr-body-font:var(--body-font-font-family,"Helvetica Neue",Helvetica,Arial,sans-serif);
+--tfcr-hero-pad:40px 30px;--tfcr-main-pad:50px 35px;--tfcr-max-width:960px;--tfcr-hero-size:clamp(34px,5vw,58px)}
+#tfcr-app{background:#fff;color:var(--tfcr-text);font:16px/1.7 var(--tfcr-body-font)}
+#tfcr-app *{box-sizing:border-box;border-radius:0}
+#tfcr-app [hidden]{display:none!important}
+/* 2. TYPOGRAPHY */
+#tfcr-app h1,#tfcr-app h2{font-family:var(--tfcr-heading-font);font-weight:400;line-height:1.2;margin:0}
+.tfcr-eyebrow{font:600 11px/1.4 var(--tfcr-body-font);letter-spacing:2.5px;text-transform:uppercase;color:var(--tfcr-crimson);margin:0 0 14px}
+.tfcr-meta{color:var(--tfcr-muted);font-size:14px;line-height:1.5}
+.tfcr-err{color:var(--tfcr-crimson)}
+/* 3. HEADER (hero) */
+.tfcr-hero{background:var(--tfcr-navy);color:#fff;text-align:center;padding:var(--tfcr-hero-pad)}
+.tfcr-hero .tfcr-eyebrow{color:#fff}
+.tfcr-hero h1{font-size:var(--tfcr-hero-size);color:#fff}
+.tfcr-rule{width:60px;height:3px;background:var(--tfcr-crimson);margin:24px auto}
+.tfcr-lead{color:var(--tfcr-navy-text);max-width:640px;margin:0 auto;font-size:16px}
+.tfcr-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.tfcr-nav a{color:#fff;text-decoration:none;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:12px 16px;border:1px solid rgba(255,255,255,.35);transition:.25s ease}
+.tfcr-nav a:hover{border-color:#fff}
+.tfcr-nav a[aria-current="page"]{border-color:var(--tfcr-crimson);border-bottom-width:3px}
+/* 4. MAIN CONTENT */
+.tfcr-main{max-width:var(--tfcr-max-width);margin:0 auto;padding:var(--tfcr-main-pad)}
+.tfcr-main h2{font-size:24px;color:var(--tfcr-navy);margin:36px 0 14px}
+/* 5. BUTTONS */
+.tfcr-btn{display:inline-block;background:transparent;color:var(--tfcr-navy);border:1px solid var(--tfcr-navy);padding:15px 24px;font:600 11px/1.2 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.25s ease}
+.tfcr-btn:hover,.tfcr-btn[aria-pressed="true"]{background:var(--tfcr-navy);color:#fff}
+.tfcr-btn.tfcr-primary{background:var(--tfcr-crimson);border-color:var(--tfcr-crimson);color:#fff}
+.tfcr-btn.tfcr-primary:hover{background:var(--tfcr-crimson-hover);border-color:var(--tfcr-crimson-hover);transform:translateY(-2px)}
+.tfcr-btn:disabled{opacity:.5;cursor:default;transform:none}
+#tfcr-app a:focus-visible,#tfcr-app button:focus-visible{outline:2px solid var(--tfcr-navy);outline-offset:2px}
+/* 6. COMPONENTS: fields, cards, tags */
+.tfcr-form{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.tfcr-full{grid-column:1/-1}
+.tfcr-bar{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:28px}
+.tfcr-grow{flex:1;min-width:220px}
+.tfcr-label,.tfcr-field label{display:block;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;color:var(--tfcr-navy);margin-bottom:8px}
+#tfcr-app input,#tfcr-app select,#tfcr-app textarea{width:100%;background:#fff;color:var(--tfcr-text);font:16px/1.4 var(--tfcr-body-font);padding:15px 16px;border:1px solid var(--tfcr-border)}
+#tfcr-app textarea{min-height:220px;line-height:1.6}
+#tfcr-app input:focus,#tfcr-app select:focus,#tfcr-app textarea:focus{border-color:var(--tfcr-navy);outline:2px solid var(--tfcr-navy);outline-offset:0}
+.tfcr-card{background:#fff;border:1px solid var(--tfcr-border);padding:20px 25px;margin-bottom:14px}
+.tfcr-card.tfcr-accent{border-left:4px solid var(--tfcr-crimson)}
+.tfcr-top{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.tfcr-tag{display:inline-block;background:var(--tfcr-navy);color:#fff;font:600 10px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:6px 9px}
+.tfcr-flag{color:var(--tfcr-crimson);font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase}
+.tfcr-id{font-weight:600;color:var(--tfcr-navy);text-decoration:none;letter-spacing:.5px}
+.tfcr-id:hover{text-decoration:underline;text-decoration-color:var(--tfcr-crimson)}
+.tfcr-title{font-family:var(--tfcr-heading-font);font-size:20px;line-height:1.3;color:var(--tfcr-navy);margin:10px 0 6px}
+.tfcr-name{font-family:var(--tfcr-heading-font);font-size:20px;color:var(--tfcr-navy)}
+.tfcr-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+/* 7. FOOTER */
+.tfcr-footer{background:var(--tfcr-navy);color:#fff;text-align:center;font:10px/1.6 var(--tfcr-body-font);letter-spacing:2px;text-transform:uppercase;padding:24px 20px}
+/* 8. MOBILE (767px) */
+@media(max-width:767px){
+#tfcr-app{--tfcr-hero-pad:32px 20px;--tfcr-main-pad:25px 20px}
+.tfcr-form{grid-template-columns:1fr}
+.tfcr-btn.tfcr-primary,.tfcr-bar .tfcr-btn{width:100%;text-align:center}
+.tfcr-card{padding:18px 16px}}
+@media(prefers-reduced-motion:reduce){#tfcr-app *{transition:none!important}.tfcr-btn.tfcr-primary:hover{transform:none}}
+
+</style>
+</head>
+<body>
+<!-- 9. HTML STRUCTURE -->
+<div id="tfcr-app">
+<header class="tfcr-hero">
+  <p class="tfcr-eyebrow">Legislative Tracker</p>
+  <h1>Texas &amp; Federal Legislation</h1>
+  <div class="tfcr-rule"></div>
+  <p class="tfcr-lead">Recent bill activity in the Texas Legislature and the U.S. Congress, updated automatically.</p>
+  <nav class="tfcr-nav" aria-label="Tools"><a href="index.html" aria-current="page">Legislative Tracker</a><a href="contact.html">Contact Your Representatives</a></nav>
+</header>
+<main class="tfcr-main">
+  <div class="tfcr-bar">
+    <div class="tfcr-field tfcr-grow"><label for="tfcr-q">Search</label><input id="tfcr-q" type="search" placeholder="Bill number, title, or action"></div>
+    <div class="tfcr-field"><label for="tfcr-j">Jurisdiction</label><select id="tfcr-j"><option value="">All</option><option value="TX">Texas</option><option value="US">Federal</option></select></div>
+    <button class="tfcr-btn" id="tfcr-w" type="button" aria-pressed="false">Watchlist only</button>
+  </div>
+  <p class="tfcr-meta" id="tfcr-meta" aria-live="polite">Loading…</p>
+  <div id="tfcr-list"></div>
+</main>
+<footer class="tfcr-footer">Texas Federation of College Republicans</footer>
+</div>
+<!-- 10. JAVASCRIPT FUNCTIONALITY -->
+<script>
+(function(){
+if(window.__tfcrTrackerInit)return;window.__tfcrTrackerInit=1;
+const DATA_URL="data/bills.json", POLL_MS=300000;
+const root=document.getElementById("tfcr-app"), $=id=>root.querySelector("#tfcr-"+id);
+let bills=[], onlyWatch=false;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
+function render(){
+  const q=$("q").value.toLowerCase(), j=$("j").value;
+  const rows=bills.filter(b=>(!j||b.jur===j)&&(!onlyWatch||b.watch)&&
+    (b.id+" "+b.title+" "+b.status).toLowerCase().includes(q))
+    .sort((a,b)=>(b.watch-a.watch)||String(b.date).localeCompare(a.date));
+  $("list").innerHTML=rows.map(b=>`<article class="tfcr-card ${b.watch?"tfcr-accent":""}">
+    <div class="tfcr-top"><span class="tfcr-tag">${b.jur==="TX"?"Texas":"Federal"}</span>
+    <a class="tfcr-id" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${esc(b.id)}</a>
+    ${b.watch?'<span class="tfcr-flag">Watchlist</span>':""}
+    <span class="tfcr-meta">${esc(b.date)}</span></div>
+    <p class="tfcr-title">${esc(b.title)}</p><div class="tfcr-meta">Latest action: ${esc(b.status)}</div></article>`).join("")
+    ||'<p class="tfcr-meta">No matching bills.</p>';
+}
+async function load(){
+  try{
+    const r=await fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    bills=d.bills||[];
+    $("meta").textContent="Last updated "+new Date(d.updated).toLocaleString()+". Refreshes automatically.";
+    render();
+  }catch(e){$("meta").textContent="Couldn't load data. Retrying automatically…";}
+}
+["q","j"].forEach(id=>$(id).addEventListener("input",render));
+$("w").addEventListener("click",()=>{onlyWatch=!onlyWatch;$("w").setAttribute("aria-pressed",onlyWatch);render();});
+load();setInterval(load,POLL_MS);
+})();
+</script>
+</body>
+</html>
