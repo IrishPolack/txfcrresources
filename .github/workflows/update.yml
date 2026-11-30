@@ -1,12 +1,14 @@
-name: Update legislative data
+name: Update data
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "7 * * * *"      # every hour: bills
+    - cron: "23 9 * * *"     # once a day: roster
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
-  update:
+  bills:
+    if: github.event.schedule != '23 9 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,3 +21,17 @@ jobs:
           git config user.email "tracker-bot@users.noreply.github.com"
           git add data/bills.json
           git diff --cached --quiet || (git commit -m "Update bills" && git pull --rebase && git push)
+  roster:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml
+      - run: python update_roster.py
+        env:
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+      - run: |
+          git config user.name "tracker-bot"
+          git config user.email "tracker-bot@users.noreply.github.com"
+          git add data/roster.json
+          git diff --cached --quiet || (git commit -m "Update roster" && git pull --rebase && git push)
