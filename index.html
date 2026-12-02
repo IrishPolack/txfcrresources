@@ -69,12 +69,22 @@ html,body{margin:0;background:#fff}
 .tfcr-card{padding:18px 16px}}
 @media(prefers-reduced-motion:reduce){#tfcr-app *{transition:none!important}.tfcr-btn.tfcr-primary:hover{transform:none}}
 
+/* MANUAL DISTRICT PICKER */
+#tfcr-app summary{cursor:pointer;font:600 11px/1.4 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;color:var(--tfcr-navy)}
+#tfcr-app details[open] summary{margin-bottom:14px}
+#tfcr-app details a{color:var(--tfcr-navy)}
 /* TABS (combined page) */
 .tfcr-nav button{background:transparent;color:#fff;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:12px 16px;border:1px solid rgba(255,255,255,.35);cursor:pointer;transition:.25s ease}
 .tfcr-nav button:hover{border-color:#fff}
 .tfcr-nav button[aria-selected="true"]{border-color:var(--tfcr-crimson);border-bottom-width:3px}
 #tfcr-app a:focus-visible,#tfcr-app button:focus-visible{outline:2px solid var(--tfcr-navy);outline-offset:2px}
 .tfcr-nav button:focus-visible{outline-color:#fff}
+/* LAYOUT: fill the iframe height and pin the footer to the bottom of the visible area */
+html{height:100%}
+body{min-height:100%}
+#tfcr-app{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+.tfcr-main{flex:1 0 auto;width:100%}
+.tfcr-footer{position:sticky;bottom:0;z-index:5;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -107,6 +117,16 @@ html,body{margin:0;background:#fff}
     <div class="tfcr-full"><button class="tfcr-btn tfcr-primary" id="tfcr-go" type="submit">Find my representatives</button></div>
   </form>
   <p id="tfcr-msg" class="tfcr-meta" aria-live="polite"></p>
+  <details id="tfcr-manual" class="tfcr-card">
+    <summary>Can't use address lookup? Choose your districts manually</summary>
+    <p class="tfcr-meta">Find your district numbers with the Texas Legislature's <a href="https://wrm.capitol.texas.gov/home" target="_blank" rel="noopener">Who Represents Me?</a> tool, then select them here. Fill in your name and email above first.</p>
+    <div class="tfcr-form">
+      <div class="tfcr-field"><label for="tfcr-d-cd">U.S. House district</label><select id="tfcr-d-cd"></select></div>
+      <div class="tfcr-field"><label for="tfcr-d-su">Texas Senate district</label><select id="tfcr-d-su"></select></div>
+      <div class="tfcr-field"><label for="tfcr-d-sl">Texas House district</label><select id="tfcr-d-sl"></select></div>
+      <div class="tfcr-full"><button class="tfcr-btn" id="tfcr-d-go" type="button">Use these districts</button></div>
+    </div>
+  </details>
   <div id="tfcr-out" hidden>
     <h2>Your letter</h2>
     <label class="tfcr-label" for="tfcr-letter">Edit as you like, and replace anything in [brackets]</label>
@@ -183,6 +203,13 @@ function geocode(street,zip){
 }
 const pick=(g,re)=>{const k=Object.keys(g).find(k=>re.test(k));return k&&g[k][0]?parseInt(g[k][0].BASENAME,10):null};
 
+function build(cd,su,sl){
+    reps=[
+      ...roster.federal.filter(p=>p.title==="Senator"||p.district===cd).map(p=>({...p,label:p.title==="Senator"?"U.S. Senator":`U.S. Representative, TX-${p.district}`,sal:p.title})),
+      ...roster.texas.filter(p=>(p.chamber==="upper"&&p.district===su)||(p.chamber==="lower"&&p.district===sl))
+        .map(p=>({...p,label:p.chamber==="upper"?`Texas Senator, District ${p.district}`:`Texas Representative, District ${p.district}`,sal:p.chamber==="upper"?"Senator":"Representative"}))
+    ];
+}
 $("f").addEventListener("submit",async e=>{
   e.preventDefault(); $("out").hidden=true; $("msg").textContent="Looking up your districts…"; $("go").disabled=true;
   try{
@@ -194,17 +221,14 @@ $("f").addEventListener("submit",async e=>{
     if(st!=="48")throw new Error("notx");
     const cd=pick(g,/Congressional/i), su=pick(g,/Upper/i), sl=pick(g,/Lower/i);
     who={name:$("name").value.trim(),email:$("email").value.trim(),addr:m.matchedAddress};
-    reps=[
-      ...roster.federal.filter(p=>p.title==="Senator"||p.district===cd).map(p=>({...p,label:p.title==="Senator"?"U.S. Senator":`U.S. Representative, TX-${p.district}`,sal:p.title})),
-      ...roster.texas.filter(p=>(p.chamber==="upper"&&p.district===su)||(p.chamber==="lower"&&p.district===sl))
-        .map(p=>({...p,label:p.chamber==="upper"?`Texas Senator, District ${p.district}`:`Texas Representative, District ${p.district}`,sal:p.chamber==="upper"?"Senator":"Representative"}))
-    ];
+    build(cd,su,sl);
     $("msg").textContent="Matched address: "+m.matchedAddress;
     render();
   }catch(err){
     $("msg").innerHTML='<span class="tfcr-err">'+({nomatch:"We couldn't match that address. Check the street and ZIP and try again.",
       notx:"That address isn't in Texas. This tool covers Texas districts only.",
-      timeout:"The lookup timed out. Please try again.",network:"The lookup service couldn't be reached. Please try again."}[err.message]||"Something went wrong. Please try again.")+"</span>";
+      timeout:"The lookup timed out. Choose your districts manually below.",network:"The address lookup service couldn't be reached. Choose your districts manually below."}[err.message]||"Something went wrong. Please try again.")+"</span>";
+    $("manual").open=true;
   }
   $("go").disabled=false;
 });
@@ -237,6 +261,15 @@ $("reps").addEventListener("click",async e=>{
     try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
     b.textContent="Copied!";setTimeout(()=>b.textContent="Copy letter",1500);
   }
+});
+const fill=(id,n)=>{$(id).innerHTML='<option value="">Select…</option>'+Array.from({length:n},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join("")};
+fill("d-cd",38);fill("d-su",31);fill("d-sl",150);
+$("d-go").addEventListener("click",()=>{
+  if(!roster||!$("name").reportValidity()||!$("email").reportValidity())return;
+  const cd=+$("d-cd").value,su=+$("d-su").value,sl=+$("d-sl").value;
+  if(!cd||!su||!sl){$("msg").innerHTML='<span class="tfcr-err">Please select all three districts.</span>';return}
+  who={name:$("name").value.trim(),email:$("email").value.trim(),addr:[$("street").value.trim(),$("zip").value.trim()].filter(Boolean).join(" ")||"Texas"};
+  build(cd,su,sl);$("msg").textContent="Using the districts you selected.";render();
 });
 function applyNote(){const L=$("letter");L.value=L.value.replace(/^Regarding [^\n]*\n\n/,"");if(note)L.value="Regarding "+note+"\n\n"+L.value}
 root.addEventListener("tfcr:bill",e=>{note=e.detail.id+": "+e.detail.title;applyNote();
