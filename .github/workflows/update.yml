@@ -29,7 +29,7 @@ jobs:
 
   roster:
     needs: hearings
-    if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *') }}
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -53,7 +53,7 @@ jobs:
 
   hearings:
     needs: bills
-    if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 */6 * * *') }}
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 */6 * * *') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
