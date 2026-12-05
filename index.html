@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legislative Action Center | TXFCR</title>
+<style>
+/* STANDALONE PAGE ONLY: remove this line if pasted into a Squarespace Code Block */
+html,body{margin:0;background:#fff}
+/* 1. BRAND VARIABLES (colors, fonts, adjustable sizes) */
+#tfcr-app{--tfcr-navy:#09264D;--tfcr-crimson:#C8102E;--tfcr-crimson-hover:#A50D26;--tfcr-gray:#F3F5F8;--tfcr-border:#D5DAE1;--tfcr-muted:#707070;--tfcr-text:#20252B;--tfcr-navy-text:#E1E7EF;
+--tfcr-heading-font:var(--heading-font-font-family,"orpheus-pro",Georgia,serif);
+--tfcr-body-font:var(--body-font-font-family,"Helvetica Neue",Helvetica,Arial,sans-serif);
+--tfcr-hero-pad:40px 30px;--tfcr-main-pad:50px 35px;--tfcr-max-width:960px;--tfcr-hero-size:clamp(34px,5vw,58px)}
+#tfcr-app{background:#fff;color:var(--tfcr-text);font:16px/1.7 var(--tfcr-body-font)}
+#tfcr-app *{box-sizing:border-box;border-radius:0}
+#tfcr-app [hidden]{display:none!important}
+/* 2. TYPOGRAPHY */
+#tfcr-app h1,#tfcr-app h2{font-family:var(--tfcr-heading-font);font-weight:400;line-height:1.2;margin:0}
+.tfcr-eyebrow{font:600 11px/1.4 var(--tfcr-body-font);letter-spacing:2.5px;text-transform:uppercase;color:var(--tfcr-crimson);margin:0 0 14px}
+.tfcr-meta{color:var(--tfcr-muted);font-size:14px;line-height:1.5}
+.tfcr-err{color:var(--tfcr-crimson)}
+/* 3. HEADER (hero) */
+.tfcr-hero{background:var(--tfcr-navy);color:#fff;text-align:center;padding:var(--tfcr-hero-pad)}
+.tfcr-hero .tfcr-eyebrow{color:#fff}
+.tfcr-hero h1{font-size:var(--tfcr-hero-size);color:#fff}
+.tfcr-rule{width:60px;height:3px;background:var(--tfcr-crimson);margin:24px auto}
+.tfcr-lead{color:var(--tfcr-navy-text);max-width:640px;margin:0 auto;font-size:16px}
+.tfcr-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.tfcr-nav a{color:#fff;text-decoration:none;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:12px 16px;border:1px solid rgba(255,255,255,.35);transition:.25s ease}
+.tfcr-nav a:hover{border-color:#fff}
+.tfcr-nav a[aria-current="page"]{border-color:var(--tfcr-crimson);border-bottom-width:3px}
+/* 4. MAIN CONTENT */
+.tfcr-main{max-width:var(--tfcr-max-width);margin:0 auto;padding:var(--tfcr-main-pad)}
+.tfcr-main h2{font-size:24px;color:var(--tfcr-navy);margin:36px 0 14px}
+/* 5. BUTTONS */
+.tfcr-btn{display:inline-block;background:transparent;color:var(--tfcr-navy);border:1px solid var(--tfcr-navy);padding:15px 24px;font:600 11px/1.2 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.25s ease}
+.tfcr-btn:hover,.tfcr-btn[aria-pressed="true"]{background:var(--tfcr-navy);color:#fff}
+.tfcr-btn.tfcr-primary{background:var(--tfcr-crimson);border-color:var(--tfcr-crimson);color:#fff}
+.tfcr-btn.tfcr-primary:hover{background:var(--tfcr-crimson-hover);border-color:var(--tfcr-crimson-hover);transform:translateY(-2px)}
+.tfcr-btn:disabled{opacity:.5;cursor:default;transform:none}
+#tfcr-app a:focus-visible,#tfcr-app button:focus-visible{outline:2px solid var(--tfcr-navy);outline-offset:2px}
+/* 6. COMPONENTS: fields, cards, tags */
+.tfcr-form{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.tfcr-full{grid-column:1/-1}
+.tfcr-bar{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:28px}
+.tfcr-grow{flex:1;min-width:220px}
+.tfcr-label,.tfcr-field label{display:block;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;color:var(--tfcr-navy);margin-bottom:8px}
+#tfcr-app input,#tfcr-app select,#tfcr-app textarea{width:100%;background:#fff;color:var(--tfcr-text);font:16px/1.4 var(--tfcr-body-font);padding:15px 16px;border:1px solid var(--tfcr-border)}
+#tfcr-app textarea{min-height:220px;line-height:1.6}
+#tfcr-app input:focus,#tfcr-app select:focus,#tfcr-app textarea:focus{border-color:var(--tfcr-navy);outline:2px solid var(--tfcr-navy);outline-offset:0}
+.tfcr-card{background:#fff;border:1px solid var(--tfcr-border);padding:20px 25px;margin-bottom:14px}
+.tfcr-card.tfcr-accent{border-left:4px solid var(--tfcr-crimson)}
+.tfcr-top{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.tfcr-tag{display:inline-block;background:var(--tfcr-navy);color:#fff;font:600 10px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:6px 9px}
+.tfcr-flag{color:var(--tfcr-crimson);font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase}
+.tfcr-id{font-weight:600;color:var(--tfcr-navy);text-decoration:none;letter-spacing:.5px}
+.tfcr-id:hover{text-decoration:underline;text-decoration-color:var(--tfcr-crimson)}
+.tfcr-title{font-family:var(--tfcr-heading-font);font-size:20px;line-height:1.3;color:var(--tfcr-navy);margin:10px 0 6px}
+.tfcr-name{font-family:var(--tfcr-heading-font);font-size:20px;color:var(--tfcr-navy)}
+.tfcr-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+/* 7. FOOTER */
+.tfcr-footer{background:var(--tfcr-navy);color:#fff;text-align:center;font:10px/1.6 var(--tfcr-body-font);letter-spacing:2px;text-transform:uppercase;padding:24px 20px}
+/* 8. MOBILE (767px) */
+@media(max-width:767px){
+#tfcr-app{--tfcr-hero-pad:32px 20px;--tfcr-main-pad:25px 20px}
+.tfcr-form{grid-template-columns:1fr}
+.tfcr-btn.tfcr-primary,.tfcr-bar .tfcr-btn{width:100%;text-align:center}
+.tfcr-card{padding:18px 16px}}
+@media(prefers-reduced-motion:reduce){#tfcr-app *{transition:none!important}.tfcr-btn.tfcr-primary:hover{transform:none}}
+
+/* MANUAL DISTRICT PICKER */
+#tfcr-app summary{cursor:pointer;font:600 11px/1.4 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;color:var(--tfcr-navy)}
+#tfcr-app details[open] summary{margin-bottom:14px}
+#tfcr-app details a{color:var(--tfcr-navy)}
+/* TABS (combined page) */
+.tfcr-nav button{background:transparent;color:#fff;font:600 11px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:12px 16px;border:1px solid rgba(255,255,255,.35);cursor:pointer;transition:.25s ease}
+.tfcr-nav button:hover{border-color:#fff}
+.tfcr-nav button[aria-selected="true"]{border-color:var(--tfcr-crimson);border-bottom-width:3px}
+#tfcr-app a:focus-visible,#tfcr-app button:focus-visible{outline:2px solid var(--tfcr-navy);outline-offset:2px}
+.tfcr-nav button:focus-visible{outline-color:#fff}
+/* LAYOUT: fill the iframe height and pin the footer to the bottom of the visible area */
+html{height:100%}
+body{min-height:100%}
+#tfcr-app{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+.tfcr-main{flex:1 0 auto;width:100%}
+.tfcr-footer{position:sticky;bottom:0;z-index:5;flex-shrink:0}
+/* HUB: scorecard + testimony */
+.tfcr-vote{display:inline-block;min-width:78px;text-align:center;font:600 10px/1 var(--tfcr-body-font);letter-spacing:1.5px;text-transform:uppercase;padding:6px 9px;border:1px solid var(--tfcr-navy);color:var(--tfcr-navy)}
+.tfcr-vote.tfcr-for{background:var(--tfcr-navy);color:#fff}
+.tfcr-vote.tfcr-ag{background:var(--tfcr-crimson);border-color:var(--tfcr-crimson);color:#fff}
+.tfcr-ul{margin:0 0 10px;padding-left:20px}
+.tfcr-ul li{margin:4px 0}
+.tfcr-ul a{color:var(--tfcr-navy)}
+</style>
+</head>
+<body>
+<!-- 9. HTML STRUCTURE -->
+<div id="tfcr-app">
+<header class="tfcr-hero">
+  <p class="tfcr-eyebrow">Legislative Action Center</p>
+  <h1>Track Legislation. Take Action.</h1>
+  <div class="tfcr-rule"></div>
+  <p class="tfcr-lead">Follow bills, review legislators&rsquo; records, find hearings where you can testify, and contact your representatives, in the Texas Legislature and the U.S. Congress.</p>
+  <div class="tfcr-nav" role="tablist" aria-label="Tools"><button type="button" role="tab" data-tab="tracker" aria-selected="true">Legislative Tracker</button><button type="button" role="tab" data-tab="scorecard" aria-selected="false">Legislative Scorecard</button><button type="button" role="tab" data-tab="testimony" aria-selected="false">Public Testimony</button><button type="button" role="tab" data-tab="contact" aria-selected="false">Contact Your Representatives</button></div>
+</header>
+<main class="tfcr-main" id="tfcr-panel-tracker" role="tabpanel">
+  <div class="tfcr-bar">
+    <div class="tfcr-field tfcr-grow"><label for="tfcr-q">Search</label><input id="tfcr-q" type="search" placeholder="Bill number, title, or action"></div>
+    <div class="tfcr-field"><label for="tfcr-j">Jurisdiction</label><select id="tfcr-j"><option value="">All</option><option value="TX">Texas</option><option value="US">Federal</option></select></div>
+    <button class="tfcr-btn" id="tfcr-w" type="button" aria-pressed="false">Watchlist only</button>
+  </div>
+  <p class="tfcr-meta" id="tfcr-meta" aria-live="polite">Loading…</p>
+  <div id="tfcr-list"></div>
+</main>
+<main class="tfcr-main" id="tfcr-panel-contact" role="tabpanel" hidden>
+<p class="tfcr-meta">Enter your Texas address to find your U.S. and Texas legislators, then send them a letter from your own email. Nothing you enter is stored. Your address is sent to the U.S. Census Bureau's geocoder only to find your districts.</p>
+
+  <form id="tfcr-f" class="tfcr-form">
+    <div class="tfcr-field"><label for="tfcr-name">Full name</label><input id="tfcr-name" required autocomplete="name"></div>
+    <div class="tfcr-field"><label for="tfcr-email">Email</label><input id="tfcr-email" type="email" required autocomplete="email"></div>
+    <div class="tfcr-field tfcr-full"><label for="tfcr-street">Street address</label><input id="tfcr-street" placeholder="e.g. 400 Bizzell St" required autocomplete="address-line1"></div>
+    <div class="tfcr-field"><label for="tfcr-zip">ZIP code</label><input id="tfcr-zip" required pattern="[0-9]{5}" maxlength="5" inputmode="numeric" autocomplete="postal-code"></div>
+    <div class="tfcr-full"><button class="tfcr-btn tfcr-primary" id="tfcr-go" type="submit">Find my representatives</button></div>
+  </form>
+  <p id="tfcr-msg" class="tfcr-meta" aria-live="polite"></p>
+  <details id="tfcr-manual" class="tfcr-card">
+    <summary>Can't use address lookup? Choose your districts manually</summary>
+    <p class="tfcr-meta">Find your district numbers with the Texas Legislature's <a href="https://wrm.capitol.texas.gov/home" target="_blank" rel="noopener">Who Represents Me?</a> tool, then select them here. Fill in your name and email above first.</p>
+    <div class="tfcr-form">
+      <div class="tfcr-field"><label for="tfcr-d-cd">U.S. House district</label><select id="tfcr-d-cd"></select></div>
+      <div class="tfcr-field"><label for="tfcr-d-su">Texas Senate district</label><select id="tfcr-d-su"></select></div>
+      <div class="tfcr-field"><label for="tfcr-d-sl">Texas House district</label><select id="tfcr-d-sl"></select></div>
+      <div class="tfcr-full"><button class="tfcr-btn" id="tfcr-d-go" type="button">Use these districts</button></div>
+    </div>
+  </details>
+  <div id="tfcr-out" hidden>
+    <h2>Your letter</h2>
+    <label class="tfcr-label" for="tfcr-letter">Edit as you like, and replace anything in [brackets]</label>
+    <textarea id="tfcr-letter"></textarea>
+    <h2>Send to</h2>
+    <div id="tfcr-reps"></div>
+    <p class="tfcr-meta">Congressional offices mostly use web forms instead of email: use Copy letter, then paste it into the form. Letters sent through this tool come from you, so please keep them respectful.</p>
+  </div>
+</main>
+<main class="tfcr-main" id="tfcr-panel-scorecard" role="tabpanel" hidden>
+<p class="tfcr-meta">Look up a legislator&rsquo;s committees, sponsored bills, and recorded votes. Federal data comes from Congress.gov, the House Clerk, and Senate.gov; Texas data comes from Open States. Records are shown as published, without ratings.</p>
+<div class="tfcr-bar"><div class="tfcr-field tfcr-grow"><label for="tfcr-sc-q">Find a legislator</label><input id="tfcr-sc-q" type="search" placeholder="Name or district"></div>
+<div class="tfcr-field"><label for="tfcr-sc-j">Jurisdiction</label><select id="tfcr-sc-j"><option value="">All</option><option value="TX">Texas</option><option value="US">Federal</option></select></div></div>
+<p class="tfcr-meta" id="tfcr-sc-meta" aria-live="polite">Loading&hellip;</p>
+<div id="tfcr-sc-detail" hidden></div><div id="tfcr-sc-list"></div>
+</main>
+<main class="tfcr-main" id="tfcr-panel-testimony" role="tabpanel" hidden>
+<p class="tfcr-meta">Upcoming committee hearings and the official ways to testify or submit written comments. Always confirm details in the official hearing notice, since schedules and procedures change.</p>
+<details class="tfcr-card"><summary>How to testify or submit comments</summary>
+<ul class="tfcr-ul">
+<li><strong>Texas House:</strong> use <a href="https://house.texas.gov/committees/witness-registration" target="_blank" rel="noopener">House Witness Registration</a> to register a position or to testify. Hearing notices may also link to a public comment page. Contact the committee clerk with questions.</li>
+<li><strong>Texas Senate:</strong> procedures vary by committee (kiosks, witness cards, or paper forms), so read the hearing notice and ask the committee clerk. See <a href="https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=S" target="_blank" rel="noopener">upcoming Senate meetings</a> and <a href="https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H" target="_blank" rel="noopener">House meetings</a> on Texas Legislature Online.</li>
+<li><strong>U.S. Congress:</strong> witnesses are generally invited by the committee. Written statements for the record are handled by each committee, so use the committee link on each hearing. Browse <a href="https://www.house.gov/committees" target="_blank" rel="noopener">House</a> and <a href="https://www.senate.gov/committees/" target="_blank" rel="noopener">Senate</a> committees.</li>
+</ul></details>
+<div class="tfcr-bar"><div class="tfcr-field tfcr-grow"><label for="tfcr-te-q">Search</label><input id="tfcr-te-q" type="search" placeholder="Committee, topic, or bill number"></div>
+<div class="tfcr-field"><label for="tfcr-te-j">Jurisdiction</label><select id="tfcr-te-j"><option value="">All</option><option value="TX">Texas</option><option value="US">Federal</option></select></div></div>
+<p class="tfcr-meta" id="tfcr-te-meta" aria-live="polite">Loading&hellip;</p><div id="tfcr-te-list"></div>
+</main>
+<footer class="tfcr-footer">Texas Federation of College Republicans</footer>
+</div>
+<!-- 10. JAVASCRIPT FUNCTIONALITY -->
+<script>
+(function(){
+if(window.__tfcrTrackerInit)return;window.__tfcrTrackerInit=1;
+const DATA_URL="data/bills.json", POLL_MS=300000;
+const root=document.getElementById("tfcr-app"), $=id=>root.querySelector("#tfcr-"+id);
+let bills=[], onlyWatch=false, shown=[];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
+function render(){
+  const q=$("q").value.toLowerCase(), j=$("j").value;
+  const rows=bills.filter(b=>(!j||b.jur===j)&&(!onlyWatch||b.watch)&&
+    (b.id+" "+b.title+" "+b.status).toLowerCase().includes(q))
+    .sort((a,b)=>(b.watch-a.watch)||String(b.date).localeCompare(a.date));
+  shown=rows;$("list").innerHTML=rows.map((b,i)=>`<article class="tfcr-card ${b.watch?"tfcr-accent":""}">
+    <div class="tfcr-top"><span class="tfcr-tag">${b.jur==="TX"?"Texas":"Federal"}</span>
+    <a class="tfcr-id" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${esc(b.id)}</a>
+    ${b.watch?'<span class="tfcr-flag">Watchlist</span>':""}
+    <span class="tfcr-meta">${esc(b.date)}</span></div>
+    <p class="tfcr-title">${esc(b.title)}</p><div class="tfcr-meta">Latest action: ${esc(b.status)}</div><div class="tfcr-row"><button class="tfcr-btn" type="button" data-i="${i}">Contact about this bill</button></div></article>`).join("")
+    ||'<p class="tfcr-meta">No matching bills.</p>';
+}
+async function load(){
+  try{
+    const r=await fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    bills=d.bills||[];
+    $("meta").textContent="Last updated "+new Date(d.updated).toLocaleString()+". Refreshes automatically.";
+    render();
+  }catch(e){$("meta").textContent="Couldn't load data. Retrying automatically…";}
+}
+$("list").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;const x=shown[b.dataset.i];
+  root.dispatchEvent(new CustomEvent("tfcr:bill",{detail:{id:x.id,title:String(x.title).slice(0,140)}}));});
+["q","j"].forEach(id=>$(id).addEventListener("input",render));
+$("w").addEventListener("click",()=>{onlyWatch=!onlyWatch;$("w").setAttribute("aria-pressed",onlyWatch);render();});
+load();setInterval(load,POLL_MS);
+})();
+(function(){
+if(window.__tfcrContactInit)return;window.__tfcrContactInit=1;
+const root=document.getElementById("tfcr-app"), $=id=>root.querySelector("#tfcr-"+id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const https=u=>/^https:\/\//.test(u)?u:"";
+let roster=null, reps=[], who={}; let note="";
+
+async function init(){
+  try{
+    const [r,l]=await Promise.all([fetch("data/roster.json",{cache:"no-store"}),fetch("letter.txt",{cache:"no-store"})]);
+    if(!r.ok)throw 0; roster=await r.json(); $("letter").value=l.ok?(await l.text()).trim():""; applyNote();
+  }catch(e){$("msg").innerHTML='<span class="tfcr-err">Roster data is unavailable right now. Please try again later.</span>';$("go").disabled=true;}
+}
+
+function geocode(street,zip){
+  return new Promise((res,rej)=>{
+    const cb="cb"+Date.now(), s=document.createElement("script");
+    const done=()=>{clearTimeout(t);delete window[cb];s.remove()};
+    const t=setTimeout(()=>{done();rej(new Error("timeout"))},20000);
+    window[cb]=d=>{done();res(d)}; s.onerror=()=>{done();rej(new Error("network"))};
+    s.src="https://geocoding.geo.census.gov/geocoder/geographies/address?street="+encodeURIComponent(street)+
+      "&zip="+zip+"&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=jsonp&callback="+cb;
+    document.head.appendChild(s);
+  });
+}
+const pick=(g,re)=>{const k=Object.keys(g).find(k=>re.test(k));return k&&g[k][0]?parseInt(g[k][0].BASENAME,10):null};
+
+function build(cd,su,sl){
+    reps=[
+      ...roster.federal.filter(p=>p.title==="Senator"||p.district===cd).map(p=>({...p,label:p.title==="Senator"?"U.S. Senator":`U.S. Representative, TX-${p.district}`,sal:p.title})),
+      ...roster.texas.filter(p=>(p.chamber==="upper"&&p.district===su)||(p.chamber==="lower"&&p.district===sl))
+        .map(p=>({...p,label:p.chamber==="upper"?`Texas Senator, District ${p.district}`:`Texas Representative, District ${p.district}`,sal:p.chamber==="upper"?"Senator":"Representative"}))
+    ];
+}
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault(); $("out").hidden=true; $("msg").textContent="Looking up your districts…"; $("go").disabled=true;
+  try{
+    const d=await geocode($("street").value.trim(),$("zip").value.trim());
+    const m=d.result.addressMatches[0];
+    if(!m)throw new Error("nomatch");
+    const g=m.geographies;
+    const st=(g.States&&g.States[0]||{}).STATE;
+    if(st!=="48")throw new Error("notx");
+    const cd=pick(g,/Congressional/i), su=pick(g,/Upper/i), sl=pick(g,/Lower/i);
+    who={name:$("name").value.trim(),email:$("email").value.trim(),addr:m.matchedAddress};
+    build(cd,su,sl);
+    $("msg").textContent="Matched address: "+m.matchedAddress;
+    render();
+  }catch(err){
+    $("msg").innerHTML='<span class="tfcr-err">'+({nomatch:"We couldn't match that address. Check the street and ZIP and try again.",
+      notx:"That address isn't in Texas. This tool covers Texas districts only.",
+      timeout:"The lookup timed out. Choose your districts manually below.",network:"The address lookup service couldn't be reached. Choose your districts manually below."}[err.message]||"Something went wrong. Please try again.")+"</span>";
+    $("manual").open=true;
+  }
+  $("go").disabled=false;
+});
+
+function body(p){
+  return `Dear ${p.sal} ${p.last},\n\n${$("letter").value.trim()}\n\nSincerely,\n${who.name}\n${who.addr}\n${who.email}\n\nSent via the Texas A&M College Republicans action tool.`;
+}
+function render(){
+  $("reps").innerHTML=reps.map((p,i)=>`<article class="tfcr-card tfcr-accent"><div class="tfcr-top"><span class="tfcr-tag">${esc(p.party||"")}</span><span class="tfcr-name">${esc(p.name)}</span></div>
+    <div class="tfcr-meta">${esc(p.label)}${p.phone?" · "+esc(p.phone):""}</div>
+    <div class="tfcr-row">
+      ${p.email?`<button class="tfcr-btn tfcr-primary" type="button" data-m="${i}">Email this letter</button>`:""}
+      ${https(p.contact_form)?`<a class="tfcr-btn tfcr-primary" href="${esc(https(p.contact_form))}" target="_blank" rel="noopener">Open contact form</a>`:""}
+      <button class="tfcr-btn" type="button" data-c="${i}">Copy letter</button>
+      ${https(p.url)?`<a class="tfcr-btn" href="${esc(https(p.url))}" target="_blank" rel="noopener">Profile</a>`:""}
+    </div></article>`).join("")||'<p class="tfcr-meta">No representatives found for that address.</p>';
+  $("out").hidden=false;
+}
+function checkLetter(){return !/\[[^\]]*\]/.test($("letter").value)||confirm("Your letter still has [bracketed] placeholders. Send anyway?")}
+$("reps").addEventListener("click",async e=>{
+  const b=e.target.closest("button"); if(!b)return;
+  if(b.dataset.m!==undefined){
+    const p=reps[b.dataset.m]; if(!checkLetter())return;
+    const url="mailto:"+encodeURIComponent(p.email)+"?subject="+encodeURIComponent("Constituent message from "+who.name)+"&body="+encodeURIComponent(body(p));
+    if(url.length>1900){alert("This letter is too long to open automatically. Use Copy letter and paste it into your email.");return}
+    location.href=url;
+  }else if(b.dataset.c!==undefined){
+    if(!checkLetter())return;
+    const t=body(reps[b.dataset.c]);
+    try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
+    b.textContent="Copied!";setTimeout(()=>b.textContent="Copy letter",1500);
+  }
+});
+const fill=(id,n)=>{$(id).innerHTML='<option value="">Select…</option>'+Array.from({length:n},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join("")};
+fill("d-cd",38);fill("d-su",31);fill("d-sl",150);
+$("d-go").addEventListener("click",()=>{
+  if(!roster||!$("name").reportValidity()||!$("email").reportValidity())return;
+  const cd=+$("d-cd").value,su=+$("d-su").value,sl=+$("d-sl").value;
+  if(!cd||!su||!sl){$("msg").innerHTML='<span class="tfcr-err">Please select all three districts.</span>';return}
+  who={name:$("name").value.trim(),email:$("email").value.trim(),addr:[$("street").value.trim(),$("zip").value.trim()].filter(Boolean).join(" ")||"Texas"};
+  build(cd,su,sl);$("msg").textContent="Using the districts you selected.";render();
+});
+function applyNote(){const L=$("letter");L.value=L.value.replace(/^Regarding [^\n]*\n\n/,"");if(note)L.value="Regarding "+note+"\n\n"+L.value}
+root.addEventListener("tfcr:bill",e=>{note=e.detail.id+": "+e.detail.title;applyNote();
+  $("msg").textContent="Your letter will mention "+e.detail.id+". Enter your address to find your representatives.";});
+init();
+})();
+(function(){
+if(window.__tfcrScoreInit)return;window.__tfcrScoreInit=1;
+const root=document.getElementById("tfcr-app"), $=id=>root.querySelector("#tfcr-"+id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(u)?u:"#";
+let D=null, sel=null, started=false;
+const pos=v=>/^(yea|aye|yes)$/i.test(v)?"tfcr-for":/^(nay|no)$/i.test(v)?"tfcr-ag":"";
+async function load(){
+if(started)return;started=true;
+try{const r=await fetch("data/scorecard.json",{cache:"no-store"});if(!r.ok)throw 0;D=await r.json();
+$("sc-meta").textContent="Last updated "+new Date(D.updated).toLocaleString()+".";list();}
+catch(e){started=false;$("sc-meta").textContent="Scorecard data is unavailable right now. Please try again later.";}
+}
+function list(){
+const q=$("sc-q").value.toLowerCase(), j=$("sc-j").value;
+const rows=D.people.filter(p=>(!j||p.jur===j)&&(p.name+" "+p.label).toLowerCase().includes(q));
+$("sc-list").innerHTML=rows.map(p=>`<article class="tfcr-card"><div class="tfcr-top"><span class="tfcr-tag">${esc(p.party||"")}</span><span class="tfcr-name">${esc(p.name)}</span></div>
+<div class="tfcr-meta">${esc(p.label)}</div><div class="tfcr-row"><button class="tfcr-btn" type="button" data-k="${esc(p.key)}">View record</button></div></article>`).join("")||'<p class="tfcr-meta">No matching legislators.</p>';
+}
+function votes(){
+const q=$("sc-vq").value.toLowerCase(), all=sel.vs.filter(v=>(v.bill+" "+v.q+" "+v.d).toLowerCase().includes(q)), rows=all.slice(0,50);
+$("sc-vl").innerHTML=rows.map((v,i)=>{const o=v.v[sel.p.key];return `<article class="tfcr-card"><div class="tfcr-top"><span class="tfcr-vote ${pos(o)}">${esc(o)}</span><strong class="tfcr-id">${esc(v.bill||"Vote")}</strong><span class="tfcr-meta">${esc(v.date)}</span></div>
+<p class="tfcr-title">${esc(v.d||v.q)}</p><div class="tfcr-meta">${esc(v.q)}${v.r?" · Result: "+esc(v.r):""}</div>${v.bill?`<div class="tfcr-row"><button class="tfcr-btn" type="button" data-b="${esc(v.bill)}" data-t="${esc(v.d||v.q)}">Contact about this bill</button></div>`:""}</article>`}).join("")||'<p class="tfcr-meta">No matching votes.</p>';
+$("sc-vn").textContent=all.length>50?"Showing the 50 most recent of "+all.length+" matching votes.":"";
+}
+function detail(k){
+const p=D.people.find(x=>x.key===k), i=(D.info||{})[k]||{}, sp=i.sponsored||{recent:[]};
+const vs=((p.jur==="US"?D.fed_votes:D.tx_votes)||[]).filter(v=>k in v.v).sort((a,b)=>String(b.date).localeCompare(a.date));
+const t={};vs.forEach(v=>{const o=v.v[k]||"Unknown";t[o]=(t[o]||0)+1});
+sel={p,vs};
+$("sc-detail").innerHTML=`<button class="tfcr-btn" type="button" id="tfcr-sc-back">&larr; All legislators</button>
+<h2>${esc(p.name)}</h2><p class="tfcr-meta">${esc(p.party||"")} · ${esc(p.label)}${https(p.url)?` · <a href="${esc(https(p.url))}" target="_blank" rel="noopener">Official profile</a>`:""}</p>
+<h2>Committees</h2>${(i.committees||[]).length?`<ul class="tfcr-ul">${i.committees.map(c=>`<li>${esc(c.name)}${c.role&&c.role!=="Member"?" ("+esc(c.role)+")":""}</li>`).join("")}</ul>`:'<p class="tfcr-meta">No committee data available.</p>'}
+<h2>Sponsored legislation${sp.count!=null?" ("+esc(sp.count)+")":""}</h2>${sp.recent.length?`<ul class="tfcr-ul">${sp.recent.map(b=>`<li><a href="${esc(safe(b.url))}" target="_blank" rel="noopener">${esc(b.id)}</a>: ${esc(b.title)} <span class="tfcr-meta">${esc(b.date)}</span></li>`).join("")}</ul>`:'<p class="tfcr-meta">No sponsored legislation data available.</p>'}
+<h2>Recorded votes</h2><p class="tfcr-meta">${vs.length?Object.entries(t).map(([o,n])=>esc(o)+": "+n).join(" · ")+" across "+vs.length+" tracked votes.":"No tracked votes yet."}</p>
+<div class="tfcr-field"><label for="tfcr-sc-vq">Filter votes by bill or topic</label><input id="tfcr-sc-vq" type="search" placeholder="e.g. H R 1234 or appropriations"></div><br>
+<div id="tfcr-sc-vl"></div><p class="tfcr-meta" id="tfcr-sc-vn"></p>`;
+$("sc-list").hidden=true;$("sc-detail").hidden=false;votes();root.scrollIntoView();
+}
+const https=u=>/^https:\/\//.test(u)?u:"";
+["sc-q","sc-j"].forEach(id=>$(id).addEventListener("input",()=>D&&list()));
+$("sc-list").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)detail(b.dataset.k)});
+$("sc-detail").addEventListener("input",e=>{if(e.target.id==="tfcr-sc-vq")votes()});
+$("sc-detail").addEventListener("click",e=>{
+if(e.target.closest("#tfcr-sc-back")){$("sc-detail").hidden=true;$("sc-list").hidden=false;return}
+const b=e.target.closest("button[data-b]");if(b)root.dispatchEvent(new CustomEvent("tfcr:bill",{detail:{id:b.dataset.b,title:b.dataset.t.slice(0,140)}}));});
+root.addEventListener("tfcr:tab",e=>{if(e.detail==="scorecard")load()});
+})();
+(function(){
+if(window.__tfcrTestInit)return;window.__tfcrTestInit=1;
+const root=document.getElementById("tfcr-app"), $=id=>root.querySelector("#tfcr-"+id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const https=u=>/^https:\/\//.test(u)?u:"";
+let H=[], started=false, shown=[];
+async function load(){
+if(started)return;started=true;
+try{const r=await fetch("data/hearings.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();H=d.hearings||[];
+$("te-meta").textContent="Last updated "+new Date(d.updated).toLocaleString()+". Showing upcoming hearings only.";render();}
+catch(e){started=false;$("te-meta").textContent="Hearing data is unavailable right now. Please try again later.";}
+}
+function render(){
+const q=$("te-q").value.toLowerCase(), j=$("te-j").value, today=new Date().toISOString().slice(0,10);
+const rows=H.filter(h=>(!j||h.jur===j)&&String(h.date).slice(0,10)>=today&&(h.title+" "+h.committee+" "+(h.bills||[]).map(b=>b.id).join(" ")).toLowerCase().includes(q)).sort((a,b)=>String(a.date).localeCompare(b.date));
+shown=rows;
+$("te-list").innerHTML=rows.map((h,n)=>`<article class="tfcr-card tfcr-accent"><div class="tfcr-top"><span class="tfcr-tag">${h.jur==="TX"?"Texas":"Federal"}</span><strong class="tfcr-id">${esc(h.date.includes("T")?new Date(h.date).toLocaleString([],{dateStyle:"medium",timeStyle:"short"}):h.date)}</strong>${h.status&&!/scheduled|^$/i.test(h.status)?`<span class="tfcr-flag">${esc(h.status)}</span>`:""}</div>
+<p class="tfcr-title">${esc(h.title||h.committee)}</p><div class="tfcr-meta">${esc(h.committee)}${h.location?" · "+esc(h.location):""}</div>
+${(h.bills||[]).length?`<div class="tfcr-row">${h.bills.slice(0,8).map(b=>`<button class="tfcr-btn" type="button" data-n="${n}" data-b="${esc(b.id)}">Contact about ${esc(b.id)}</button>`).join("")}</div>`:""}
+<div class="tfcr-row">${(h.links||[]).map(l=>https(l.u)?`<a class="tfcr-btn tfcr-primary" href="${esc(https(l.u))}" target="_blank" rel="noopener">${esc(l.t)}</a>`:"").join("")}</div></article>`).join("")||'<p class="tfcr-meta">No matching upcoming hearings.</p>';
+}
+["te-q","te-j"].forEach(id=>$(id).addEventListener("input",()=>started&&render()));
+$("te-list").addEventListener("click",e=>{const b=e.target.closest("button[data-b]");if(!b)return;const h=shown[b.dataset.n];
+root.dispatchEvent(new CustomEvent("tfcr:bill",{detail:{id:b.dataset.b,title:String(h.title||h.committee).slice(0,140)}}));});
+root.addEventListener("tfcr:tab",e=>{if(e.detail==="testimony")load()});
+})();
+(function(){
+const root=document.getElementById("tfcr-app"), tabs=[...root.querySelectorAll("[role=tab]")];
+function show(n){tabs.forEach(t=>{const on=t.dataset.tab===n;t.setAttribute("aria-selected",on);const p=root.querySelector("#tfcr-panel-"+t.dataset.tab);if(p)p.hidden=!on});
+root.dispatchEvent(new CustomEvent("tfcr:tab",{detail:n}));try{history.replaceState(null,"","#"+n)}catch(_){}}
+tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.tab)));
+root.addEventListener("tfcr:bill",()=>{show("contact");root.scrollIntoView()});
+show(tabs.some(t=>"#"+t.dataset.tab===location.hash)?location.hash.slice(1):"tracker");
+})();
+</script>
+</body>
+</html>
