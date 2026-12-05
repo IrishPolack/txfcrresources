@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-03T22:17:30.399281+00:00",
+ "updated": "2026-12-05T05:36:56.839366+00:00",
  "federal": [
   {
    "name": "John Cornyn",
    "last": "Cornyn",
    "title": "Senator",
    "district": null,
+   "bioguide": "C001056",
+   "lis": "S287",
    "party": "Republican",
    "phone": "202-224-2934",
    "contact_form": "https://www.cornyn.senate.gov/contact",
@@ -17,6 +19,8 @@
    "last": "Carter",
    "title": "Representative",
    "district": 31,
+   "bioguide": "C001051",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-3864",
    "contact_form": "",
@@ -28,6 +32,8 @@
    "last": "Cuellar",
    "title": "Representative",
    "district": 28,
+   "bioguide": "C001063",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-1640",
    "contact_form": "",
@@ -39,6 +45,8 @@
    "last": "Doggett",
    "title": "Representative",
    "district": 37,
+   "bioguide": "D000399",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-4865",
    "contact_form": "",
@@ -50,6 +58,8 @@
    "last": "Green",
    "title": "Representative",
    "district": 9,
+   "bioguide": "G000553",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-7508",
    "contact_form": "",
@@ -61,6 +71,8 @@
    "last": "McCaul",
    "title": "Representative",
    "district": 10,
+   "bioguide": "M001157",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-2401",
    "contact_form": "",
@@ -72,6 +84,8 @@
    "last": "Cruz",
    "title": "Senator",
    "district": null,
+   "bioguide": "C001098",
+   "lis": "S355",
    "party": "Republican",
    "phone": "202-224-5922",
    "contact_form": "https://www.cruz.senate.gov/?p=form&id=16",
@@ -83,6 +97,8 @@
    "last": "Weber",
    "title": "Representative",
    "district": 14,
+   "bioguide": "W000814",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-2831",
    "contact_form": "",
@@ -94,6 +110,8 @@
    "last": "Castro",
    "title": "Representative",
    "district": 20,
+   "bioguide": "C001091",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-3236",
    "contact_form": "",
@@ -105,6 +123,8 @@
    "last": "Williams",
    "title": "Representative",
    "district": 25,
+   "bioguide": "W000816",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-9896",
    "contact_form": "",
@@ -116,6 +136,8 @@
    "last": "Veasey",
    "title": "Representative",
    "district": 33,
+   "bioguide": "V000131",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-9897",
    "contact_form": "",
@@ -127,6 +149,8 @@
    "last": "Babin",
    "title": "Representative",
    "district": 36,
+   "bioguide": "B001291",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-1555",
    "contact_form": "",
@@ -138,6 +162,8 @@
    "last": "Gonzalez",
    "title": "Representative",
    "district": 34,
+   "bioguide": "G000581",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-2531",
    "contact_form": "",
@@ -149,6 +175,8 @@
    "last": "Arrington",
    "title": "Representative",
    "district": 19,
+   "bioguide": "A000375",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-4005",
    "contact_form": "",
@@ -160,6 +188,8 @@
    "last": "Cloud",
    "title": "Representative",
    "district": 27,
+   "bioguide": "C001115",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-7742",
    "contact_form": "",
@@ -171,6 +201,8 @@
    "last": "Crenshaw",
    "title": "Representative",
    "district": 2,
+   "bioguide": "C001120",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-6565",
    "contact_form": "",
@@ -182,6 +214,8 @@
    "last": "Gooden",
    "title": "Representative",
    "district": 5,
+   "bioguide": "G000589",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-3484",
    "contact_form": "",
@@ -193,6 +227,8 @@
    "last": "Fletcher",
    "title": "Representative",
    "district": 7,
+   "bioguide": "F000468",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-2571",
    "contact_form": "",
@@ -204,6 +240,8 @@
    "last": "Escobar",
    "title": "Representative",
    "district": 16,
+   "bioguide": "E000299",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-4831",
    "contact_form": "",
@@ -215,6 +253,8 @@
    "last": "Roy",
    "title": "Representative",
    "district": 21,
+   "bioguide": "R000614",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-4236",
    "contact_form": "",
@@ -226,6 +266,8 @@
    "last": "Garcia",
    "title": "Representative",
    "district": 29,
+   "bioguide": "G000587",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-1688",
    "contact_form": "",
@@ -237,6 +279,8 @@
    "last": "Sessions",
    "title": "Representative",
    "district": 17,
+   "bioguide": "S000250",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-6105",
    "contact_form": "",
@@ -248,6 +292,8 @@
    "last": "Fallon",
    "title": "Representative",
    "district": 4,
+   "bioguide": "F000246",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-6673",
    "contact_form": "",
@@ -259,6 +305,8 @@
    "last": "Pfluger",
    "title": "Representative",
    "district": 11,
+   "bioguide": "P000048",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-3605",
    "contact_form": "",
@@ -270,6 +318,8 @@
    "last": "Jackson",
    "title": "Representative",
    "district": 13,
+   "bioguide": "J000304",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-3706",
    "contact_form": "",
@@ -281,6 +331,8 @@
    "last": "Nehls",
    "title": "Representative",
    "district": 22,
+   "bioguide": "N000026",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-5951",
    "contact_form": "",
@@ -292,6 +344,8 @@
    "last": "Van Duyne",
    "title": "Representative",
    "district": 24,
+   "bioguide": "V000134",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-6605",
    "contact_form": "",
@@ -303,6 +357,8 @@
    "last": "Ellzey",
    "title": "Representative",
    "district": 6,
+   "bioguide": "E000071",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-2002",
    "contact_form": "",
@@ -314,6 +370,8 @@
    "last": "Moran",
    "title": "Representative",
    "district": 1,
+   "bioguide": "M001224",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-3035",
    "contact_form": "",
@@ -325,6 +383,8 @@
    "last": "Self",
    "title": "Representative",
    "district": 3,
+   "bioguide": "S001224",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-4201",
    "contact_form": "",
@@ -336,6 +396,8 @@
    "last": "Luttrell",
    "title": "Representative",
    "district": 8,
+   "bioguide": "L000603",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-4901",
    "contact_form": "",
@@ -347,6 +409,8 @@
    "last": "De La Cruz",
    "title": "Representative",
    "district": 15,
+   "bioguide": "D000594",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-9901",
    "contact_form": "",
@@ -358,6 +422,8 @@
    "last": "Crockett",
    "title": "Representative",
    "district": 30,
+   "bioguide": "C001130",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-8885",
    "contact_form": "",
@@ -369,6 +435,8 @@
    "last": "Casar",
    "title": "Representative",
    "district": 35,
+   "bioguide": "C001131",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-5645",
    "contact_form": "",
@@ -380,6 +448,8 @@
    "last": "Hunt",
    "title": "Representative",
    "district": 38,
+   "bioguide": "H001095",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-5646",
    "contact_form": "",
@@ -391,6 +461,8 @@
    "last": "Goldman",
    "title": "Representative",
    "district": 12,
+   "bioguide": "G000601",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-5071",
    "contact_form": "",
@@ -402,6 +474,8 @@
    "last": "Gill",
    "title": "Representative",
    "district": 26,
+   "bioguide": "G000603",
+   "lis": "",
    "party": "Republican",
    "phone": "202-225-7772",
    "contact_form": "",
@@ -413,6 +487,8 @@
    "last": "Johnson",
    "title": "Representative",
    "district": 32,
+   "bioguide": "J000310",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-2231",
    "contact_form": "",
@@ -424,6 +500,8 @@
    "last": "Menefee",
    "title": "Representative",
    "district": 18,
+   "bioguide": "M001245",
+   "lis": "",
    "party": "Democrat",
    "phone": "202-225-3816",
    "contact_form": "",
@@ -433,6 +511,7 @@
  ],
  "texas": [
   {
+   "id": "ocd-person/7f748f58-e6f2-4c86-ad01-52c7ca3435ca",
    "name": "Adam Hinojosa",
    "last": "Hinojosa",
    "chamber": "upper",
@@ -443,6 +522,7 @@
    "url": "https://openstates.org/person/adam-hinojosa-3sVICUmEfaHxfLchb3sY2c/"
   },
   {
+   "id": "ocd-person/895887ba-73cd-4321-827d-bb06d4eedfdf",
    "name": "Angela Paxton",
    "last": "Paxton",
    "chamber": "upper",
@@ -453,6 +533,7 @@
    "url": "https://openstates.org/person/angela-paxton-4BAPFIiU4f6dKRVIwyyoQh/"
   },
   {
+   "id": "ocd-person/013d69b7-a958-490c-a4a2-7224a30efa08",
    "name": "Bob Hall",
    "last": "Hall",
    "chamber": "upper",
@@ -463,6 +544,7 @@
    "url": "https://openstates.org/person/bob-hall-2L3bRQIJsEbDjJR4WlyFk/"
   },
   {
+   "id": "ocd-person/3475b324-1c9b-4513-90e6-063aba5ac04e",
    "name": "Borris Miles",
    "last": "Miles",
    "chamber": "upper",
@@ -473,6 +555,7 @@
    "url": "https://openstates.org/person/borris-miles-1azOAxd0vLkQiOIk9knAYo/"
   },
   {
+   "id": "ocd-person/c15c9bf3-f28a-4c01-9a10-383bc7a05cb9",
    "name": "Brent Hagenbuch",
    "last": "Hagenbuch",
    "chamber": "upper",
@@ -483,6 +566,7 @@
    "url": "https://openstates.org/person/brent-hagenbuch-5srqBDI0f8jYm06KwEaeN7/"
   },
   {
+   "id": "ocd-person/6fde08be-f7c0-464a-83a7-430c60617beb",
    "name": "Brett Ligon",
    "last": "Ligon",
    "chamber": "upper",
@@ -493,6 +577,7 @@
    "url": "https://openstates.org/person/brett-ligon-3P5cKKTKAlyc7yqH7wbEr5/"
   },
   {
+   "id": "ocd-person/8326538c-c907-43b2-a6db-76434036afd7",
    "name": "Bryan Hughes",
    "last": "Hughes",
    "chamber": "upper",
@@ -503,6 +588,7 @@
    "url": "https://openstates.org/person/bryan-hughes-3zTVcZMQ7FvNUVTQ6DoXqx/"
   },
   {
+   "id": "ocd-person/e78373de-6d96-44db-b552-6da34ed992fc",
    "name": "Carol Alvarado",
    "last": "Alvarado",
    "chamber": "upper",
@@ -513,6 +599,7 @@
    "url": "https://openstates.org/person/carol-alvarado-72rIh8ohHkvXPl5uDqMGU8/"
   },
   {
+   "id": "ocd-person/6522ba2d-f263-455a-9470-cec0aa03033b",
    "name": "Charles Perry",
    "last": "Perry",
    "chamber": "upper",
@@ -523,6 +610,7 @@
    "url": "https://openstates.org/person/charles-perry-34q5upVwumIoO9Fsq4iQd1/"
   },
   {
+   "id": "ocd-person/d7d0bd69-2615-4d0c-84df-4cdb75809343",
    "name": "Charles Schwertner",
    "last": "Schwertner",
    "chamber": "upper",
@@ -533,6 +621,7 @@
    "url": "https://openstates.org/person/charles-schwertner-6ZEkAc1xUtDTHpVzAzHX87/"
   },
   {
+   "id": "ocd-person/72766791-084c-4a20-a12c-6e809b51e95c",
    "name": "Chuy Hinojosa",
    "last": "Hinojosa",
    "chamber": "upper",
@@ -543,6 +632,7 @@
    "url": "https://openstates.org/person/chuy-hinojosa-3TzEeNKL26bsQOGZhFuGy4/"
   },
   {
+   "id": "ocd-person/3e0f0e51-20c0-4da4-82b5-ff81606148d0",
    "name": "C\u00e9sar Blanco",
    "last": "Blanco",
    "chamber": "upper",
@@ -553,6 +643,7 @@
    "url": "https://openstates.org/person/cesar-blanco-1t6P6FAKteIokjU90fp0hk/"
   },
   {
+   "id": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
    "name": "Donna Campbell",
    "last": "Campbell",
    "chamber": "upper",
@@ -563,6 +654,7 @@
    "url": "https://openstates.org/person/donna-campbell-4qydrgXcPtsFye3rrC65HG/"
   },
   {
+   "id": "ocd-person/1997b231-45f7-4f29-a435-9f52e60ebea4",
    "name": "Joan Huffman",
    "last": "Huffman",
    "chamber": "upper",
@@ -573,6 +665,7 @@
    "url": "https://openstates.org/person/joan-huffman-mI8H3b8AfFqFQ8BIZn75g/"
   },
   {
+   "id": "ocd-person/8bb90ee9-e764-44da-b27f-b5bc3cdb394e",
    "name": "Jos\u00e9 Men\u00e9ndez",
    "last": "Men\u00e9ndez",
    "chamber": "upper",
@@ -583,6 +676,7 @@
    "url": "https://openstates.org/person/jose-menendez-4FeVKPhtr6NqEJeZMVXPri/"
   },
   {
+   "id": "ocd-person/c7aad3b7-ca16-4989-bf68-87ed72498a6b",
    "name": "Judith Zaffirini",
    "last": "Zaffirini",
    "chamber": "upper",
@@ -593,6 +687,7 @@
    "url": "https://openstates.org/person/judith-zaffirini-64lXYWCNqupSV4GqOTZf4N/"
   },
   {
+   "id": "ocd-person/aa6deb86-b21b-4ed2-ad67-bd6217238afc",
    "name": "Kevin Sparks",
    "last": "Sparks",
    "chamber": "upper",
@@ -603,6 +698,7 @@
    "url": "https://openstates.org/person/kevin-sparks-5BavblOuLQ3sCkP3gK2OxY/"
   },
   {
+   "id": "ocd-person/28eb71be-bce7-4b32-908d-289ecc265c3c",
    "name": "Lois Kolkhorst",
    "last": "Kolkhorst",
    "chamber": "upper",
@@ -613,6 +709,7 @@
    "url": "https://openstates.org/person/lois-kolkhorst-1FDI4GckgqoM1OPl7SQ6ii/"
   },
   {
+   "id": "ocd-person/1399b6ba-cbfa-45ca-bf91-6ba89fe777bf",
    "name": "Mayes Middleton",
    "last": "Middleton",
    "chamber": "upper",
@@ -623,6 +720,7 @@
    "url": "https://openstates.org/person/mayes-middleton-az6IaX3bBuPcwAv6sgmIJ/"
   },
   {
+   "id": "ocd-person/06aed58e-f403-43a5-b4b9-8785a4acf981",
    "name": "Molly Cook",
    "last": "Cook",
    "chamber": "upper",
@@ -633,6 +731,7 @@
    "url": "https://openstates.org/person/molly-cook-CbquXy4vrkiibbaBH6Snp/"
   },
   {
+   "id": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f",
    "name": "Nathan Johnson",
    "last": "Johnson",
    "chamber": "upper",
@@ -643,6 +742,7 @@
    "url": "https://openstates.org/person/nathan-johnson-6madvoe1F2w6yhp3otuEsZ/"
   },
   {
+   "id": "ocd-person/a9f861bf-1a13-4d3b-816a-69589e9b25e7",
    "name": "Paul Bettencourt",
    "last": "Bettencourt",
    "chamber": "upper",
@@ -653,6 +753,7 @@
    "url": "https://openstates.org/person/paul-bettencourt-5AjDGt3X3FhFniMAv3UtYl/"
   },
   {
+   "id": "ocd-person/682e8ef8-8fc1-4490-a04d-63a7c6d92185",
    "name": "Pete Flores",
    "last": "Flores",
    "chamber": "upper",
@@ -663,6 +764,7 @@
    "url": "https://openstates.org/person/pete-flores-3AaTiOb4R44EZbKbD59JZN/"
   },
   {
+   "id": "ocd-person/98bef50a-73c7-4139-9b8e-628d0e89d659",
    "name": "Phil King",
    "last": "King",
    "chamber": "upper",
@@ -673,6 +775,7 @@
    "url": "https://openstates.org/person/phil-king-4eE6HiBEAfQoub07uQVEyn/"
   },
   {
+   "id": "ocd-person/26b83cfe-10c0-4ac6-ae02-dac30e2856b1",
    "name": "Robert Nichols",
    "last": "Nichols",
    "chamber": "upper",
@@ -683,6 +786,7 @@
    "url": "https://openstates.org/person/robert-nichols-1B3u8tyn7VWMKeHElflqi1/"
   },
   {
+   "id": "ocd-person/68767ec3-151c-413f-aeb8-f35dd6c5f35c",
    "name": "Roland Gutierrez",
    "last": "Gutierrez",
    "chamber": "upper",
@@ -693,6 +797,7 @@
    "url": "https://openstates.org/person/roland-gutierrez-3B7LyUsyniHCKlxmgxJmwu/"
   },
   {
+   "id": "ocd-person/d6f40682-7b90-4735-980c-7c95ef402a78",
    "name": "Royce West",
    "last": "West",
    "chamber": "upper",
@@ -703,6 +808,7 @@
    "url": "https://openstates.org/person/royce-west-6XbsQfyfEjn6cM4xIcmPNY/"
   },
   {
+   "id": "ocd-person/20cda9bf-a1e6-4427-8115-e5655ddd8eb0",
    "name": "Sarah Eckhardt",
    "last": "Eckhardt",
    "chamber": "upper",
@@ -713,6 +819,7 @@
    "url": "https://openstates.org/person/sarah-eckhardt-ztk394IxJazT224wAWjyK/"
   },
   {
+   "id": "ocd-person/fa4817bf-6dc6-4deb-9965-cf3f208ec976",
    "name": "Tan Parker",
    "last": "Parker",
    "chamber": "upper",
@@ -723,6 +830,7 @@
    "url": "https://openstates.org/person/tan-parker-7cH1kWWtpa5VY2izAAMdnC/"
   },
   {
+   "id": "ocd-person/9647d335-a650-4aa7-b11f-973c4e86b5a6",
    "name": "Taylor Rehmet",
    "last": "Rehmet",
    "chamber": "upper",
@@ -733,6 +841,7 @@
    "url": "https://openstates.org/person/taylor-rehmet-4ZZfji4p4MPSuM3KHPMaik/"
   },
   {
+   "id": "ocd-person/dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f",
    "name": "A.J. Louderback",
    "last": "Louderback",
    "chamber": "lower",
@@ -743,6 +852,7 @@
    "url": "https://openstates.org/person/a-j-louderback-6jTlk9C3OrFoAnMZmfaq11/"
   },
   {
+   "id": "ocd-person/c55d85ff-7172-42d4-9c8f-da2f258dc19b",
    "name": "Aicha Davis",
    "last": "Davis",
    "chamber": "lower",
@@ -753,6 +863,7 @@
    "url": "https://openstates.org/person/aicha-davis-60QEBHpjCKDV23R3E9r7P9/"
   },
   {
+   "id": "ocd-person/1493b76f-b77d-48db-9ecd-26d0e2dfc843",
    "name": "Alan Schoolcraft",
    "last": "Schoolcraft",
    "chamber": "lower",
@@ -763,6 +874,7 @@
    "url": "https://openstates.org/person/alan-schoolcraft-cpLtfJP7nUa4WkrHiV4st/"
   },
   {
+   "id": "ocd-person/2fd6fcd3-9676-42a4-b879-e317576ff18f",
    "name": "Alma Allen",
    "last": "Allen",
    "chamber": "lower",
@@ -773,6 +885,7 @@
    "url": "https://openstates.org/person/alma-allen-1SGt7EImvuo2VarMAH4s8N/"
   },
   {
+   "id": "ocd-person/4f98520b-d88b-4053-acc5-3cb2fff14660",
    "name": "Ana Hernandez",
    "last": "Hernandez",
    "chamber": "lower",
@@ -783,6 +896,7 @@
    "url": "https://openstates.org/person/ana-hernandez-2QC0HGY8qnb32BwNf5nzOq/"
   },
   {
+   "id": "ocd-person/7f893a20-0547-4ad9-9a94-1084a9ef6469",
    "name": "Ana-Maria Rodriguez Ramos",
    "last": "Rodriguez Ramos",
    "chamber": "lower",
@@ -793,6 +907,7 @@
    "url": "https://openstates.org/person/ana-maria-rodriguez-ramos-3sejmes1z3P1VAB8z1d7yD/"
   },
   {
+   "id": "ocd-person/ee8cc382-84b7-47e3-824f-e05cf6455161",
    "name": "Andy Hopper",
    "last": "Hopper",
    "chamber": "lower",
@@ -803,6 +918,7 @@
    "url": "https://openstates.org/person/andy-hopper-7G8VBbKPkEXw7pz8Udi7xh/"
   },
   {
+   "id": "ocd-person/aa0d12c3-c318-4c97-a0d4-c63795ec50d9",
    "name": "Angelia Orr",
    "last": "Orr",
    "chamber": "lower",
@@ -813,6 +929,7 @@
    "url": "https://openstates.org/person/angelia-orr-5AsfXs9Q4E331wgtGlwLm5/"
   },
   {
+   "id": "ocd-person/2a9478ef-b573-4de6-ab96-bb3f6091346f",
    "name": "Angie Button",
    "last": "Button",
    "chamber": "lower",
@@ -823,6 +940,7 @@
    "url": "https://openstates.org/person/angie-button-1ILWqbMblthT6FqS44bAJL/"
   },
   {
+   "id": "ocd-person/45f3ddfb-5994-4f05-b2c8-e0e3b2a99c47",
    "name": "Ann Johnson",
    "last": "Johnson",
    "chamber": "lower",
@@ -833,6 +951,7 @@
    "url": "https://openstates.org/person/ann-johnson-27zuvLrIHe2uesinID9Ll9/"
   },
   {
+   "id": "ocd-person/3caafbc8-6561-4bf8-8247-aaf398573ba8",
    "name": "Armando Walle",
    "last": "Walle",
    "chamber": "lower",
@@ -843,6 +962,7 @@
    "url": "https://openstates.org/person/armando-walle-1qTg7GPQMNicpEc4JuukVE/"
   },
   {
+   "id": "ocd-person/9c37e80d-af10-4433-a78a-408b2b798fb6",
    "name": "Barbara Gervin-Hawkins",
    "last": "Gervin-Hawkins",
    "chamber": "lower",
@@ -853,6 +973,7 @@
    "url": "https://openstates.org/person/barbara-gervin-hawkins-4kmLqMonYH7lFuJLSzxwVK/"
   },
   {
+   "id": "ocd-person/ba43365e-63dc-4bdc-aadc-e3939aa7465b",
    "name": "Ben Bumgarner",
    "last": "Bumgarner",
    "chamber": "lower",
@@ -863,6 +984,7 @@
    "url": "https://openstates.org/person/ben-bumgarner-5fTHuljpIwRULEGUeyR1KN/"
   },
   {
+   "id": "ocd-person/51591894-e9ff-48d3-81c5-897ec1c5e600",
    "name": "Bobby Guerra",
    "last": "Guerra",
    "chamber": "lower",
@@ -873,6 +995,7 @@
    "url": "https://openstates.org/person/bobby-guerra-2TV5v20TdJW8DKD610y2rY/"
   },
   {
+   "id": "ocd-person/e3533cbc-f3ab-46bc-a591-c68657f82527",
    "name": "Brad Buckley",
    "last": "Buckley",
    "chamber": "lower",
@@ -883,6 +1006,7 @@
    "url": "https://openstates.org/person/brad-buckley-6uxISaN9RbE0a9TmXfsM6R/"
   },
   {
+   "id": "ocd-person/469f1932-49dc-4a46-8341-b2cd9bc0f96d",
    "name": "Brent Money",
    "last": "Money",
    "chamber": "lower",
@@ -893,6 +1017,7 @@
    "url": "https://openstates.org/person/brent-money-29GAbbDKmmDE0fltXxmgd3/"
   },
   {
+   "id": "ocd-person/b1bf46ac-e99e-49f6-8f40-cf07aca12187",
    "name": "Brian Harrison",
    "last": "Harrison",
    "chamber": "lower",
@@ -903,6 +1028,7 @@
    "url": "https://openstates.org/person/brian-harrison-5PP3QWb1Yl55F55qkFehpH/"
   },
   {
+   "id": "ocd-person/065c24a0-401a-4dc5-a19c-e7d96dcbffc5",
    "name": "Briscoe Cain",
    "last": "Cain",
    "chamber": "lower",
@@ -913,6 +1039,7 @@
    "url": "https://openstates.org/person/briscoe-cain-C03vwwHpROe8Px6fQSTmH/"
   },
   {
+   "id": "ocd-person/83030f8b-5f1f-4475-b564-a07ae42f6d98",
    "name": "Brooks Landgraf",
    "last": "Landgraf",
    "chamber": "lower",
@@ -923,6 +1050,7 @@
    "url": "https://openstates.org/person/brooks-landgraf-3zDOOx8B8zyDha2lguYC64/"
   },
   {
+   "id": "ocd-person/f4976334-0e0e-4474-b5b4-3264e8d73f1d",
    "name": "Candy Noble",
    "last": "Noble",
    "chamber": "lower",
@@ -933,6 +1061,7 @@
    "url": "https://openstates.org/person/candy-noble-7RXJLbORpV2rDeBHpkQJkz/"
   },
   {
+   "id": "ocd-person/8f7f161e-6ef4-4c12-8eea-de88a313b36c",
    "name": "Carl Tepper",
    "last": "Tepper",
    "chamber": "lower",
@@ -943,6 +1072,7 @@
    "url": "https://openstates.org/person/carl-tepper-4MlyqWmjmJumaF7SXa66iy/"
   },
   {
+   "id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
    "name": "Caroline Dunmoyer",
    "last": "Dunmoyer",
    "chamber": "lower",
@@ -953,6 +1083,7 @@
    "url": "https://openstates.org/person/caroline-dunmoyer-2o4tA3aohdr1OeuxSVioMY/"
   },
   {
+   "id": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56",
    "name": "Caroline Harris Davila",
    "last": "Harris Davila",
    "chamber": "lower",
@@ -963,6 +1094,7 @@
    "url": "https://openstates.org/person/caroline-harris-davila-3UBqlYM6uSIi0A1Vr4XYve/"
   },
   {
+   "id": "ocd-person/64221b86-e3ca-4b67-b2bb-3f4f9641e133",
    "name": "Carrie Isaac",
    "last": "Isaac",
    "chamber": "lower",
@@ -973,6 +1105,7 @@
    "url": "https://openstates.org/person/carrie-isaac-32wopcr00QDtnkPYFVtXxD/"
   },
   {
+   "id": "ocd-person/f331962f-370b-4b74-876e-aa6a8e2e58e2",
    "name": "Cas Garcia Hernandez",
    "last": "Garcia Hernandez",
    "chamber": "lower",
@@ -983,6 +1116,7 @@
    "url": "https://openstates.org/person/cas-garcia-hernandez-7OtnODkbgXcio6kCGLyhmc/"
   },
   {
+   "id": "ocd-person/33f871c9-15a6-4094-9181-ff822cd9eca4",
    "name": "Cecil Bell",
    "last": "Bell",
    "chamber": "lower",
@@ -993,6 +1127,7 @@
    "url": "https://openstates.org/person/cecil-bell-1a49BMn9G3nBV2UlBR5mGS/"
   },
   {
+   "id": "ocd-person/e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
    "name": "Charlene Ward Johnson",
    "last": "Ward Johnson",
    "chamber": "lower",
@@ -1003,6 +1138,7 @@
    "url": "https://openstates.org/person/charlene-ward-johnson-71VqA1qvwfaTPQJoEJGHqv/"
   },
   {
+   "id": "ocd-person/41f4a5e2-a2d5-4e54-aae3-9c99f9ea5eba",
    "name": "Charles Cunningham",
    "last": "Cunningham",
    "chamber": "lower",
@@ -1013,6 +1149,7 @@
    "url": "https://openstates.org/person/charles-cunningham-20SIx6LL12JKItvhu9vBMo/"
   },
   {
+   "id": "ocd-person/65a42043-6243-4f79-b1e0-69b3b8b4af29",
    "name": "Charlie Geren",
    "last": "Geren",
    "chamber": "lower",
@@ -1023,6 +1160,7 @@
    "url": "https://openstates.org/person/charlie-geren-35nEJJIEpyd0sYadJWNczZ/"
   },
   {
+   "id": "ocd-person/a5e2021c-8221-41ba-b45c-cc89d13b2af2",
    "name": "Chris Turner",
    "last": "Turner",
    "chamber": "lower",
@@ -1033,6 +1171,7 @@
    "url": "https://openstates.org/person/chris-turner-5311Ev5ALf0iv5F0m0ZsB8/"
   },
   {
+   "id": "ocd-person/26090510-8782-4d64-b981-3d1cde573090",
    "name": "Christian Manuel",
    "last": "Manuel",
    "chamber": "lower",
@@ -1043,6 +1182,7 @@
    "url": "https://openstates.org/person/christian-manuel-19lpUMAq9cACfEUEzoPy5o/"
   },
   {
+   "id": "ocd-person/791e4399-56bb-4d4c-8561-71f0979fb999",
    "name": "Christina Morales",
    "last": "Morales",
    "chamber": "lower",
@@ -1053,6 +1193,7 @@
    "url": "https://openstates.org/person/christina-morales-3gXtwMIToDnfdlLLrZHA6r/"
   },
   {
+   "id": "ocd-person/6feda596-fd20-429b-ae4e-bedab7e5a1c5",
    "name": "Claudia Ordaz",
    "last": "Ordaz",
    "chamber": "lower",
@@ -1063,6 +1204,7 @@
    "url": "https://openstates.org/person/claudia-ordaz-3PCkhJIcyOzMh3ROhsyaEn/"
   },
   {
+   "id": "ocd-person/baafecd4-6f74-4a97-b564-691c1e938291",
    "name": "Cody Harris",
    "last": "Harris",
    "chamber": "lower",
@@ -1073,6 +1215,7 @@
    "url": "https://openstates.org/person/cody-harris-5gGyBqB2TZV0ZBzhWmOhtJ/"
   },
   {
+   "id": "ocd-person/3194ee5e-f4d8-4449-8ff6-ec47c0822a3d",
    "name": "Cody Vasut",
    "last": "Vasut",
    "chamber": "lower",
@@ -1083,6 +1226,7 @@
    "url": "https://openstates.org/person/cody-vasut-1VYgVzV0Yln1ZPqFcFTAbN/"
   },
   {
+   "id": "ocd-person/43bbf34a-6bc4-41f9-9bdc-3e944c5b8495",
    "name": "Cole Hefner",
    "last": "Hefner",
    "chamber": "lower",
@@ -1093,6 +1237,7 @@
    "url": "https://openstates.org/person/cole-hefner-23oNWdxwJrmSNzkK50DVo5/"
   },
   {
+   "id": "ocd-person/7952d7d7-0fe5-4712-9967-6cb9bcedff05",
    "name": "Dade Phelan",
    "last": "Phelan",
    "chamber": "lower",
@@ -1103,6 +1248,7 @@
    "url": "https://openstates.org/person/dade-phelan-3gvvigTcSMZKkrmvNjjklZ/"
   },
   {
+   "id": "ocd-person/f602a657-8951-4dcb-9bd8-c04bcce4ba56",
    "name": "Daniel Alders",
    "last": "Alders",
    "chamber": "lower",
@@ -1113,6 +1259,7 @@
    "url": "https://openstates.org/person/daniel-alders-7UDK36WVSLMv2YhaIQ4KLm/"
   },
   {
+   "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
    "name": "David Cook",
    "last": "Cook",
    "chamber": "lower",
@@ -1123,6 +1270,7 @@
    "url": "https://openstates.org/person/david-cook-1NcFF8KHbc3WePAjghYFba/"
   },
   {
+   "id": "ocd-person/15ce6502-645c-4031-994d-b228e1c69bb4",
    "name": "David Lowe",
    "last": "Lowe",
    "chamber": "lower",
@@ -1133,6 +1281,7 @@
    "url": "https://openstates.org/person/david-lowe-f9A0bX3GGjmnQeFMU4Zl6/"
   },
   {
+   "id": "ocd-person/36338558-c2b0-4b43-b656-261dccbee871",
    "name": "David Spiller",
    "last": "Spiller",
    "chamber": "lower",
@@ -1143,6 +1292,7 @@
    "url": "https://openstates.org/person/david-spiller-1eH86fdEcaOp1djcwYWivJ/"
   },
   {
+   "id": "ocd-person/42c40e86-b355-4724-8582-995125377240",
    "name": "Denise Villalobos",
    "last": "Villalobos",
    "chamber": "lower",
@@ -1153,6 +1303,7 @@
    "url": "https://openstates.org/person/denise-villalobos-21z5gjhOOnM1T2z6onpTlo/"
   },
   {
+   "id": "ocd-person/e05f502a-0d27-4c51-8cad-d3b5eca585b1",
    "name": "Dennis Paul",
    "last": "Paul",
    "chamber": "lower",
@@ -1163,6 +1314,7 @@
    "url": "https://openstates.org/person/dennis-paul-6pNq2vnbltNm2yeCBtvuy1/"
   },
   {
+   "id": "ocd-person/7847295c-78f3-4f8c-adb6-3536fca2782e",
    "name": "Diego Bernal",
    "last": "Bernal",
    "chamber": "lower",
@@ -1173,6 +1325,7 @@
    "url": "https://openstates.org/person/diego-bernal-3exbD2Fc4N65neXIppAN9a/"
   },
   {
+   "id": "ocd-person/0941f4bf-2ac8-48d0-8675-191514e06850",
    "name": "Don McLaughlin",
    "last": "McLaughlin",
    "chamber": "lower",
@@ -1183,6 +1336,7 @@
    "url": "https://openstates.org/person/don-mclaughlin-HT4WNExy8eCJ8TnjmkdKi/"
   },
   {
+   "id": "ocd-person/349071fd-3c36-43c6-aaca-6d7f9d04322d",
    "name": "Donna Howard",
    "last": "Howard",
    "chamber": "lower",
@@ -1193,6 +1347,7 @@
    "url": "https://openstates.org/person/donna-howard-1bBbz7vR1ax8dlqV3vVv1J/"
   },
   {
+   "id": "ocd-person/40f0e868-e021-4453-8675-a9d2357e41e1",
    "name": "Drew Darby",
    "last": "Darby",
    "chamber": "lower",
@@ -1203,6 +1358,7 @@
    "url": "https://openstates.org/person/drew-darby-1yXbSFI1v9zvUWO53rjo5R/"
   },
   {
+   "id": "ocd-person/fff5eb4f-2c41-4d00-a1c5-e566a15b063e",
    "name": "Dustin Burrows",
    "last": "Burrows",
    "chamber": "lower",
@@ -1213,6 +1369,7 @@
    "url": "https://openstates.org/person/dustin-burrows-7mzQa9OmiqSUQSnumS2tLS/"
   },
   {
+   "id": "ocd-person/c84056d0-47e0-4a0c-94e1-9f90c2d90a15",
    "name": "Eddie Morales",
    "last": "Morales",
    "chamber": "lower",
@@ -1223,6 +1380,7 @@
    "url": "https://openstates.org/person/eddie-morales-65rrqLE23THp1aqfsh0qjl/"
   },
   {
+   "id": "ocd-person/34590156-1109-4ab6-84bc-bbe07764f365",
    "name": "Ellen Troxclair",
    "last": "Troxclair",
    "chamber": "lower",
@@ -1233,6 +1391,7 @@
    "url": "https://openstates.org/person/ellen-troxclair-1amH8sF5ibRDydwmo46wyb/"
   },
   {
+   "id": "ocd-person/2cadcb59-210a-4a71-af9f-7dba9ab06112",
    "name": "Erin G\u00e1mez",
    "last": "G\u00e1mez",
    "chamber": "lower",
@@ -1243,6 +1402,7 @@
    "url": "https://openstates.org/person/erin-gamez-1MJ5MxPKvfd659uh3xFPXO/"
   },
   {
+   "id": "ocd-person/b55d57f4-bd06-4487-8860-0b6eeb9a1dea",
    "name": "Erin Zwiener",
    "last": "Zwiener",
    "chamber": "lower",
@@ -1253,6 +1413,7 @@
    "url": "https://openstates.org/person/erin-zwiener-5WEGhGGXKIxDLPOgGSZfL8/"
   },
   {
+   "id": "ocd-person/5ff88048-ebd8-4ac3-af9c-d02e1305ef37",
    "name": "Gary Gates",
    "last": "Gates",
    "chamber": "lower",
@@ -1263,6 +1424,7 @@
    "url": "https://openstates.org/person/gary-gates-2v5pr54Mx0T7qF0EOdcKoB/"
   },
   {
+   "id": "ocd-person/5556a81a-eca2-451d-bb29-74cfb00d1959",
    "name": "Gene Wu",
    "last": "Wu",
    "chamber": "lower",
@@ -1273,6 +1435,7 @@
    "url": "https://openstates.org/person/gene-wu-2b1wtnFpCMV9L8XcbP4cSf/"
   },
   {
+   "id": "ocd-person/1f9ed42e-27de-4cd1-b2bf-f890ee33cb49",
    "name": "Gina Hinojosa",
    "last": "Hinojosa",
    "chamber": "lower",
@@ -1283,6 +1446,7 @@
    "url": "https://openstates.org/person/gina-hinojosa-xfLWJ5Zor5hbGpZ6gzLVx/"
   },
   {
+   "id": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee",
    "name": "Giovanni Capriglione",
    "last": "Capriglione",
    "chamber": "lower",
@@ -1293,6 +1457,7 @@
    "url": "https://openstates.org/person/giovanni-capriglione-1yVnj32RILyVrsmUCTc8PW/"
   },
   {
+   "id": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616",
    "name": "Greg Bonnen",
    "last": "Bonnen",
    "chamber": "lower",
@@ -1303,6 +1468,7 @@
    "url": "https://openstates.org/person/greg-bonnen-6MLYgw6WkKyz3oicekBJRu/"
   },
   {
+   "id": "ocd-person/85d064ed-6f3d-4a81-93ee-1baf49c7f2c3",
    "name": "Harold Dutton",
    "last": "Dutton",
    "chamber": "lower",
@@ -1313,6 +1479,7 @@
    "url": "https://openstates.org/person/harold-dutton-44VDO1Nrb4eNEzrPimlhkh/"
   },
   {
+   "id": "ocd-person/92b45572-c15c-4270-8356-6c3db1846c7b",
    "name": "Helen Kerwin",
    "last": "Kerwin",
    "chamber": "lower",
@@ -1323,6 +1490,7 @@
    "url": "https://openstates.org/person/helen-kerwin-4SpI8P3gqi8wl0WNFWz8Dz/"
   },
   {
+   "id": "ocd-person/ef5a2ea8-61b0-484c-bbe1-b52c5ad2f075",
    "name": "Hillary Hickland",
    "last": "Hickland",
    "chamber": "lower",
@@ -1333,6 +1501,7 @@
    "url": "https://openstates.org/person/hillary-hickland-7HeNX0uJS6YMr1PBWVR2TF/"
   },
   {
+   "id": "ocd-person/5c2743d2-fe0e-41d6-969d-de830d5787f8",
    "name": "Hubert Vo",
    "last": "Vo",
    "chamber": "lower",
@@ -1343,6 +1512,7 @@
    "url": "https://openstates.org/person/hubert-vo-2ntElg2aQpiP9vWXst5buC/"
   },
   {
+   "id": "ocd-person/a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21",
    "name": "J.M. Lozano",
    "last": "Lozano",
    "chamber": "lower",
@@ -1353,6 +1523,7 @@
    "url": "https://openstates.org/person/j-m-lozano-4zvc5NXqgMf9yEkZEJwfCr/"
   },
   {
+   "id": "ocd-person/6cbb02e6-5876-47a1-86aa-98566fe0073a",
    "name": "James Frank",
    "last": "Frank",
    "chamber": "lower",
@@ -1363,6 +1534,7 @@
    "url": "https://openstates.org/person/james-frank-3JAdPkG6ztnU6pGa62AZq6/"
   },
   {
+   "id": "ocd-person/5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b",
    "name": "James Talarico",
    "last": "Talarico",
    "chamber": "lower",
@@ -1373,6 +1545,7 @@
    "url": "https://openstates.org/person/james-talarico-2rx0dFFgYWCgtwueUfIfqF/"
   },
   {
+   "id": "ocd-person/a732704e-9b03-449c-b24f-f4c567b5acdd",
    "name": "Janie Lopez",
    "last": "Lopez",
    "chamber": "lower",
@@ -1383,6 +1556,7 @@
    "url": "https://openstates.org/person/janie-lopez-55UlgdbqVtzeH2rRR3KPKn/"
   },
   {
+   "id": "ocd-person/0deb3053-0d5d-46b4-93d2-8eb9de0c4ffd",
    "name": "Janis Holt",
    "last": "Holt",
    "chamber": "lower",
@@ -1393,6 +1567,7 @@
    "url": "https://openstates.org/person/janis-holt-QGNfhtEXIA8r537btdrgb/"
   },
   {
+   "id": "ocd-person/e926ca11-64dd-4e15-97bd-1f7b0915de36",
    "name": "Jared Patterson",
    "last": "Patterson",
    "chamber": "lower",
@@ -1403,6 +1578,7 @@
    "url": "https://openstates.org/person/jared-patterson-75wwDMWoAaQG2MKepATY5W/"
   },
   {
+   "id": "ocd-person/37886d81-901f-43b4-841b-f3ffbfeeb257",
    "name": "Jay Dean",
    "last": "Dean",
    "chamber": "lower",
@@ -1413,6 +1589,7 @@
    "url": "https://openstates.org/person/jay-dean-1gmvOAtFgTADEbgXL4HGul/"
   },
   {
+   "id": "ocd-person/988efb07-ace2-4419-ac40-ccec69ebe875",
    "name": "Jeff Barry",
    "last": "Barry",
    "chamber": "lower",
@@ -1423,6 +1600,7 @@
    "url": "https://openstates.org/person/jeff-barry-4dsAuafVwIpNNlrDsRamH7/"
   },
   {
+   "id": "ocd-person/40a678a3-7d85-486e-bf38-5d070142aa83",
    "name": "Jeff Leach",
    "last": "Leach",
    "chamber": "lower",
@@ -1433,6 +1611,7 @@
    "url": "https://openstates.org/person/jeff-leach-1xzaMV2EwPM52TF8QjI483/"
   },
   {
+   "id": "ocd-person/8eeb1aad-24b6-487b-bbc0-31c2238b1ccd",
    "name": "Jessica Gonz\u00e1lez",
    "last": "Gonz\u00e1lez",
    "chamber": "lower",
@@ -1443,6 +1622,7 @@
    "url": "https://openstates.org/person/jessica-gonzalez-4LgLuI75TLht9VAvRx5bFl/"
   },
   {
+   "id": "ocd-person/45cd43ff-77b3-467c-aa61-890ebee8ece5",
    "name": "Jo Jones",
    "last": "Jones",
    "chamber": "lower",
@@ -1453,6 +1633,7 @@
    "url": "https://openstates.org/person/jo-jones-27iHBbBUHYrhxwRwOGTijt/"
   },
   {
+   "id": "ocd-person/b39cf891-a259-422c-945a-94b65430ea0a",
    "name": "Joanne Shofner",
    "last": "Shofner",
    "chamber": "lower",
@@ -1463,6 +1644,7 @@
    "url": "https://openstates.org/person/joanne-shofner-5SvMTJeeO2je9tl2UB6lEg/"
   },
   {
+   "id": "ocd-person/5898294d-5b10-4aaf-a084-b8522e69623c",
    "name": "Joe Moody",
    "last": "Moody",
    "chamber": "lower",
@@ -1473,6 +1655,7 @@
    "url": "https://openstates.org/person/joe-moody-2hArUDZD2PhWaSb8tM3spY/"
   },
   {
+   "id": "ocd-person/4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
    "name": "John Bryant",
    "last": "Bryant",
    "chamber": "lower",
@@ -1483,6 +1666,7 @@
    "url": "https://openstates.org/person/john-bryant-2NEzEWXWbvkFjE9kG2etu3/"
   },
   {
+   "id": "ocd-person/53b19d1e-5b07-4f6e-87a9-27baecddaf70",
    "name": "John Bucy",
    "last": "Bucy",
    "chamber": "lower",
@@ -1493,6 +1677,7 @@
    "url": "https://openstates.org/person/john-bucy-2XvX2Gab1q2vZlfATWiQbI/"
   },
   {
+   "id": "ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e",
    "name": "John Lujan",
    "last": "Lujan",
    "chamber": "lower",
@@ -1503,6 +1688,7 @@
    "url": "https://openstates.org/person/john-lujan-7fD4DXiFJC3PWeUJXLYBYM/"
   },
   {
+   "id": "ocd-person/f926d7a8-7ec7-4020-9e18-5a475565fd41",
    "name": "John McQueeney",
    "last": "McQueeney",
    "chamber": "lower",
@@ -1513,6 +1699,7 @@
    "url": "https://openstates.org/person/john-mcqueeney-7a8q6hRhWxGOFUd2AOlEgL/"
   },
   {
+   "id": "ocd-person/3cac81cd-62ca-41d6-aa4a-8e4156244dec",
    "name": "John Smithee",
    "last": "Smithee",
    "chamber": "lower",
@@ -1523,6 +1710,7 @@
    "url": "https://openstates.org/person/john-smithee-1qUNHdj4WqnuITnhfQoKcu/"
   },
   {
+   "id": "ocd-person/ab211984-06a9-447c-9ded-564d200bee60",
    "name": "Jon Rosenthal",
    "last": "Rosenthal",
    "chamber": "lower",
@@ -1533,6 +1721,7 @@
    "url": "https://openstates.org/person/jon-rosenthal-5CuoUxiZ9N0T1Me6tWdSdM/"
   },
   {
+   "id": "ocd-person/1ec50565-379f-4a8b-ab18-c54d31df9929",
    "name": "Josey Garcia",
    "last": "Garcia",
    "chamber": "lower",
@@ -1543,6 +1732,7 @@
    "url": "https://openstates.org/person/josey-garcia-w3o8c9GgUrZJb1VsGBPJ3/"
   },
   {
+   "id": "ocd-person/1205faf4-7ced-4d21-aa8c-aad9239e3157",
    "name": "Katrina Pierson",
    "last": "Pierson",
    "chamber": "lower",
@@ -1553,6 +1743,7 @@
    "url": "https://openstates.org/person/katrina-pierson-Y0askJEXZOrUBzIooc0Ax/"
   },
   {
+   "id": "ocd-person/fe47f6d5-2db3-495b-8da6-5cd12e0dc677",
    "name": "Keith Bell",
    "last": "Bell",
    "chamber": "lower",
@@ -1563,6 +1754,7 @@
    "url": "https://openstates.org/person/keith-bell-7jowCfvC3RY1uh7O6rf4q7/"
   },
   {
+   "id": "ocd-person/d9f32e07-7835-4edf-b986-7a2cf16d608b",
    "name": "Ken King",
    "last": "King",
    "chamber": "lower",
@@ -1573,6 +1765,7 @@
    "url": "https://openstates.org/person/ken-king-6dGT2fPdYpitSJ8uSRYMfb/"
   },
   {
+   "id": "ocd-person/2b79c268-eaf3-4915-a0e0-faec03b652d8",
    "name": "Keresa Richardson",
    "last": "Richardson",
    "chamber": "lower",
@@ -1583,6 +1776,7 @@
    "url": "https://openstates.org/person/keresa-richardson-1K2JU2po1vkIOXN1t4RX0C/"
   },
   {
+   "id": "ocd-person/2609ba13-abf1-40b5-9f4c-a4c1135e56e2",
    "name": "Lacey Hull",
    "last": "Hull",
    "chamber": "lower",
@@ -1593,6 +1787,7 @@
    "url": "https://openstates.org/person/lacey-hull-19m9WUYNTAmHtYKajz0Lgo/"
   },
   {
+   "id": "ocd-person/9dc31ea5-fd89-4909-a9bf-d732ea02282a",
    "name": "Lauren Simmons",
    "last": "Simmons",
    "chamber": "lower",
@@ -1603,6 +1798,7 @@
    "url": "https://openstates.org/person/lauren-simmons-4ngxqbcEkR6DUKCeWSVcFe/"
   },
   {
+   "id": "ocd-person/5d3626bb-c865-4c92-a717-a72036c6ce5a",
    "name": "Linda Garcia",
    "last": "Garcia",
    "chamber": "lower",
@@ -1613,6 +1809,7 @@
    "url": "https://openstates.org/person/linda-garcia-2pt25FcJU1kyW70pnmYHMo/"
   },
   {
+   "id": "ocd-person/b91e1420-1732-4063-9f3d-edcc5e71d416",
    "name": "Liz Campos",
    "last": "Campos",
    "chamber": "lower",
@@ -1623,6 +1820,7 @@
    "url": "https://openstates.org/person/liz-campos-5dJKEu2wogEl482P0OkWYA/"
   },
   {
+   "id": "ocd-person/ab3ddc65-0fb9-476b-993f-b3dc4050127e",
    "name": "Lulu Flores",
    "last": "Flores",
    "chamber": "lower",
@@ -1633,6 +1831,7 @@
    "url": "https://openstates.org/person/lulu-flores-5D7xQDNeQ0jzBkA3Ww9bqw/"
   },
   {
+   "id": "ocd-person/e2d786e9-5e46-4807-be42-546203016996",
    "name": "Mando Martinez",
    "last": "Martinez",
    "chamber": "lower",
@@ -1643,6 +1842,7 @@
    "url": "https://openstates.org/person/mando-martinez-6u2lFAvXxONt8F8y4gj7iQ/"
   },
   {
+   "id": "ocd-person/a61b0fd1-9fdf-4b4c-abe6-b790cc856023",
    "name": "Mano DeAyala",
    "last": "DeAyala",
    "chamber": "lower",
@@ -1653,6 +1853,7 @@
    "url": "https://openstates.org/person/mano-deayala-53R5ncPQEqLtRhPEWAOt9v/"
   },
   {
+   "id": "ocd-person/d34eead2-bd19-49ce-8131-6d314d58e6a1",
    "name": "Marc LaHood",
    "last": "LaHood",
    "chamber": "lower",
@@ -1663,6 +1864,7 @@
    "url": "https://openstates.org/person/marc-lahood-6QjRfXf3dGdQpJOcaCta09/"
   },
   {
+   "id": "ocd-person/2c0a4352-9871-4122-97fd-832ec998e907",
    "name": "Mark Dorazio",
    "last": "Dorazio",
    "chamber": "lower",
@@ -1673,6 +1875,7 @@
    "url": "https://openstates.org/person/mark-dorazio-1L6LrK9NbJSoBYF7YlG56F/"
   },
   {
+   "id": "ocd-person/26244d6a-f0d5-4dbe-b9ed-a38df74a7bac",
    "name": "Mary Ann Perez",
    "last": "Perez",
    "chamber": "lower",
@@ -1683,6 +1886,7 @@
    "url": "https://openstates.org/person/mary-ann-perez-19yIW6WXMP0a3D8emRv6Vg/"
   },
   {
+   "id": "ocd-person/93379bbe-5fb3-400f-853a-d0b3553e7772",
    "name": "Mary Gonz\u00e1lez",
    "last": "Gonz\u00e1lez",
    "chamber": "lower",
@@ -1693,6 +1897,7 @@
    "url": "https://openstates.org/person/mary-gonzalez-4TnHgAl7QCLnDENiZr2kp0/"
   },
   {
+   "id": "ocd-person/07951419-b5d5-430b-a3e6-678e1d4aec21",
    "name": "Matt Morgan",
    "last": "Morgan",
    "chamber": "lower",
@@ -1703,6 +1908,7 @@
    "url": "https://openstates.org/person/matt-morgan-EJ4fgoHz1FKXIU9DMXzTl/"
   },
   {
+   "id": "ocd-person/71555c46-28b0-4887-98a1-997dc7482e75",
    "name": "Matt Shaheen",
    "last": "Shaheen",
    "chamber": "lower",
@@ -1713,6 +1919,7 @@
    "url": "https://openstates.org/person/matt-shaheen-3Rr8qqyoXWpXLLm1Lfo5FV/"
   },
   {
+   "id": "ocd-person/b69579f7-74de-4a71-86ba-033264cc5bc7",
    "name": "Mihaela Ple\u0219a",
    "last": "Ple\u0219a",
    "chamber": "lower",
@@ -1723,6 +1930,7 @@
    "url": "https://openstates.org/person/mihaela-plesa-5YWuh4kGYVb16uIW0nJbNf/"
   },
   {
+   "id": "ocd-person/4b70019b-d7c1-4414-bcb1-7bf917081ed5",
    "name": "Mike Olcott",
    "last": "Olcott",
    "chamber": "lower",
@@ -1733,6 +1941,7 @@
    "url": "https://openstates.org/person/mike-olcott-2ILbukr4JhmY9RMBbO2113/"
   },
   {
+   "id": "ocd-person/df010291-7350-4262-9220-4c576730b2db",
    "name": "Mike Schofield",
    "last": "Schofield",
    "chamber": "lower",
@@ -1743,6 +1952,7 @@
    "url": "https://openstates.org/person/mike-schofield-6mnkWw5iZGBI6a8ldg9mvL/"
   },
   {
+   "id": "ocd-person/96dfe856-d5b0-4f7a-86f6-06c2175a4d4a",
    "name": "Mitch Little",
    "last": "Little",
    "chamber": "lower",
@@ -1753,6 +1963,7 @@
    "url": "https://openstates.org/person/mitch-little-4ahAr4DtL9Yhh0u2okGfT0/"
   },
   {
+   "id": "ocd-person/2639e096-d327-4c4d-823f-759b1ce373e0",
    "name": "Morgan Meyer",
    "last": "Meyer",
    "chamber": "lower",
@@ -1763,6 +1974,7 @@
    "url": "https://openstates.org/person/morgan-meyer-1A89ozOBqVfynQWDdWVvEm/"
   },
   {
+   "id": "ocd-person/ea169f77-0bd8-4ca0-ac59-f894c9a09e71",
    "name": "Nicole Collier",
    "last": "Collier",
    "chamber": "lower",
@@ -1773,6 +1985,7 @@
    "url": "https://openstates.org/person/nicole-collier-77iXg734BVMNkU41fjyi6z/"
   },
   {
+   "id": "ocd-person/896e8f9c-7dca-4f7d-8554-c0324cfa7265",
    "name": "Oscar Longoria",
    "last": "Longoria",
    "chamber": "lower",
@@ -1783,6 +1996,7 @@
    "url": "https://openstates.org/person/oscar-longoria-4BKTT4xorYeYr1wMkxyKxx/"
   },
   {
+   "id": "ocd-person/0e79cc57-2894-432e-9aca-505a41d4de2c",
    "name": "Pat Curry",
    "last": "Curry",
    "chamber": "lower",
@@ -1793,6 +2007,7 @@
    "url": "https://openstates.org/person/pat-curry-RJYNXyzUoScKiwN9wdUqK/"
   },
   {
+   "id": "ocd-person/89b43853-82e0-434c-9946-4fd9057e1842",
    "name": "Paul Dyson",
    "last": "Dyson",
    "chamber": "lower",
@@ -1803,6 +2018,7 @@
    "url": "https://openstates.org/person/paul-dyson-4BqJC1DOSmg7EM24sgGAa2/"
   },
   {
+   "id": "ocd-person/51a281ff-2983-4b4b-baf4-63ee17812835",
    "name": "Penny Morales Shaw",
    "last": "Morales Shaw",
    "chamber": "lower",
@@ -1813,6 +2029,7 @@
    "url": "https://openstates.org/person/penny-morales-shaw-2U2dyRsG0IIIuugOuXoZ8v/"
   },
   {
+   "id": "ocd-person/12d67093-ab4c-425d-afa3-e5777db09d1c",
    "name": "Philip Cortez",
    "last": "Cortez",
    "chamber": "lower",
@@ -1823,6 +2040,7 @@
    "url": "https://openstates.org/person/philip-cortez-ZXrOAeO9EGsnJ7yhj5IfU/"
   },
   {
+   "id": "ocd-person/f72eb41b-2ff9-434f-96cf-75b9724289ab",
    "name": "Rafael Anch\u00eda",
    "last": "Anch\u00eda",
    "chamber": "lower",
@@ -1833,6 +2051,7 @@
    "url": "https://openstates.org/person/rafael-anchia-7WQRnQhrrm4ND0zRGiWLHv/"
   },
   {
+   "id": "ocd-person/c0fc4283-3ed5-4165-a066-80de16f492b7",
    "name": "Ramon Romero",
    "last": "Romero",
    "chamber": "lower",
@@ -1843,6 +2062,7 @@
    "url": "https://openstates.org/person/ramon-romero-5s9oD1Li7RkEVU6A9BHOJr/"
   },
   {
+   "id": "ocd-person/01ce2f6b-0500-4baa-a47f-386f9c6286b0",
    "name": "Ray Lopez",
    "last": "Lopez",
    "chamber": "lower",
@@ -1853,6 +2073,7 @@
    "url": "https://openstates.org/person/ray-lopez-3PDakmbke2qGFj9NugaP2/"
   },
   {
+   "id": "ocd-person/69ef7d69-9a5e-42be-b463-8873cb52ad10",
    "name": "Rhetta Bowers",
    "last": "Bowers",
    "chamber": "lower",
@@ -1863,6 +2084,7 @@
    "url": "https://openstates.org/person/rhetta-bowers-3Dtdm0HORr0z2lEDI19v5k/"
   },
   {
+   "id": "ocd-person/f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0",
    "name": "Richard Hayes",
    "last": "Hayes",
    "chamber": "lower",
@@ -1873,6 +2095,7 @@
    "url": "https://openstates.org/person/richard-hayes-7ZclW0Wm0f4rjUhsqeHops/"
   },
   {
+   "id": "ocd-person/d4a94a68-02a7-44c0-901f-9cd57350229a",
    "name": "Richard Raymond",
    "last": "Raymond",
    "chamber": "lower",
@@ -1883,6 +2106,7 @@
    "url": "https://openstates.org/person/richard-raymond-6THjq7ClM4NWuyyZZA8sbC/"
   },
   {
+   "id": "ocd-person/72bad853-b403-49c2-9a99-32c5fb3222c7",
    "name": "Ron Reynolds",
    "last": "Reynolds",
    "chamber": "lower",
@@ -1893,6 +2117,7 @@
    "url": "https://openstates.org/person/ron-reynolds-3UUVqdK1RyeuylIhwkavF1/"
   },
   {
+   "id": "ocd-person/f0ede995-2253-4f7b-a922-6da34e4de194",
    "name": "Ryan Guillen",
    "last": "Guillen",
    "chamber": "lower",
@@ -1903,6 +2128,7 @@
    "url": "https://openstates.org/person/ryan-guillen-7Kcsr1ZDYt5ljegIugHxno/"
   },
   {
+   "id": "ocd-person/4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
    "name": "Salman Bhojani",
    "last": "Bhojani",
    "chamber": "lower",
@@ -1913,6 +2139,7 @@
    "url": "https://openstates.org/person/salman-bhojani-2QO8ta5ILYJnOLLKfJTgHW/"
   },
   {
+   "id": "ocd-person/2db06a9d-ae17-4881-98b4-5172fdfca19f",
    "name": "Sam Harless",
    "last": "Harless",
    "chamber": "lower",
@@ -1923,6 +2150,7 @@
    "url": "https://openstates.org/person/sam-harless-1ODHBoDFtcSyF12gCDRWsJ/"
   },
   {
+   "id": "ocd-person/ace50d18-fc98-4460-9d90-928c0e88c79a",
    "name": "Senfronia Thompson",
    "last": "Thompson",
    "chamber": "lower",
@@ -1933,6 +2161,7 @@
    "url": "https://openstates.org/person/senfronia-thompson-5GFM7yxyoshrUHoeWNu1j0/"
   },
   {
+   "id": "ocd-person/b7c4e0e7-4949-4dff-bc4c-fdaaada3f37d",
    "name": "Sergio Mu\u00f1oz",
    "last": "Mu\u00f1oz",
    "chamber": "lower",
@@ -1943,6 +2172,7 @@
    "url": "https://openstates.org/person/sergio-munoz-5alZJSLjLtwUQoZ4ePQeEv/"
   },
   {
+   "id": "ocd-person/ddebb940-33f9-4b5c-a8fa-e22c63a594e9",
    "name": "Shelby Slawson",
    "last": "Slawson",
    "chamber": "lower",
@@ -1953,6 +2183,7 @@
    "url": "https://openstates.org/person/shelby-slawson-6kl1sLPi9gN22KF7vUCdyb/"
   },
   {
+   "id": "ocd-person/89e814c4-6091-4156-b3b5-42a7980f8b4d",
    "name": "Shelley Luther",
    "last": "Luther",
    "chamber": "lower",
@@ -1963,6 +2194,7 @@
    "url": "https://openstates.org/person/shelley-luther-4CE0d4s4hacV6LFPf6T8fd/"
   },
   {
+   "id": "ocd-person/97805dd7-1f42-482c-bac3-049dfccda311",
    "name": "Sheryl Cole",
    "last": "Cole",
    "chamber": "lower",
@@ -1973,6 +2205,7 @@
    "url": "https://openstates.org/person/sheryl-cole-4bsVJRbKhSVIJzr7tYXRPV/"
   },
   {
+   "id": "ocd-person/97fc1e34-35fb-470f-a098-4ba8f0c3c8d4",
    "name": "Stan Gerdes",
    "last": "Gerdes",
    "chamber": "lower",
@@ -1983,6 +2216,7 @@
    "url": "https://openstates.org/person/stan-gerdes-4cn3hA6qIM3NQCGwWAc97E/"
   },
   {
+   "id": "ocd-person/2662f888-95e0-4de3-be5b-3d023623c447",
    "name": "Stan Kitzman",
    "last": "Kitzman",
    "chamber": "lower",
@@ -1993,6 +2227,7 @@
    "url": "https://openstates.org/person/stan-kitzman-1AQwAWpq7Ot9g0Iofnyb4h/"
   },
   {
+   "id": "ocd-person/a4e4115b-d488-4e93-8354-80e361c0c260",
    "name": "Stan Lambert",
    "last": "Lambert",
    "chamber": "lower",
@@ -2003,6 +2238,7 @@
    "url": "https://openstates.org/person/stan-lambert-518y4TDpzStPupIFO389Im/"
   },
   {
+   "id": "ocd-person/6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9",
    "name": "Steve Toth",
    "last": "Toth",
    "chamber": "lower",
@@ -2013,6 +2249,7 @@
    "url": "https://openstates.org/person/steve-toth-3IjvSsdi2tdYfcR8klh7cn/"
   },
   {
+   "id": "ocd-person/51927936-c6fc-453b-8afd-5f0b53de7d46",
    "name": "Suleman Lalani",
    "last": "Lalani",
    "chamber": "lower",
@@ -2023,6 +2260,7 @@
    "url": "https://openstates.org/person/suleman-lalani-2TvJem0j8KNSWruQjz5xSA/"
   },
   {
+   "id": "ocd-person/cee6cb7a-8d88-4c34-be27-dd10d1f31768",
    "name": "Terri Leo-Wilson",
    "last": "Leo-Wilson",
    "chamber": "lower",
@@ -2033,6 +2271,7 @@
    "url": "https://openstates.org/person/terri-leo-wilson-6IPtMHxpr1eXiw8p82O7bs/"
   },
   {
+   "id": "ocd-person/3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
    "name": "Terry Canales",
    "last": "Canales",
    "chamber": "lower",
@@ -2043,6 +2282,7 @@
    "url": "https://openstates.org/person/terry-canales-1tXksvPlOeOnYzwnDf3urC/"
   },
   {
+   "id": "ocd-person/bdecc388-4028-48e2-b211-75c59c1c5ec2",
    "name": "Terry Meza",
    "last": "Meza",
    "chamber": "lower",
@@ -2053,6 +2293,7 @@
    "url": "https://openstates.org/person/terry-meza-5mNkZS63TehaCACWpBaLwo/"
   },
   {
+   "id": "ocd-person/ec19bc97-3146-4100-8294-329b88aec0e8",
    "name": "Terry Wilson",
    "last": "Wilson",
    "chamber": "lower",
@@ -2063,6 +2304,7 @@
    "url": "https://openstates.org/person/terry-wilson-7BVwx7qkzBjc3QW9GRLS0m/"
   },
   {
+   "id": "ocd-person/9447575b-d8a1-45dd-bd68-77b12fe347ab",
    "name": "Todd Hunter",
    "last": "Hunter",
    "chamber": "lower",
@@ -2073,6 +2315,7 @@
    "url": "https://openstates.org/person/todd-hunter-4VnSyoez0J0shGNvdmMiBX/"
   },
   {
+   "id": "ocd-person/d4d5c127-1ef6-445d-a89b-d9f02c812365",
    "name": "Tom Craddick",
    "last": "Craddick",
    "chamber": "lower",
@@ -2083,6 +2326,7 @@
    "url": "https://openstates.org/person/tom-craddick-6Tc3gLCFDTTU54frcS5K21/"
   },
   {
+   "id": "ocd-person/79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf",
    "name": "Tom Oliverson",
    "last": "Oliverson",
    "chamber": "lower",
@@ -2093,6 +2337,7 @@
    "url": "https://openstates.org/person/tom-oliverson-3iCuZ4nNbLLJmcNwsX1UGV/"
   },
   {
+   "id": "ocd-person/0acfbb85-b501-45ce-9a9b-90537090a455",
    "name": "Toni Rose",
    "last": "Rose",
    "chamber": "lower",
@@ -2103,6 +2348,7 @@
    "url": "https://openstates.org/person/toni-rose-KOr9QdcLCW03MSOSgdu2H/"
   },
   {
+   "id": "ocd-person/1ca78d00-1ede-4486-b14e-16bd81ba73e4",
    "name": "Tony Tinderholt",
    "last": "Tinderholt",
    "chamber": "lower",
@@ -2113,6 +2359,7 @@
    "url": "https://openstates.org/person/tony-tinderholt-s4M4lEvi5eIA8e7MOjb9A/"
   },
   {
+   "id": "ocd-person/68f05872-16c8-4d3a-ab5f-ea667ca52b27",
    "name": "Trent Ashby",
    "last": "Ashby",
    "chamber": "lower",
@@ -2123,6 +2370,7 @@
    "url": "https://openstates.org/person/trent-ashby-3C12UXTyGDcQY96cHRkQsB/"
   },
   {
+   "id": "ocd-person/07f5e898-8d5d-435a-bf97-7bfb26fce5ac",
    "name": "Trey Martinez Fischer",
    "last": "Martinez Fischer",
    "chamber": "lower",
@@ -2133,6 +2381,7 @@
    "url": "https://openstates.org/person/trey-martinez-fischer-F1KGJ53zMGeG2GeS2KhGW/"
   },
   {
+   "id": "ocd-person/afd236d4-4266-4777-8d3d-be7616a7e43f",
    "name": "Trey Wharton",
    "last": "Wharton",
    "chamber": "lower",
@@ -2143,6 +2392,7 @@
    "url": "https://openstates.org/person/trey-wharton-5LliyJvA3scedBmmPbeLOh/"
   },
   {
+   "id": "ocd-person/7298c6a9-c6be-41cd-a2ba-0cc79c851373",
    "name": "Valoree Swanson",
    "last": "Swanson",
    "chamber": "lower",
@@ -2153,6 +2403,7 @@
    "url": "https://openstates.org/person/valoree-swanson-3UEwXBNvxX52ng4vvI2gJ1/"
   },
   {
+   "id": "ocd-person/6b2d7f89-d7e0-44d1-b861-3167915f6925",
    "name": "Venton Jones",
    "last": "Jones",
    "chamber": "lower",
@@ -2163,6 +2414,7 @@
    "url": "https://openstates.org/person/venton-jones-3GEyFIV4XezENn2p26LU61/"
   },
   {
+   "id": "ocd-person/25157308-7474-4600-8b83-173d79e16a21",
    "name": "Vikki Goodwin",
    "last": "Goodwin",
    "chamber": "lower",
@@ -2173,6 +2425,7 @@
    "url": "https://openstates.org/person/vikki-goodwin-17yW91mdXe0FDToVk9ZTPd/"
   },
   {
+   "id": "ocd-person/5236ee6e-a57c-4d81-90b4-50a9abde8e5e",
    "name": "Vince Perez",
    "last": "Perez",
    "chamber": "lower",
@@ -2183,6 +2436,7 @@
    "url": "https://openstates.org/person/vince-perez-2V8TQ3pvHhWXav1EHIKg5W/"
   },
   {
+   "id": "ocd-person/436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68",
    "name": "Wes Virdell",
    "last": "Virdell",
    "chamber": "lower",
@@ -2193,6 +2447,7 @@
    "url": "https://openstates.org/person/wes-virdell-23DFJHt0Ct2I1zvvCLF4cC/"
   },
   {
+   "id": "ocd-person/e7a379ec-9de2-48a2-918b-5ba58e1fd3f3",
    "name": "Will Metcalf",
    "last": "Metcalf",
    "chamber": "lower",
@@ -2203,6 +2458,7 @@
    "url": "https://openstates.org/person/will-metcalf-735w3VXAQCroon8iBUHEyx/"
   },
   {
+   "id": "ocd-person/3f38bf62-86ba-4833-9737-2e084ae6255d",
    "name": "Yvonne Davis",
    "last": "Davis",
    "chamber": "lower",
