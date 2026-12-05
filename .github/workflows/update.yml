@@ -3,9 +3,9 @@ name: Update data
 
 on:
   schedule:
-    - cron: "7 * * * *"      # every hour: bills
+    - cron: "7 */2 * * *"      # every 2 hours: bills
     - cron: "23 9 * * *"     # once a day: roster + scorecard
-    - cron: "41 */6 * * *"   # every 6 hours: hearings
+    - cron: "41 11,23 * * *"   # twice a day: hearings
   workflow_dispatch:
 
 permissions:
@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   bills:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 * * * *'
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 */2 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -53,7 +53,7 @@ jobs:
 
   hearings:
     needs: bills
-    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 */6 * * *') }}
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 11,23 * * *') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
