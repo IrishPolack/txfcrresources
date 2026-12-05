@@ -1,4 +1,5 @@
 name: Update data
+# Jobs run one after another on manual runs: Open States allows only 10 requests/min per key.
 
 on:
   schedule:
@@ -27,7 +28,8 @@ jobs:
           git diff --cached --quiet || (git commit -m "Update bills" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done)
 
   roster:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *'
+    needs: hearings
+    if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -50,7 +52,8 @@ jobs:
           git diff --cached --quiet || (git commit -m "Update scorecard" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done)
 
   hearings:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '41 */6 * * *'
+    needs: bills
+    if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 */6 * * *') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
