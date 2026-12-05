@@ -5,7 +5,6 @@ on:
   schedule:
     - cron: "7 */2 * * *"      # every 2 hours: bills
     - cron: "23 9 * * *"     # once a day: roster + scorecard
-    - cron: "41 11,23 * * *"   # twice a day: hearings
   workflow_dispatch:
 
 permissions:
@@ -28,7 +27,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Update bills" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done)
 
   roster:
-    needs: hearings
+    needs: bills
     if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23 9 * * *') }}
     runs-on: ubuntu-latest
     steps:
@@ -50,20 +49,3 @@ jobs:
       - run: |
           git add data/scorecard.json
           git diff --cached --quiet || (git commit -m "Update scorecard" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done)
-
-  hearings:
-    needs: bills
-    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '41 11,23 * * *') }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: pip install pyyaml
-      - run: python update_hearings.py
-        env:
-          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
-          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
-      - run: |
-          git config user.name "tracker-bot"
-          git config user.email "tracker-bot@users.noreply.github.com"
-          git add data/hearings.json
-          git diff --cached --quiet || (git commit -m "Update hearings" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done)
