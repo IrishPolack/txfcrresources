@@ -1,121 +1,373 @@
 {
- "updated": "2026-12-08T01:52:59.441275+00:00",
+ "updated": "2026-12-08T13:07:34.471493+00:00",
  "bills": [
   {
    "jur": "US",
-   "id": "HR 3670",
-   "title": "IHS Provider Expansion Act",
-   "status": "Subcommittee Hearings Held",
-   "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3670",
+   "id": "S 5224",
+   "title": "Runway SAFE-T Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 756.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5224",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 1364",
-   "title": "Supporting American Allies Act",
+   "id": "S 4573",
+   "title": "Regional Great Lakes Partnership Act of 2026",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 736.",
+   "date": "2026-11-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4573",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3175",
+   "title": "CIPZIP Act of 2025",
+   "status": "Passed Senate with an amendment by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 4931",
+   "title": "National Park System Long-Term Lease Investment Act",
+   "status": "Passed Senate with an amendment by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4931",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3885",
+   "title": "Aviation Innovation and Global Competitiveness Act",
+   "status": "Passed Senate with an amendment by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3885",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 572",
+   "title": "Shadow Wolves Improvement Act",
+   "status": "Passed Senate with an amendment by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/572",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4784",
+   "title": "National Defense Authorization Act for Fiscal Year 2027",
+   "status": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
+   "date": "2026-07-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2955",
+   "title": "Forced Abortion Prevention and Accountability Act",
+   "status": "Read twice and referred to the Committee on the Judiciary.",
+   "date": "2025-09-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2955",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4281",
+   "title": "Multilateral Alignment of Technology Controls on Hardware (MATCH) Act",
+   "status": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2026-04-13",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4281",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5608",
+   "title": "Secure Rural Schools Reauthorization Act of 2026",
+   "status": "Read twice and referred to the Committee on Energy and Natural Resources.",
+   "date": "2026-09-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5608",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5076",
+   "title": "Supreme Court Biennial Appointments and Term Limits Act of 2026",
+   "status": "Read twice and referred to the Committee on the Judiciary.",
+   "date": "2026-07-22",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5076",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5289",
+   "title": "Right to Worship Act",
+   "status": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+   "date": "2026-12-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5289",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4429",
+   "title": "Connected Vehicle Security Act of 2026",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671.",
+   "date": "2026-09-22",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 696",
+   "title": "Protecting Our Guests During Hostilities in Ukraine Act",
+   "status": "Read twice and referred to the Committee on the Judiciary. (text: CR S1314)",
+   "date": "2025-02-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/696",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 921",
+   "title": "Tyler\u2019s Law",
+   "status": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1735",
+   "title": "Permitting Transparency and Accountability Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 769.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1735",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4845",
+   "title": "Protect Our Polls Act",
+   "status": "Read twice and referred to the Committee on the Judiciary.",
+   "date": "2026-06-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4845",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2918",
+   "title": "REPO Implementation Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 243.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2918",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1406",
+   "title": "SOAR Act of 2025",
    "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2025-04-09",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1364",
+   "date": "2025-04-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1406",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 226",
-   "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/226",
+   "id": "S 4631",
+   "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
+   "status": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4631",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2389",
-   "title": "Quinault Indian Nation Land Transfer Act",
-   "status": "Committee on Indian Affairs. Hearings held.",
-   "date": "2026-06-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2389",
+   "id": "SJRES 210",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+   "status": "Indefinitely postponed by Senate by Unanimous Consent.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/210",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2916",
-   "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 748.",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2916",
+   "id": "SRES 979",
+   "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+   "status": "Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/979",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2088",
-   "title": "Thriving Communities Act of 2025",
-   "status": "Referred to the Subcommittee on Highways and Transit.",
-   "date": "2025-03-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2088",
+   "id": "SRES 865",
+   "title": "A resolution expressing the sense of the Senate that the People's Republic of China has engaged in the arbitrary or wrongful detention of American academics and has otherwise harmed the prospects for scientific collaboration and people-to-people exchanges between the United States and the People's Republic of China.",
+   "status": "Referred to the Committee on Foreign Relations. (text: CR S4802)",
+   "date": "2026-09-17",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/865",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 3859",
-   "title": "A bill to amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 with respect to future membership in the Catawba Indian Nation.",
-   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3859",
+   "id": "SJRES 209",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "status": "Indefinitely postponed by Senate by Unanimous Consent.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/209",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2796",
-   "title": "Yuhaaviatam of San Manuel Nation Land Exchange Act",
-   "status": "Committee on Indian Affairs. Hearings held.",
-   "date": "2026-06-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2796",
+   "id": "SRES 932",
+   "title": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+   "status": "Referred to the Committee on Foreign Relations. (text: CR S5266-5267)",
+   "date": "2026-09-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/932",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 1975",
-   "title": "BEAD FEE Act of 2025",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-03-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1975",
+   "id": "SRES 985",
+   "title": "A resolution recognizing the importance of Promise Neighborhoods in strengthening communities, supporting families, and improving cradle-to-career outcomes for children, and designating December 6, 2026, through December 12, 2026, as \"National Promise Neighborhoods Week\".",
+   "status": "Referred to the Committee on the Judiciary.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/985",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3620",
-   "title": "Southcentral Foundation Land Transfer Act of 2025",
-   "status": "Became Public Law No: 119-130.",
-   "date": "2026-10-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3620",
+   "id": "S 14",
+   "title": "A bill to enhance public visibility of the methodologies that the Bureau of Labor Statistics uses for assessing nonresponse bias and other sources of statistical error, and for other purposes.",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/14",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 548",
-   "title": "HSA Modernization Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-01-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/548",
+   "id": "S 5865",
+   "title": "A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes.",
+   "status": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 770.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5865",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3599",
-   "title": "Joint Reserve Detachment (JRD) Formalization Act",
-   "status": "Referred to the House Committee on Armed Services.",
-   "date": "2025-05-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3599",
+   "id": "SRES 977",
+   "title": "A resolution recognizing the 85th anniversary of the Civil Air Patrol.",
+   "status": "Referred to the Committee on the Judiciary. (text: CR S5892)",
+   "date": "2026-12-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/977",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 1750",
-   "title": "Poarch Band of Creek Indians Parity Act",
-   "status": "Committee on Indian Affairs. Hearings held.",
-   "date": "2026-09-23",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1750",
+   "id": "S 5855",
+   "title": "A bill to amend the Internal Revenue Code of 1986 to establish a framework for Catastrophe-Linked Assets and Securities Investment and Issuance Conduits to enhance domestic investment in catastrophic risk instruments.",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5855",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 12",
+   "title": "A bill to extend and improve expiring prepared and response authorities of the Department of Health and Human Services.",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/12",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 987",
+   "title": "A resolution designating the week beginning on October 10, 2026, as \"National Wildlife Refuge Week\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/987",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 11",
+   "title": "A bill to amend title XIX of the Social Security Act to allow States to make medical assistance available to inmates during the 30-day period preceding their release.",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/11",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 13",
+   "title": "A bill to except quotations of fixed-income securities from certain regulatory requirements, and for other purposes.",
+   "status": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/13",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 986",
+   "title": "A resolution designating December 2026 as \"National Homeless Children and Youth Awareness Month\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/986",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 988",
+   "title": "A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the military history and national security of the United States.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/988",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 15",
+   "title": "A bill to direct the Secretary of the Interior to conduct a study on alternative habitat for certain manatees, and for other purposes.",
+   "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "date": "2026-12-07",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/15",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11240",
+   "title": "Hemp Guardrails Act",
+   "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Agriculture, Veterans' Affairs, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-12-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11240",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4103",
+   "title": "Save Our Sequoias Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 761.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4103",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2709",
+   "title": "Save Our Sequoias Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 767.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HJRES 213",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+   "status": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
    "watch": false
   },
   {
@@ -129,74 +381,29 @@
   },
   {
    "jur": "US",
-   "id": "HR 146",
-   "title": "Prohibition on IOER Act of 2025",
-   "status": "Referred to the House Committee on Financial Services.",
-   "date": "2025-01-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/146",
+   "id": "HR 411",
+   "title": "Keweenaw Bay Indian Community Land Claim Settlement Act of 2025",
+   "status": "Subcommittee Hearings Held",
+   "date": "2025-06-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/411",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 4053",
-   "title": "A bill to take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
-   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4053",
+   "id": "HR 2088",
+   "title": "Thriving Communities Act of 2025",
+   "status": "Referred to the Subcommittee on Highways and Transit.",
+   "date": "2025-03-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2088",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 453",
-   "title": "Religious Insignia on Dog Tags Act",
-   "status": "Referred to the House Committee on Armed Services.",
-   "date": "2025-01-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/453",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 3219",
-   "title": "Albuquerque Indian School Act of 2026",
-   "status": "Held at the desk.",
-   "date": "2026-10-05",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 4881",
-   "title": "SWIFT VOTE Act",
-   "status": "Referred to the House Committee on House Administration.",
-   "date": "2025-08-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4881",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 3475",
-   "title": "A bill to authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
-   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3475",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2400",
-   "title": "Pit River Land Transfer Act of 2026",
-   "status": "Became Public Law No: 119-151.",
+   "id": "HR 2916",
+   "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 748.",
    "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 2871",
-   "title": "Pit River Land Transfer Act of 2025",
-   "status": "Committee on Indian Affairs. Hearings held.",
-   "date": "2026-06-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2871",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2916",
    "watch": false
   },
   {
@@ -210,38 +417,182 @@
   },
   {
    "jur": "US",
-   "id": "HR 5202",
-   "title": "BABIES Act",
+   "id": "HR 3599",
+   "title": "Joint Reserve Detachment (JRD) Formalization Act",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2025-05-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3599",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3219",
+   "title": "Albuquerque Indian School Act of 2026",
+   "status": "Held at the desk.",
+   "date": "2026-10-05",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1750",
+   "title": "Poarch Band of Creek Indians Parity Act",
+   "status": "Committee on Indian Affairs. Hearings held.",
+   "date": "2026-09-23",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1750",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 226",
+   "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/226",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 548",
+   "title": "HSA Modernization Act",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2025-01-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/548",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2389",
+   "title": "Quinault Indian Nation Land Transfer Act",
+   "status": "Committee on Indian Affairs. Hearings held.",
+   "date": "2026-06-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2389",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 630",
+   "title": "Quapaw Tribal Settlement Act of 2025",
+   "status": "Committee on Indian Affairs. Hearings held.",
+   "date": "2026-06-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/630",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3620",
+   "title": "Southcentral Foundation Land Transfer Act of 2025",
+   "status": "Became Public Law No: 119-130.",
+   "date": "2026-10-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3620",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2871",
+   "title": "Pit River Land Transfer Act of 2025",
+   "status": "Committee on Indian Affairs. Hearings held.",
+   "date": "2026-06-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2871",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 4881",
+   "title": "SWIFT VOTE Act",
+   "status": "Referred to the House Committee on House Administration.",
+   "date": "2025-08-05",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4881",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3859",
+   "title": "A bill to amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 with respect to future membership in the Catawba Indian Nation.",
+   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3859",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1975",
+   "title": "BEAD FEE Act of 2025",
    "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-09-08",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5202",
+   "date": "2025-03-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1975",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 5155",
-   "title": "American Hiring Transparency Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-07-28",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5155",
+   "id": "S 2796",
+   "title": "Yuhaaviatam of San Manuel Nation Land Exchange Act",
+   "status": "Committee on Indian Affairs. Hearings held.",
+   "date": "2026-06-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2796",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 4751",
-   "title": "To amend the Virginia Graeme Baker Pool and Spa Safety Act to reauthorize certain programs, and for other purposes.",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-07-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4751",
+   "id": "HR 3670",
+   "title": "IHS Provider Expansion Act",
+   "status": "Subcommittee Hearings Held",
+   "date": "2025-06-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3670",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 7877",
-   "title": "Shane DiGiovanna Act",
-   "status": "Sponsor introductory remarks on measure. (CR H2535)",
-   "date": "2026-03-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7877",
+   "id": "S 4053",
+   "title": "A bill to take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4053",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2400",
+   "title": "Pit River Land Transfer Act of 2026",
+   "status": "Became Public Law No: 119-151.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1364",
+   "title": "Supporting American Allies Act",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2025-04-09",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1364",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 146",
+   "title": "Prohibition on IOER Act of 2025",
+   "status": "Referred to the House Committee on Financial Services.",
+   "date": "2025-01-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/146",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 453",
+   "title": "Religious Insignia on Dog Tags Act",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2025-01-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/453",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3475",
+   "title": "A bill to authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+   "status": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+   "date": "2026-11-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3475",
    "watch": false
   },
   {
@@ -255,11 +606,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 411",
-   "title": "Keweenaw Bay Indian Community Land Claim Settlement Act of 2025",
-   "status": "Subcommittee Hearings Held",
-   "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/411",
+   "id": "HR 5202",
+   "title": "BABIES Act",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2025-09-08",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5202",
    "watch": false
   },
   {
@@ -282,20 +633,20 @@
   },
   {
    "jur": "US",
-   "id": "S 630",
-   "title": "Quapaw Tribal Settlement Act of 2025",
-   "status": "Committee on Indian Affairs. Hearings held.",
-   "date": "2026-06-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/630",
+   "id": "S 5155",
+   "title": "American Hiring Transparency Act",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-07-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5155",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 7866",
-   "title": "American Lending Fairness Act of 2026",
-   "status": "Placed on the Union Calendar, Calendar No. 788.",
-   "date": "2026-11-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7866",
+   "id": "HR 4751",
+   "title": "To amend the Virginia Graeme Baker Pool and Spa Safety Act to reauthorize certain programs, and for other purposes.",
+   "status": "Referred to the House Committee on Energy and Commerce.",
+   "date": "2025-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4751",
    "watch": false
   },
   {
@@ -309,38 +660,29 @@
   },
   {
    "jur": "US",
+   "id": "HR 7866",
+   "title": "American Lending Fairness Act of 2026",
+   "status": "Placed on the Union Calendar, Calendar No. 788.",
+   "date": "2026-11-24",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7866",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 7877",
+   "title": "Shane DiGiovanna Act",
+   "status": "Sponsor introductory remarks on measure. (CR H2535)",
+   "date": "2026-03-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7877",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "HR 5682",
    "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 750.",
    "date": "2026-12-02",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5682",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 7891",
-   "title": "Student Aid Fraud Oversight and Accountability Act of 2026",
-   "status": "Placed on the Union Calendar, Calendar No. 582.",
-   "date": "2026-05-26",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7891",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1409",
-   "title": "Public Safety Officer Concussion and Traumatic Brain Injury Health Act of 2025",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2025-04-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1409",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 3663",
-   "title": "NDO Fairness Act of 2026",
-   "status": "Read twice and referred to the Committee on the Judiciary.",
-   "date": "2026-01-15",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3663",
    "watch": false
   },
   {
@@ -354,15 +696,6 @@
   },
   {
    "jur": "US",
-   "id": "HR 6484",
-   "title": "Kids Online Safety Act",
-   "status": "Forwarded by Subcommittee to Full Committee in the Nature of a Substitute (Amended) by the Yeas and Nays: 13 - 10.",
-   "date": "2025-12-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6484",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 2073",
    "title": "State Public Option Act",
    "status": "Read twice and referred to the Committee on Finance.",
@@ -372,11 +705,317 @@
   },
   {
    "jur": "US",
+   "id": "S 3663",
+   "title": "NDO Fairness Act of 2026",
+   "status": "Read twice and referred to the Committee on the Judiciary.",
+   "date": "2026-01-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3663",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 6484",
+   "title": "Kids Online Safety Act",
+   "status": "Forwarded by Subcommittee to Full Committee in the Nature of a Substitute (Amended) by the Yeas and Nays: 13 - 10.",
+   "date": "2025-12-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6484",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 7891",
+   "title": "Student Aid Fraud Oversight and Accountability Act of 2026",
+   "status": "Placed on the Union Calendar, Calendar No. 582.",
+   "date": "2026-05-26",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7891",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "S 1748",
    "title": "Kids Online Safety Act",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 751.",
    "date": "2026-12-03",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1409",
+   "title": "Public Safety Officer Concussion and Traumatic Brain Injury Health Act of 2025",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2025-04-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1409",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11209",
+   "title": "Fairness and Certainty in Reclamation Act of 2026",
+   "status": "Referred to the House Committee on Natural Resources.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11209",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11216",
+   "title": "WARP Act of 2026",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11214",
+   "title": "Monetary Metals Tax Neutrality Act of 2026",
+   "status": "Referred to the House Committee on Ways and Means.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11214",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11211",
+   "title": "Military Press Independence Act of 2026",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11211",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11218",
+   "title": "SHIELD Africa Act",
+   "status": "Referred to the House Committee on Foreign Affairs.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11218",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11215",
+   "title": "School Hunger Elimination Act of 2026",
+   "status": "Referred to the House Committee on Education and Workforce.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11215",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11210",
+   "title": "Protecting Pentagon Press Freedom Act of 2026",
+   "status": "Referred to the House Committee on Armed Services.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11210",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5839",
+   "title": "No Social Security for Rich Kids Act",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5839",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5834",
+   "title": "Health Workforce Pipeline Act of 2026",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-12-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5834",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11237",
+   "title": "CLEAN Mergers Act",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-12-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11237",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11191",
+   "title": "Justice and Mental Health Collaboration Program Reauthorization Act of 2026.",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11191",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11207",
+   "title": "Medicare Safe Step Act of 2026",
+   "status": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11207",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11224",
+   "title": "Homes Act of 2026",
+   "status": "Referred to the House Committee on Financial Services.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11224",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11208",
+   "title": "Consumer Health and Marketplace Safety Act",
+   "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11208",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5833",
+   "title": "Fair Attendance Policy and Practices Act",
+   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "date": "2026-12-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5833",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5832",
+   "title": "Fair Elections Now Act of 2026",
+   "status": "Read twice and referred to the Committee on Finance. (Sponsor introductory remarks on measure: CR S5884-5885; text: CR S5885-5891)",
+   "date": "2026-12-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5832",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5846",
+   "title": "Settlement Agreement Information Database Act of 2026",
+   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5846",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3929",
+   "title": "Air Traffic Situational Awareness Enhancement Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 752.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3929",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5841",
+   "title": "Biotechnology Diplomacy Leadership Act of 2026",
+   "status": "Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory remarks on measure: CR S5927)",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5841",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5847",
+   "title": "Rural Opportunity Fairness Act of 2026",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5847",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4767",
+   "title": "Renewing the African American Civil Rights Network Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 764.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5860",
+   "title": "KiND Care at VA Act",
+   "status": "Read twice and referred to the Committee on Veterans' Affairs.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5860",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5842",
+   "title": "SECURE Health Act",
+   "status": "Read twice and referred to the Committee on Foreign Relations.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5842",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5843",
+   "title": "Diagnostic Accuracy in Sepsis Act of 2026",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5843",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 4489",
+   "title": "Dry-Redwater Regional Water Authorization Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 762.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4489",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HRES 1684",
+   "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1684",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5848",
+   "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+   "status": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S5932-5934; text: CR S5933-5934)",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 984",
+   "title": "A resolution commemorating 1 year since the tragic act of violence on September 10, 2025, in Evergreen, Colorado, recognizing the victims, survivors, and responders, and expressing condolences and support to their families and their communities.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6002; text: CR S5979)",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/984",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 982",
+   "title": "A resolution to constitute the majority party's membership on certain committees for the One Hundred Nineteenth Congress, or until their successors are chosen.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S5932; text: CR S5979)",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/982",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5837",
+   "title": "A bill to amend the Internal Revenue Code of 1986 to provide a greater exclusion of gain from the sale of a principal residence for certain long-time homeowners.",
+   "status": "Read twice and referred to the Committee on Finance.",
+   "date": "2026-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5837",
    "watch": false
   },
   {
@@ -713,642 +1352,21 @@
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "S 5782",
-   "title": "PROTOCOL Act",
-   "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5782",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11115",
-   "title": "Fuel Freedom Act of 2026",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11108",
-   "title": "Gun Theft Prevention Act",
-   "status": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11108",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11104",
-   "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
-   "status": "Referred to the House Committee on Education and Workforce.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11104",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11148",
-   "title": "Ensuring Work Opportunities in Correctional Facilities Act of 2026",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11148",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11132",
-   "title": "Just Punishment for Murder Act of 2026",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11132",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11157",
-   "title": "RSI Safety Act of 2026",
-   "status": "Referred to the House Committee on Science, Space, and Technology.",
-   "date": "2026-11-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11157",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11123",
-   "title": "Enhancing Oversight to End Discrimination in Policing Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5764",
-   "title": "Crime Victims Fund Prioritization Act",
-   "status": "Read twice and referred to the Committee on the Judiciary.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5764",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5756",
-   "title": "FOCUS Act",
-   "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5756",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11058",
-   "title": "FOCUS Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11058",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5763",
-   "title": "CALM Modernization Act of 2026",
-   "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5763",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 3527",
-   "title": "Montana Sportsmen Conservation Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 705.",
-   "date": "2026-11-12",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3527",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9603",
-   "title": "Less Bureaucracy, Better International Education Oversight Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5737",
-   "title": "Less Bureaucracy, Better International Education Oversight Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5737",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5746",
-   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5746",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9606",
-   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9606",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5713",
-   "title": "Protecting Family Caregivers from Discrimination Act of 2026",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5713",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5741",
-   "title": "Less Bureaucracy, Better Higher Education Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5741",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9611",
-   "title": "Less Bureaucracy, Better Higher Education Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 6251",
-   "title": "To amend the Marine Mammal Protection Act of 1972 to allow importation of polar bear trophies taken in sport hunts in Canada before the date the polar bear was determined to be a threatened species under the Endangered Species Act of 1973.",
-   "status": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6251",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 3542",
-   "title": "Upper Raritan River Watershed Wild and Scenic River Study Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 760.",
-   "date": "2026-12-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3542",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 791",
-   "title": "Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 757.",
-   "date": "2026-12-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/791",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 4595",
-   "title": "Mullica River Watershed Wild and Scenic River Study Act of 2026",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 763.",
-   "date": "2026-12-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4595",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5767",
-   "title": "Student Loan Borrower Bill of Rights",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5761-5771)",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5767",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9440",
-   "title": "State Firearms Dealer Licensing Enhancement Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-06-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9440",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 5372",
-   "title": "DEMO Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-09-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5372",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11187",
-   "title": "Supporting American Generic Drug Manufacturing Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11187",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11035",
-   "title": "Closing the Substance Use Care Gap Act of 2026",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-11-13",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11035",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5840",
-   "title": "A bill to establish the Wildlife Movement and Movement Area Grant Program and the State and Tribal Migration Research Program, and for other purposes.",
-   "status": "Read twice and referred to the Committee on Environment and Public Works. (Sponsor introductory remarks on measure: CR S5926)",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5840",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5841",
-   "title": "A bill to establish a new position of Senior Biotechnology Official within the Department of State to enhance United States leadership in global biotechnology challenges by leading United States efforts in biotechnology diplomacy, security, and innovation, and for other purposes.",
-   "status": "Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory remarks on measure: CR S5927)",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5841",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 5818",
-   "title": "Country of Origin Labeling Enforcement Act of 2025",
-   "status": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
-   "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5818",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 191",
-   "title": "A joint resolution to direct removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Read twice and referred to the Committee on Foreign Relations.",
-   "date": "2026-04-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/191",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 211",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Read twice and referred to the Committee on Foreign Relations.",
-   "date": "2026-08-06",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/211",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5820",
-   "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
-   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-   "date": "2026-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5820",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 185",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 192. (CR S3194)",
-   "date": "2026-06-24",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/185",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 163",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 49 - 50. Record Vote Number: 118. (consideration: CR S2250-2255)",
-   "date": "2026-05-13",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/163",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 114",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 46 - 51. Record Vote Number: 88. (consideration: CR S1889-1890)",
-   "date": "2026-04-22",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/114",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 104",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 47 - 53. Record Vote Number: 46. (consideration: CR S796)",
-   "date": "2026-03-04",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/104",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HCONRES 88",
-   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2026-04-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/88",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HCONRES 89",
-   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-   "status": "Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.",
-   "date": "2026-09-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/89",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HCONRES 87",
-   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2026-04-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/87",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5742",
-   "title": "Less Bureaucracy, Better K\u201312 Education Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5742",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5738",
-   "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5738",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 739",
-   "title": "Salad Bars in Schools Expansion Act",
-   "status": "Referred to the House Committee on Education and Workforce.",
-   "date": "2025-01-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/739",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5749",
-   "title": "Less Bureaucracy, Better Foreign Gift Transparency Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5749",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 231",
-   "title": "WEATHER Act of 2025",
-   "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-   "date": "2025-01-23",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/231",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 704",
-   "title": "To provide for the issuance of a Manatee Semipostal Stamp.",
-   "status": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2025-01-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/704",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 701",
-   "title": "REDUCE Food Prices Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-01-23",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/701",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1377",
-   "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
-   "status": "Ordered to be Reported by Unanimous Consent.",
-   "date": "2026-11-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1377",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 666",
-   "title": "Noncontiguous Shipping Reasonable Rate Act of 2024",
-   "status": "Sponsor introductory remarks on measure. (CR E90-91)",
-   "date": "2025-02-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/666",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11011",
-   "title": "Asal Sayas National Strategy on Young Adult Cancers Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2026-11-12",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11011",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 4717",
-   "title": "Asal Sayas National Strategy on Young Adult Cancers Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-06-09",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4717",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11010",
-   "title": "POSSIBLE Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2026-11-12",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11010",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 458",
-   "title": "Senior Citizens Tax Elimination Act",
-   "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2025-02-06",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/458",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1986",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
-   "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2025-06-09",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1986",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5831",
-   "title": "Mental Health Workforce and Language Access Act of 2026",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2026-12-01",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5831",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1378",
-   "title": "To amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-02-14",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1378",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 10443",
-   "title": "American Procurement Improvement Act of 2026",
-   "status": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2026-09-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10443",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5700",
-   "title": "Medicare at 50 Act",
-   "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2026-11-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5700",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 5699",
-   "title": "Grandfamilies Act of 2026",
-   "status": "Read twice and referred to the Committee on Finance.",
-   "date": "2026-11-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5699",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "SJRES 200",
-   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-   "status": "Read twice and referred to the Committee on Foreign Relations.",
-   "date": "2026-07-13",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/200",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 4035",
-   "title": "DEATH BETS Act",
-   "status": "Held at the desk.",
-   "date": "2026-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HRES 1679",
-   "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
-   "status": "Motion to reconsider laid on the table Agreed to without objection.",
-   "date": "2026-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HRES 1678",
-   "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-   "status": "Motion to reconsider laid on the table Agreed to without objection.",
-   "date": "2026-12-01",
-   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1678",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 2837",
-   "title": "Protect America\u2019s Workforce Act",
-   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-   "date": "2025-09-17",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2837",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2550",
-   "title": "Protect America's Workforce Act",
-   "status": "Received in the Senate.",
-   "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2550",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1040",
-   "title": "Senior Citizens Tax Elimination Act",
-   "status": "Referred to the House Committee on Ways and Means.",
-   "date": "2025-02-06",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1040",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9602",
-   "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-   "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-   "date": "2026-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 388",
-   "title": "Promoting Resilient Buildings Act",
-   "status": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a substitute: CR S6002)",
-   "date": "2026-12-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/388",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 9605",
-   "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-   "status": "Placed on the Union Calendar, Calendar No. 767.",
-   "date": "2026-11-05",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9605",
+   "jur": "TX",
+   "id": "HB 1391",
+   "title": "Relating to the participation of the School of Podiatric Medicine at The University of Texas Rio Grande Valley in the Joint Admission Medical Program.",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "url": "https://openstates.org/tx/bills/90R/HB1391/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 735",
+   "title": "Relating to the repeal of Texas' education savings account program.",
+   "status": "Filed",
+   "date": "2026-11-09",
+   "url": "https://openstates.org/tx/bills/90R/HB735/",
    "watch": false
   },
   {
@@ -1565,15 +1583,6 @@
    "status": "Filed",
    "date": "2026-12-07",
    "url": "https://openstates.org/tx/bills/90R/HJR84/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1391",
-   "title": "Relating to the participation of the School of Podiatric Medicine at The University of Texas Rio Grande Valley in the Joint Admission Medical Program.",
-   "status": "Filed",
-   "date": "2026-12-07",
-   "url": "https://openstates.org/tx/bills/90R/HB1391/",
    "watch": false
   },
   {
@@ -2060,15 +2069,6 @@
    "status": "Filed",
    "date": "2026-12-02",
    "url": "https://openstates.org/tx/bills/90R/HB1358/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1365",
-   "title": "Relating to electronic voter registration.",
-   "status": "Filed",
-   "date": "2026-12-02",
-   "url": "https://openstates.org/tx/bills/90R/HB1365/",
    "watch": false
   }
  ]
