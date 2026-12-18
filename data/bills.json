@@ -1,6 +1,249 @@
 {
- "updated": "2026-12-17T23:35:34.955484+00:00",
+ "updated": "2026-12-18T05:09:17.599745+00:00",
  "bills": [
+  {
+   "jur": "US",
+   "id": "SRES 400",
+   "title": "A resolution expressing support for designation of the week of September 14 through 20, 2025, as \"National Adult Education and Family Literacy Week\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6700; text: CR S6698)",
+   "date": "2025-09-17",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/400",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 39",
+   "title": "A resolution supporting the observation of National Trafficking and Modern Slavery Prevention Month during the period beginning on January 1, 2025, and ending on February 1, 2025, to raise awareness of, and opposition to, human trafficking and modern slavery.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S387-388; text: CR S397-398)",
+   "date": "2025-01-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/39",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 320",
+   "title": "A resolution designating July 2025 as \"Plastic Pollution Action Month\".",
+   "status": "Referred to the Committee on the Judiciary. (text: CR S4338)",
+   "date": "2025-07-14",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/320",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 300",
+   "title": "A resolution designating June 15, 2025, as \"World Elder Abuse Awareness Day\" and the month of June 2025 as \"Elder Abuse Awareness Month\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3520; text: CR S3518-3519)",
+   "date": "2025-06-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/300",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 316",
+   "title": "A resolution expressing condolences of the Senate and honoring the memory of the victims on the third anniversary of the mass shooting at the Fourth of July parade in Highland Park, Illinois, on July 4, 2022.",
+   "status": "Referred to the Committee on the Judiciary.",
+   "date": "2025-07-08",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/316",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 315",
+   "title": "A resolution expressing support for the designation of July 10, 2025, as Journeyman Lineworkers Recognition Day.",
+   "status": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (text: 7/8/2025 CR S4260)",
+   "date": "2025-07-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/315",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 430",
+   "title": "A resolution designating October 4, 2025, as \"National Energy Appreciation Day\" to celebrate the people who work to power the United States and the economy of the United States and to build awareness of the important role that the energy producers of the United States play in reducing poverty, strengthening national security, and improving the quality of life for people around the world.",
+   "status": "Referred to the Committee on the Judiciary. (text: CR S6934-6935)",
+   "date": "2025-10-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/430",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 454",
+   "title": "A resolution expressing support for the designation of the week of October 24, 2025, to October 31, 2025, as \"Bat Week\".",
+   "status": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S7787)",
+   "date": "2025-10-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/454",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 449",
+   "title": "A resolution designating the week beginning on October 12, 2025, as \"National Wildlife Refuge Week\".",
+   "status": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S7141)",
+   "date": "2025-10-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/449",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 469",
+   "title": "A resolution designating the week of October 19 through 25, 2025, as \"National Chemistry Week\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S7755-7756; text: CR S7755)",
+   "date": "2025-10-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/469",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 607",
+   "title": "A resolution honoring the memories of the victims of the senseless attack at Marjory Stoneman Douglas High School on February 14, 2018.",
+   "status": "Referred to the Committee on the Judiciary. (text: CR S612)",
+   "date": "2026-02-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/607",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 603",
+   "title": "A resolution supporting the observation of National Trafficking and Modern Slavery Prevention Month during the period beginning on January 1, 2026, and ending on February 1, 2026, to raise awareness of, and opposition to, human trafficking and modern slavery.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S557; text: CR S555-556)",
+   "date": "2026-02-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/603",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 665",
+   "title": "A resolution designating April 2026 as \"National Native Plant Month\".",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S1690; text: CR S1674-1675)",
+   "date": "2026-03-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/665",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 673",
+   "title": "A resolution supporting the goals and ideals of National Safe Digging Month.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S1789-1790; text: CR S1788)",
+   "date": "2026-04-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/673",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "SRES 693",
+   "title": "A resolution recognizing and supporting the goals and ideals of National Sexual Assault Awareness and Prevention Month.",
+   "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2076-2077; text: CR S2083-2084)",
+   "date": "2026-04-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/693",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11392",
+   "title": "Sexual Assault Kit Accountability and Backlog Reduction Act of 2026",
+   "status": "Referred to the House Committee on the Judiciary.",
+   "date": "2026-12-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11392",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9611",
+   "title": "Less Bureaucracy, Better Higher Education Act",
+   "status": "Placed on the Union Calendar, Calendar No. 819.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9250",
+   "title": "America the Beautiful Act",
+   "status": "Placed on the Union Calendar, Calendar No. 817.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9250",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 9602",
+   "title": "Less Bureaucracy, Better Foreign Gift Transparency Act",
+   "status": "Placed on the Union Calendar, Calendar No. 818.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 7273",
+   "title": "NASA Reauthorization Act of 2026",
+   "status": "Motion to reconsider laid on the table Agreed to without objection.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11219",
+   "title": "Strengthening the Rule of Law in the Brazilian Amazon Act",
+   "status": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "date": "2026-12-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11219",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11244",
+   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+   "status": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366).",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2578",
+   "title": "Strengthening the Rule of Law in the Brazilian Amazon Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 498.",
+   "date": "2026-07-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2578",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 5810",
+   "title": "Increasing Transparency and Accountability in Federal Spending Act",
+   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5810",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 11102",
+   "title": "Increasing Transparency and Accountability in Federal Spending Act",
+   "status": "Referred to the House Committee on Oversight and Government Reform.",
+   "date": "2026-11-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11102",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 3331",
+   "title": "A bill to designate the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitch Williams Post Office\".",
+   "status": "Held at the desk.",
+   "date": "2026-12-09",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3331",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 6059",
+   "title": "To designate the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitchell Williams Post Office\".",
+   "status": "Referred to the House Committee on Oversight and Government Reform.",
+   "date": "2025-11-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6059",
+   "watch": false
+  },
   {
    "jur": "US",
    "id": "HR 8770",
@@ -8,6 +251,15 @@
    "status": "Message on Senate action sent to the House.",
    "date": "2026-12-16",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8770",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 638",
+   "title": "A bill to amend the Act of June 22, 1948.",
+   "status": "Passed Senate without amendment by Unanimous Consent.",
+   "date": "2026-12-17",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/638",
    "watch": false
   },
   {
@@ -30,11 +282,11 @@
   },
   {
    "jur": "US",
-   "id": "S 638",
-   "title": "A bill to amend the Act of June 22, 1948.",
-   "status": "Passed Senate without amendment by Unanimous Consent.",
-   "date": "2026-12-17",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/638",
+   "id": "S 296",
+   "title": "Finish the Arkansas Valley Conduit Act",
+   "status": "Held at the desk.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
    "watch": false
   },
   {
@@ -44,15 +296,6 @@
    "status": "Held at the desk.",
    "date": "2026-12-16",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2644",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 296",
-   "title": "Finish the Arkansas Valley Conduit Act",
-   "status": "Held at the desk.",
-   "date": "2026-12-16",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
    "watch": false
   },
   {
@@ -363,29 +606,11 @@
   },
   {
    "jur": "US",
-   "id": "S 5810",
-   "title": "Increasing Transparency and Accountability in Federal Spending Act",
-   "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5810",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 5775",
    "title": "Supportive Services for National Guard and Reserve Veterans and Families Act",
    "status": "Read twice and referred to the Committee on Veterans' Affairs.",
    "date": "2026-11-19",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5775",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 11102",
-   "title": "Increasing Transparency and Accountability in Federal Spending Act",
-   "status": "Referred to the House Committee on Oversight and Government Reform.",
-   "date": "2026-11-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11102",
    "watch": false
   },
   {
@@ -399,20 +624,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 6034",
-   "title": "VET Extension Act of 2025",
-   "status": "Referred to the Subcommittee on Economic Opportunity.",
-   "date": "2025-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6034",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "HR 11270",
    "title": "Farm, Food, and National Security Act of 2026",
    "status": "Cloture motion on the measure presented in Senate. (CR S6539)",
    "date": "2026-12-15",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 6034",
+   "title": "VET Extension Act of 2025",
+   "status": "Referred to the Subcommittee on Economic Opportunity.",
+   "date": "2025-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6034",
    "watch": false
   },
   {
@@ -1127,228 +1352,660 @@
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "S 1398",
-   "title": "Organic Imports Verification Act of 2025",
-   "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-   "date": "2025-04-09",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1398",
+   "jur": "TX",
+   "id": "SB 566",
+   "title": "Relating to an attack by a dangerous dog.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB566/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4251",
-   "title": "Protecting Americans from Reckless Gun Dealers Act of 2025",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-06-30",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4251",
+   "jur": "TX",
+   "id": "HB 1527",
+   "title": "Relating to the continuation of health care provider participation programs by certain local governments.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1527/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4239",
-   "title": "Rural Weather Monitoring Systems Act",
-   "status": "Referred to the House Committee on Science, Space, and Technology.",
-   "date": "2025-06-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4239",
+   "jur": "TX",
+   "id": "SB 551",
+   "title": "Relating to personal leave for wellness provided for school district employees.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB551/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4236",
-   "title": "FADS Act of 2025",
-   "status": "Referred to the House Committee on Foreign Affairs.",
-   "date": "2025-06-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4236",
+   "jur": "TX",
+   "id": "HJR 90",
+   "title": "Proposing a constitutional amendment to allow the legislature to override a veto of the governor following a legislative session.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HJR90/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4227",
-   "title": "AMMO Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-06-27",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4227",
+   "jur": "TX",
+   "id": "SB 576",
+   "title": "Relating to the age of a child at which a juvenile court may exercise jurisdiction over the child and to the minimum age of criminal responsibility.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB576/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "S 835",
-   "title": "Reduce Food Loss and Waste Act of 2025",
-   "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1498-1499)",
-   "date": "2025-03-04",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/835",
+   "jur": "TX",
+   "id": "HB 1533",
+   "title": "Relating to the capacity of minors to consent to contraception-related examination or medical treatment.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1533/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4499",
-   "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2026-09-14",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4499",
+   "jur": "TX",
+   "id": "HCR 29",
+   "title": "Designating the Thursday of Holy Week as Christianity Appreciation Day for a 10-year period ending in 2037.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HCR29/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4471",
-   "title": "No More Narcos Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-07-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4471",
+   "jur": "TX",
+   "id": "SB 562",
+   "title": "Relating to access to an adult changing station in the Capitol.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB562/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 447",
-   "title": "Reliability for Ratepayers Act",
-   "status": "Referred to the House Committee on Natural Resources.",
-   "date": "2025-01-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/447",
+   "jur": "TX",
+   "id": "SB 571",
+   "title": "Relating to a process for developing policies and standards for first call resolution rates for health and human services system hotlines and call centers.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB571/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1394",
-   "title": "CURD Act",
-   "status": "Referred to the House Committee on Energy and Commerce.",
-   "date": "2025-02-14",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1394",
+   "jur": "TX",
+   "id": "SB 564",
+   "title": "Relating to personal leave provided for a classroom teacher to testify at a public hearing.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB564/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4468",
-   "title": "Federal Interviews Reform Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-07-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4468",
+   "jur": "TX",
+   "id": "SB 568",
+   "title": "Relating to the collection and availability of information on inpatient pediatric psychiatric beds at hospitals providing mental health or chemical dependency services.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB568/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "S 517",
-   "title": "Forest Data Modernization Act of 2025",
-   "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-   "date": "2025-02-11",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/517",
+   "jur": "TX",
+   "id": "SB 546",
+   "title": "Relating to the applicability of sex offender registration requirements to an offense committed in another jurisdiction for which a person would be required to register as a sex offender in that jurisdiction.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB546/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HRES 1655",
-   "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
-   "status": "Motion to reconsider laid on the table Agreed to without objection.",
-   "date": "2026-11-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1655",
+   "jur": "TX",
+   "id": "SB 584",
+   "title": "Relating to repealing the prohibition on the use of state money for the urban farm microenterprise support program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB584/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 1213",
-   "title": "Forest Data Modernization Act of 2025",
-   "status": "Referred to the House Committee on Agriculture.",
-   "date": "2025-02-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1213",
+   "jur": "TX",
+   "id": "SB 542",
+   "title": "Relating to a comprehensive review of the centralized accounting and payroll system by the Department of Information Resources.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB542/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 4454",
-   "title": "SOIL Act of 2025",
-   "status": "Referred to the Committee on Financial Services, and in addition to the Committees on Foreign Affairs, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2025-07-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4454",
+   "jur": "TX",
+   "id": "SB 539",
+   "title": "Relating to the use of municipal hotel occupancy tax revenue in certain municipalities.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB539/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3946",
-   "title": "FIGHT Act of 2025",
-   "status": "Referred to the House Committee on Agriculture.",
-   "date": "2025-06-12",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3946",
+   "jur": "TX",
+   "id": "HB 1528",
+   "title": "Relating to the calculation of average daily attendance for purposes of the Foundation School Program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1528/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3945",
-   "title": "Firearm Destruction Licensure Act of 2025",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-06-12",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3945",
+   "jur": "TX",
+   "id": "SB 567",
+   "title": "Relating to the cremation of human remains by alkaline hydrolysis.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB567/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 393",
-   "title": "No Repeat Child Sex Offenders Act",
-   "status": "Referred to the House Committee on the Judiciary.",
-   "date": "2025-01-14",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/393",
+   "jur": "TX",
+   "id": "SB 574",
+   "title": "Relating to the provision by the Texas Commission on Environmental Quality to the pertinent state representative and state senator of certain administrative actions of the commission.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB574/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "S 184",
-   "title": "CURD Act",
-   "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-   "date": "2025-01-22",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/184",
+   "jur": "TX",
+   "id": "SB 537",
+   "title": "Relating to the repeal of the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a taxing unit.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB537/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3928",
-   "title": "Improving Water Quality Certifications and American Energy Infrastructure Act",
-   "status": "Referred to the Subcommittee on Water Resources and Environment.",
-   "date": "2025-06-13",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3928",
+   "jur": "TX",
+   "id": "SB 548",
+   "title": "Relating to additional requirements for individualized education programs developed for children with autism, including notice to the child's parent regarding those requirements.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB548/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3923",
-   "title": "Wildfire Coordination Act",
-   "status": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3923",
+   "jur": "TX",
+   "id": "SB 547",
+   "title": "Relating to a Texas Department of Criminal Justice record of information regarding death penalty drugs.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB547/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3922",
-   "title": "Cross-Boundary Wildfire Solutions Act",
-   "status": "Message on Senate action sent to the House.",
-   "date": "2026-12-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3922",
+   "jur": "TX",
+   "id": "SJR 19",
+   "title": "Proposing a constitutional amendment to authorize the legislature to provide for the continuation of a limitation on the maximum appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SJR19/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HJRES 152",
-   "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
-   "status": "On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372).",
-   "date": "2026-12-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
+   "jur": "TX",
+   "id": "SB 588",
+   "title": "Relating to the issuance of obligations by certain counties to pay the unfunded liabilities of those counties to a public retirement system.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB588/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3817",
-   "title": "Toxic Health Threat Warning Act of 2025",
-   "status": "Referred to the Subcommittee on Water Resources and Environment.",
-   "date": "2025-06-07",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3817",
+   "jur": "TX",
+   "id": "SB 550",
+   "title": "Relating to tuition and fee exemptions at public institutions of higher education for certain students who were under the conservatorship of the Department of Family and Protective Services.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB550/",
    "watch": false
   },
   {
-   "jur": "US",
-   "id": "HR 3816",
-   "title": "Weather Act Reauthorization Act of 2025",
-   "status": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Natural Resources, Energy and Commerce, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-   "date": "2025-06-06",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3816",
+   "jur": "TX",
+   "id": "SB 586",
+   "title": "Relating to the creation of the Texas Advanced Research Institute.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB586/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 585",
+   "title": "Relating to a franchise tax credit for taxable entities that provide child care.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB585/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 556",
+   "title": "Relating to a task force on pollinator health.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB556/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 573",
+   "title": "Relating to notice to property owners regarding certain stationary LP-gas installations.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB573/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 575",
+   "title": "Relating to the penalties for certain littering offenses; increasing criminal fines.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB575/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 1529",
+   "title": "Relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1529/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 563",
+   "title": "Relating to an interim study by the State Office of Risk Management regarding property and casualty insurance costs incurred by public schools.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB563/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 538",
+   "title": "Relating to the authority of the commissioners court of a county to regulate noise levels in residential areas; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB538/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SCR 4",
+   "title": "Designating the pecan praline as the official State Candy of Texas and directing the Texas Department of Agriculture to promote the pecan praline as part of the state's efforts to support Texas horticulture, agronomy, and agricultural products.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SCR4/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 557",
+   "title": "Relating to a required waiting period for firearm transfers to persons 18 years of age or older but younger than 21 years of age; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB557/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 570",
+   "title": "Relating to Medicaid coverage and reimbursement for emergency outpatient dialysis treatment provided to undocumented individuals with end stage renal disease.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB570/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 543",
+   "title": "Relating to advanced air mobility.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB543/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SCR 5",
+   "title": "Designating the Thursday of Holy Week as Christianity Appreciation Day.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SCR5/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SJR 18",
+   "title": "Proposing a constitutional amendment to repeal the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a political subdivision.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SJR18/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 1534",
+   "title": "Relating to the medical accuracy of informational materials given to a woman seeking an abortion.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1534/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 560",
+   "title": "Relating to the governance of public institutions of higher education, including the repeal of provisions regarding a general education curriculum review, a review of minor degree and certificate programs, hiring for certain administrative positions, and the Texas Higher Education Coordinating Board Office of the Ombudsman.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB560/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 541",
+   "title": "Relating to increasing the criminal penalty for assault of a retail establishment employee and providing for a model warning sign that retail establishments may use to provide notice regarding the penalty.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB541/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 1532",
+   "title": "Relating to an exemption from sales and use taxes for certain resale clothing and footwear items.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1532/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 553",
+   "title": "Relating to vouchers distributed through the specialized telecommunications assistance program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB553/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 552",
+   "title": "Relating to restrictions on the use of social security numbers to register the age of users by digital service providers.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB552/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 582",
+   "title": "Relating to a requirement that a person provide or contribute to the cost of child care for the person's employees in order to be eligible to receive a limitation on the taxable value of the person's property for school district maintenance and operations ad valorem tax purposes.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB582/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 593",
+   "title": "Relating to the eligibility of nurses for the Homes for Texas Heroes home loan program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB593/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 549",
+   "title": "Relating to the collection and confidentiality of information regarding firearms in agency foster homes.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB549/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 540",
+   "title": "Relating to the punishment for the offense of burglary of a vehicle involving theft of a firearm; increasing a criminal penalty.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB540/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 569",
+   "title": "Relating to the consideration of criminal history record information of applicants for public employment or an occupational license.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB569/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 561",
+   "title": "Relating to the requirement and study of group health benefit plan coverage for serious emotional disturbance of a child.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB561/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 554",
+   "title": "Relating to information regarding Texas Department of Criminal Justice parenting programs.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB554/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 544",
+   "title": "Relating to the standard of proof and related procedural matters in the issuance of a family violence protective order and in a suit affecting the parent-child relationship.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB544/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 580",
+   "title": "Relating to the state historically underutilized business program; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB580/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 589",
+   "title": "Relating to the inspection of group homes by county fire marshals.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB589/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 545",
+   "title": "Relating to audio requirements for the live broadcast and archived recording of a governmental entity's open meeting.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB545/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 536",
+   "title": "Relating to the number of individuals for which a school district may receive preparing and retaining educators through partnership program allotments under the Foundation School Program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB536/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 579",
+   "title": "Relating to the emergency service fee collected by a wireless service provider; providing for the increase of a fee amount.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB579/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 587",
+   "title": "Relating to a franchise tax credit for entities that establish a grocery store or healthy corner store in a food desert.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB587/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 591",
+   "title": "Relating to the continuation of a limitation on increases in the appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB591/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 1536",
+   "title": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1536/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 559",
+   "title": "Relating to the delivery of the documents that are required for the transfer of a defendant from a county to the Texas Department of Criminal Justice.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB559/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 590",
+   "title": "Relating to the enforcement of municipal rules, ordinances, or police regulations prohibiting illegal dumping; increasing a penalty.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB590/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 577",
+   "title": "Relating to vegetation management by electric utilities and telecommunications providers.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB577/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 581",
+   "title": "Relating to the creation of the Texas African American Heritage Commission.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB581/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HB 1531",
+   "title": "Relating to repealing criminal penalties associated with toll violations.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HB1531/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 555",
+   "title": "Relating to the posting of immigration law enforcement agreement signs in each municipality or county that has entered into such an agreement.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB555/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 565",
+   "title": "Relating to redesignating Cesar Chavez Day as Farmworkers Appreciation Day.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB565/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 572",
+   "title": "Relating to informed consent for certain screening tests.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB572/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 583",
+   "title": "Relating to the creation of the child-care advisory council.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB583/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "HJR 91",
+   "title": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/HJR91/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 558",
+   "title": "Relating to judicial training requirements regarding the needs of individuals with disabilities.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB558/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 592",
+   "title": "Relating to the eligibility of municipal solid waste personnel for the Homes for Texas Heroes home loan program.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB592/",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SB 578",
+   "title": "Relating to prohibiting the use of electric resistance as a primary heat source in certain residential buildings.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SB578/",
    "watch": false
   },
   {
@@ -1412,663 +2069,6 @@
    "status": "Filed",
    "date": "2026-12-17",
    "url": "https://openstates.org/tx/bills/90R/HB1524/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1521",
-   "title": "Relating to the rights of certain parties in connection with the performance of certain tests on certain inactive wells subject to the jurisdiction of the Railroad Commission of Texas.",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "url": "https://openstates.org/tx/bills/90R/HB1521/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1522",
-   "title": "Relating to the charging instrument in the prosecution of the offense of resisting arrest.",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "url": "https://openstates.org/tx/bills/90R/HB1522/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 530",
-   "title": "Relating to a streamlined approval process for an application to amend a certificate of convenience and necessity for water or wastewater service to facilitate a service area transfer involving a special utility district providing service through 10,000 or more taps or connections.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/SB530/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1523",
-   "title": "Relating to health benefit plan coverage for hormone testing.",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "url": "https://openstates.org/tx/bills/90R/HB1523/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 531",
-   "title": "Relating to the disqualification of a developer from serving on a special utility district board of directors.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/SB531/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HR 37",
-   "title": "Commemorating the 60th anniversary of the 1966 San Angelo Central High School football state championship.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HR37/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HR 38",
-   "title": "In memory of Charles Grover Bonds of San Angelo.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HR38/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1519",
-   "title": "Relating to prohibitions in connection with certain sales of clothing on an Internet website or through a software application; providing a civil penalty.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1519/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1509",
-   "title": "Relating to the adoption of the Uniform Electronic Estate Planning Documents Act.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1509/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1518",
-   "title": "Relating to the repeal of an exemption for learning pods from certain local governmental regulations.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1518/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1508",
-   "title": "Relating to the use of corporal punishment in public schools.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1508/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1517",
-   "title": "Relating to investment information for funds deposited in the registry of a court and liability regarding that investment.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1517/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1512",
-   "title": "Relating to requiring owners or operators of commercial passenger bus services to provide certain notifications to residents concerning operations.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1512/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1513",
-   "title": "Relating to requiring hospital employees to report suspected child abuse or neglect to a law enforcement entity.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1513/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1514",
-   "title": "Relating to the venue for the prosecution of certain criminal offenses involving online activities with minors or acts of public indecency affecting minors or children.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1514/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1516",
-   "title": "Relating to the provision of behavioral health services under the Medicaid managed care program.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1516/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 528",
-   "title": "Relating to a temporary license to practice veterinary medicine for certain purposes.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/SB528/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 529",
-   "title": "Relating to a continuing education credit for certain veterinarians.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/SB529/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1511",
-   "title": "Relating to the plan for the operation of a central counting station.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1511/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1504",
-   "title": "Relating to the creation of the Anti-Human-Trafficking Intelligence Center.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1504/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1507",
-   "title": "Relating to the establishment of a statewide dangerous dog registry.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1507/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1506",
-   "title": "Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee.",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "url": "https://openstates.org/tx/bills/90R/HB1506/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 524",
-   "title": "Relating to expedited driver's license office appointments for persons who are 79 years of age or older.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB524/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 525",
-   "title": "Relating to requiring the placement of signs on or near virtual currency kiosks warning of certain risks of virtual currency kiosk transactions; authorizing a fee.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB525/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 527",
-   "title": "Relating to the preparing and retaining educators through partnership program allotment under the Foundation School Program.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB527/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 523",
-   "title": "Relating to the sampling, testing, and reporting requirements for produced water used or transferred for beneficial use.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB523/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 526",
-   "title": "Relating to disclosures about certain automated posts on social media platforms.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB526/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HJR 89",
-   "title": "Proposing a constitutional amendment authorizing the legislature to provide for exceptions to the requirement that a home equity loan be closed only at the office of the lender, an attorney at law, or a title company.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HJR89/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1503",
-   "title": "Relating to the authority of certain health care facilities to cooperate with officers engaged in immigration-related duties.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1503/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 522",
-   "title": "Relating to the authority of certain municipalities to use certain tax revenue for certain qualified projects.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/SB522/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1499",
-   "title": "Relating to the establishment of the Electric Truck Advisory Council.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1499/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1497",
-   "title": "Relating to requiring certain employers to provide paid sick leave to employees; providing administrative penalties.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1497/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1501",
-   "title": "Relating to the implementation of straight-party voting.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1501/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1502",
-   "title": "Relating to requiring the adjustment of authorized impoundment and storage fees for vehicles stored at vehicle storage facilities.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1502/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1498",
-   "title": "Relating to requirements for the physical presence of a borrower for signing certain documents related to a home equity loan.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1498/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1495",
-   "title": "Relating to an exemption from The Texas Engineering Practice Act for certain public works.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1495/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1496",
-   "title": "Relating to renaming the Mexican free-tailed bat as the Texas free-tailed bat.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1496/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1493",
-   "title": "Relating to a sterilization exemption for a dog or cat adopted from a releasing agency.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1493/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1494",
-   "title": "Relating to the establishment by the Texas Department of Housing and Community Affairs of a pilot program to solicit donations made by text message for the benefit of local programs that provide services to homeless individuals and families in certain municipalities.",
-   "status": "Filed",
-   "date": "2026-12-15",
-   "url": "https://openstates.org/tx/bills/90R/HB1494/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1491",
-   "title": "Relating to the investigation of municipal fire fighters in certain municipalities.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1491/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1489",
-   "title": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1489/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1488",
-   "title": "Relating to the management, operation, and contract authority of open-enrollment charter schools.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1488/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1492",
-   "title": "Relating to the eligibility of certain first responders for workers' compensation benefits for post-traumatic stress disorder under the workers' compensation system.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1492/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1490",
-   "title": "Relating to the employment of certain peace officers, detention officers, county jailers, or firefighters who are injured in the course and scope of duty.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1490/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1485",
-   "title": "Relating to the governance of public institutions of higher education, including the repeal of provisions regarding a general education curriculum review, a review of minor degree and certificate programs, hiring for certain administrative positions, and the Texas Higher Education Coordinating Board Office of the Ombudsman.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1485/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1487",
-   "title": "Relating to notice for certain defendants regarding the unlawful possession or acquisition of a firearm or ammunition.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1487/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1486",
-   "title": "Relating to the repeal of certain requirements regarding diversity, equity, and inclusion initiatives at public institutions of higher education.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1486/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1481",
-   "title": "Relating to the length of time that the notice of certain meetings held by a governmental body must be posted under the open meetings law.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1481/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1476",
-   "title": "Relating to the establishment by The University of Texas System of an endometriosis data and biorepository program at The University of Texas Southwestern Medical Center.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1476/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1478",
-   "title": "Relating to the authority of a municipality to regulate accessory commercial units on residential lots.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1478/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1482",
-   "title": "Relating to the Social Work Licensure Compact; authorizing fees.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1482/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HJR 88",
-   "title": "Proposing a constitutional amendment to authorize the legislature to provide that the appraised value of a parcel of single-family residential real property for ad valorem tax purposes for the first tax year in which the owner owns the property on January 1 is the market value of the property and that, if the owner purchased the property, the purchase price of the property is considered to be the market value of the property for that tax year and to limit increases in the appraised value of the property for subsequent tax years based on the inflation and population growth rates.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HJR88/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1475",
-   "title": "Relating to the contents of a family service plan and a deadline for completing services under a family service plan.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1475/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1477",
-   "title": "Relating to the delegation to a pharmacy technician of a pharmacist's authority to administer an immunization or vaccine.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1477/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1483",
-   "title": "Relating to notification and disclosure to county or district attorneys of records and information concerning reports of child abuse or neglect and investigations of certain reports of child abuse or neglect.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1483/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1479",
-   "title": "Relating to the system for appraising property for ad valorem tax and school finance purposes.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1479/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1484",
-   "title": "Relating to liability limits in a health care liability claim.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1484/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1474",
-   "title": "Relating to a Department of Public Safety program to provide grants to public improvement districts for services for homeless individuals.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1474/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1480",
-   "title": "Relating to amendments to a nonprofit corporation's certificate of formation or bylaws that alter member voting rights.",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "url": "https://openstates.org/tx/bills/90R/HB1480/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HR 36",
-   "title": "Commemorating the 60th anniversary of the Houston Rockets.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HR36/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1472",
-   "title": "Relating to public meeting requirements for an applicant for a certificate of convenience and necessity for a proposed transmission line facility.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1472/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1469",
-   "title": "Relating to the use by a political subdivision of public funds for lobbying and certain other activities.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1469/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1471",
-   "title": "Relating to a requirement that certain affected landowners be notified of a proposed modification to the route of a proposed transmission line facility.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1471/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1473",
-   "title": "Relating to a survey of students who withdraw from or fail to register for courses at a public institution of higher education before completing a certificate program, degree program, or other credential program.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1473/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1470",
-   "title": "Relating to the deadline for approving a certificate of public convenience and necessity for a transmission facility.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1470/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 521",
-   "title": "Relating to an exemption from sales and use taxes for certain tangible personal property used in hydraulic fracturing.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/SB521/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1460",
-   "title": "Relating to excused absences from public school for medical reasons and emergencies acceptable under school policy.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1460/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1463",
-   "title": "Relating to compensation for the provision of habilitation transportation services under the community living assistance and support services (CLASS) Medicaid waiver program.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1463/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 518",
-   "title": "Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/SB518/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 517",
-   "title": "Relating to regulation of the instructional use of artificial intelligence by a faculty member employed by a public institution of higher education; authorizing administrative penalties.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/SB517/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1467",
-   "title": "Relating to prohibited paid advertisement of a prescription drug; authorizing a civil penalty.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1467/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SB 520",
-   "title": "Relating to the discharge or use of certain firefighting foams for testing or training.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/SB520/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "HB 1466",
-   "title": "Relating to the development and implementation of a veterans health care coverage program to assist certain veterans in obtaining health care coverage.",
-   "status": "Filed",
-   "date": "2026-12-11",
-   "url": "https://openstates.org/tx/bills/90R/HB1466/",
    "watch": false
   }
  ]
