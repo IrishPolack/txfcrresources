@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-20T00:52:42.224148+00:00",
+ "updated": "2026-12-20T07:58:19.214493+00:00",
  "bills": [
   {
    "jur": "US",
-   "id": "HR 1526",
-   "title": "NORRA of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2025-04-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1526",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1634",
-   "title": "ThinkDIFFERENTLY About Disability Employment Act",
+   "id": "HR 1804",
+   "title": "7(a) Loan Agent Oversight Act",
    "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
    "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1634",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1804",
    "watch": false
   },
   {
@@ -30,47 +21,20 @@
   },
   {
    "jur": "US",
-   "id": "S 347",
-   "title": "Brownfields Reauthorization Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
-   "date": "2025-02-05",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/347",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1602",
-   "title": "Financial Privacy Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 14.",
+   "id": "HR 1789",
+   "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 18.",
    "date": "2025-03-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1602",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1789",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 300",
-   "title": "DLARA",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
-   "date": "2025-03-04",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/300",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 273",
-   "title": "Small Business Child Care Investment Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
-   "date": "2025-02-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/273",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1804",
-   "title": "7(a) Loan Agent Oversight Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1804",
+   "id": "HR 1526",
+   "title": "NORRA of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+   "date": "2025-04-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1526",
    "watch": false
   },
   {
@@ -84,56 +48,11 @@
   },
   {
    "jur": "US",
-   "id": "S 842",
-   "title": "No Hezbollah In Our Hemisphere Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.",
-   "date": "2025-04-28",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/842",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 789",
-   "title": "Transparency and Predictability in Small Business Opportunities Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/789",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1577",
-   "title": "Stop Fentanyl Money Laundering Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 12.",
-   "date": "2025-03-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1577",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1789",
-   "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 18.",
-   "date": "2025-03-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1789",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 747",
-   "title": "Stop Chinese Fentanyl Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-09-03",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/747",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 351",
-   "title": "STEWARD Act of 2025",
-   "status": "Held at the desk.",
-   "date": "2025-11-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/351",
+   "id": "S 331",
+   "title": "HALT Fentanyl Act",
+   "status": "Became Public Law No: 119-26.",
+   "date": "2025-07-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
    "watch": false
   },
   {
@@ -147,38 +66,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 1549",
-   "title": "China Financial Threat Mitigation Act of 2025",
+   "id": "HR 747",
+   "title": "Stop Chinese Fentanyl Act of 2025",
    "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-07-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1549",
+   "date": "2025-09-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/747",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 331",
-   "title": "HALT Fentanyl Act",
-   "status": "Became Public Law No: 119-26.",
-   "date": "2025-07-16",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1642",
-   "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1642",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1621",
-   "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1621",
+   "id": "HR 1577",
+   "title": "Stop Fentanyl Money Laundering Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 12.",
+   "date": "2025-03-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1577",
    "watch": false
   },
   {
@@ -192,74 +93,101 @@
   },
   {
    "jur": "US",
-   "id": "HR 2384",
-   "title": "Financial Technology Protection Act of 2025",
+   "id": "HR 1549",
+   "title": "China Financial Threat Mitigation Act of 2025",
    "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-07-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2384",
+   "date": "2025-07-24",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1549",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 1316",
-   "title": "Strong Communities Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 82.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+   "id": "S 351",
+   "title": "STEWARD Act of 2025",
+   "status": "Held at the desk.",
+   "date": "2025-11-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/351",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 884",
-   "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
+   "id": "HR 1642",
+   "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1642",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 789",
+   "title": "Transparency and Predictability in Small Business Opportunities Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/789",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1634",
+   "title": "ThinkDIFFERENTLY About Disability Employment Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1634",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 273",
+   "title": "Small Business Child Care Investment Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
+   "date": "2025-02-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/273",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1621",
+   "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1621",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1602",
+   "title": "Financial Privacy Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 14.",
+   "date": "2025-03-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1602",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 347",
+   "title": "Brownfields Reauthorization Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
+   "date": "2025-02-05",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/347",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 300",
+   "title": "DLARA",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
+   "date": "2025-03-04",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/300",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2096",
+   "title": "Protecting Our Nation\u2019s Capital Emergency Act",
    "status": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
    "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/884",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 633",
-   "title": "TAKE IT DOWN Act",
-   "status": "Placed on the Union Calendar, Calendar No. 59.",
-   "date": "2025-04-28",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/633",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1780",
-   "title": "Mexico Security Assistance Accountability Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 97.",
-   "date": "2025-06-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1780",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 539",
-   "title": "PROTECT Our Children Reauthorization Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/539",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 689",
-   "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.",
-   "date": "2025-05-12",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/689",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2027",
-   "title": "Returning SBA to Main Street Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 80.",
-   "date": "2025-05-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2027",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2096",
    "watch": false
   },
   {
@@ -273,29 +201,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 176",
-   "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/176",
+   "id": "S 1883",
+   "title": "DISRUPT Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
+   "date": "2025-06-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1883",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 419",
-   "title": "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/419",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3339",
-   "title": "Equal Opportunity for All Investors Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-07-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3339",
+   "id": "S 1093",
+   "title": "Coordinated Support for Rural Small Businesses Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
+   "date": "2025-04-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1093",
    "watch": false
   },
   {
@@ -318,92 +237,20 @@
   },
   {
    "jur": "US",
-   "id": "S 1093",
-   "title": "Coordinated Support for Rural Small Businesses Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
-   "date": "2025-04-01",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1093",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1563",
-   "title": "Retired Law Enforcement Officers Continuing Service Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 83.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1563",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1664",
-   "title": "Deploying American Blockchains Act of 2025",
-   "status": "Received in the Senate.",
-   "date": "2025-06-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1664",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1883",
-   "title": "DISRUPT Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
-   "date": "2025-06-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1883",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3395",
-   "title": "Middle Market IPO Cost Act",
+   "id": "HR 1469",
+   "title": "Senior Security Act of 2025",
    "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
    "date": "2025-07-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3395",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1469",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 1450",
-   "title": "OFAC Licensure for Investigators Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-07-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1450",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1919",
-   "title": "Anti-CBDC Surveillance State Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2026-12-18",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1919",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 180",
-   "title": "Protecting First Responders from Secondary Exposure Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/180",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 868",
-   "title": "MEGOBARI Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.",
-   "date": "2025-04-28",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/868",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2096",
-   "title": "Protecting Our Nation\u2019s Capital Emergency Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-   "date": "2025-06-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2096",
+   "id": "S 689",
+   "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.",
+   "date": "2025-05-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/689",
    "watch": false
   },
   {
@@ -417,11 +264,101 @@
   },
   {
    "jur": "US",
+   "id": "HR 3395",
+   "title": "Middle Market IPO Cost Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2025-07-22",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3395",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2384",
+   "title": "Financial Technology Protection Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2025-07-22",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2384",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 884",
+   "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "date": "2025-06-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/884",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 419",
+   "title": "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/419",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1919",
+   "title": "Anti-CBDC Surveillance State Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2026-12-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1919",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1780",
+   "title": "Mexico Security Assistance Accountability Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 97.",
+   "date": "2025-06-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1780",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "S 298",
    "title": "Returning SBA to Main Street Act",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 21.",
    "date": "2025-03-04",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/298",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3339",
+   "title": "Equal Opportunity for All Investors Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2025-07-22",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3339",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1664",
+   "title": "Deploying American Blockchains Act of 2025",
+   "status": "Received in the Senate.",
+   "date": "2025-06-24",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1664",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 868",
+   "title": "MEGOBARI Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.",
+   "date": "2025-04-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/868",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 539",
+   "title": "PROTECT Our Children Reauthorization Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/539",
    "watch": false
   },
   {
@@ -435,164 +372,56 @@
   },
   {
    "jur": "US",
-   "id": "HR 1469",
-   "title": "Senior Security Act of 2025",
+   "id": "S 842",
+   "title": "No Hezbollah In Our Hemisphere Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.",
+   "date": "2025-04-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/842",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1316",
+   "title": "Strong Communities Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 82.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1450",
+   "title": "OFAC Licensure for Investigators Act",
    "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
    "date": "2025-07-22",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1469",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1450",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 1595",
-   "title": "Improving Police CARE Act",
-   "status": "Held at the desk.",
-   "date": "2025-08-01",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1595",
+   "id": "S 180",
+   "title": "Protecting First Responders from Secondary Exposure Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/180",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 4550",
-   "title": "United States Grain Standards Reauthorization Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 263.",
-   "date": "2025-11-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4550",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 222",
-   "title": "Whole Milk for Healthy Kids Act of 2025",
-   "status": "Became Public Law No: 119-69.",
-   "date": "2026-01-14",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/222",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 976",
-   "title": "1071 Repeal to Protect Small Business Lending Act",
-   "status": "Placed on the Union Calendar, Calendar No. 65.",
-   "date": "2025-05-06",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/976",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 390",
-   "title": "BADGES for Native Communities Act",
-   "status": "Held at the desk.",
-   "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/390",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3174",
-   "title": "Made in America Manufacturing Finance Act",
-   "status": "Committee on Small Business and Entrepreneurship. Hearings held.",
-   "date": "2026-05-13",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3174",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 225",
-   "title": "HUD Transparency Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "id": "HR 176",
+   "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
    "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/225",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/176",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2965",
-   "title": "Small Business Regulatory Reduction Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2025-12-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2965",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3716",
-   "title": "Systemic Risk Authority Transparency Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3716",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2293",
-   "title": "Cormorant Relief Act of 2025",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-   "date": "2025-12-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2293",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 855",
-   "title": "Royalty Transparency Act",
-   "status": "Held at the desk.",
-   "date": "2026-12-16",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1731",
-   "title": "COUNTER Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 96.",
-   "date": "2025-06-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1731",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1555",
-   "title": "Made in America Manufacturing Finance Act of 2025",
-   "status": "Committee on Small Business and Entrepreneurship. Hearings held.",
-   "date": "2026-05-13",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1555",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 2290",
-   "title": "World War II Women's Memorial Location Act",
-   "status": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
-   "date": "2026-12-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1949",
-   "title": "Unlocking our Domestic LNG Potential Act of 2025",
-   "status": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 286.",
-   "date": "2025-12-08",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1949",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 719",
-   "title": "Tribal Forest Protection Act Amendments Act of 2025",
-   "status": "Held at the desk.",
-   "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/719",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 4285",
-   "title": "STARS Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-   "date": "2025-12-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4285",
+   "id": "HR 633",
+   "title": "TAKE IT DOWN Act",
+   "status": "Placed on the Union Calendar, Calendar No. 59.",
+   "date": "2025-04-28",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/633",
    "watch": false
   },
   {
@@ -606,74 +435,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 3015",
-   "title": "National Coal Council Reestablishment Act",
-   "status": "Committee on Energy and Natural Resources. Hearings held.",
-   "date": "2026-12-09",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3015",
+   "id": "HR 2965",
+   "title": "Small Business Regulatory Reduction Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2025-12-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2965",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2296",
-   "title": "National Defense Authorization Act for Fiscal Year 2026",
+   "id": "S 390",
+   "title": "BADGES for Native Communities Act",
    "status": "Held at the desk.",
-   "date": "2025-11-12",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2296",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 1163",
-   "title": "Prove It Act",
-   "status": "Placed on the Union Calendar, Calendar No. 552.",
-   "date": "2026-05-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1163",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3857",
-   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-   "status": "Star Print ordered on the reported bill, by unanimous consent.",
-   "date": "2026-11-10",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3857",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 632",
-   "title": "IHS Workforce Parity Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 74.",
-   "date": "2025-05-12",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/632",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 527",
-   "title": "Prescription Pricing for the People Act of 2025",
-   "status": "Passed Senate without amendment by Unanimous Consent.",
-   "date": "2026-12-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 237",
-   "title": "Honoring Our Fallen Heroes Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 78.",
-   "date": "2025-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/237",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 414",
-   "title": "ADS for Mental Health Services Act",
-   "status": "Held at the desk.",
-   "date": "2025-12-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/414",
+   "date": "2025-12-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/390",
    "watch": false
   },
   {
@@ -687,155 +462,173 @@
   },
   {
    "jur": "US",
-   "id": "HJRES 59",
-   "title": "Disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
-   "status": "Placed on the Union Calendar, Calendar No. 16.",
-   "date": "2025-03-21",
-   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/59",
+   "id": "S 1595",
+   "title": "Improving Police CARE Act",
+   "status": "Held at the desk.",
+   "date": "2025-08-01",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1595",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 1276",
-   "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
-   "status": "Became Public Law No: 119-105.",
-   "date": "2026-09-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1276",
+   "id": "HR 3857",
+   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+   "status": "Star Print ordered on the reported bill, by unanimous consent.",
+   "date": "2026-11-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3857",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2441",
-   "title": "Improving Disclosure for Investors Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 105.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2441",
+   "id": "S 527",
+   "title": "Prescription Pricing for the People Act of 2025",
+   "status": "Passed Senate without amendment by Unanimous Consent.",
+   "date": "2026-12-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2960",
-   "title": "Deter PRC Aggression Against Taiwan Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
-   "date": "2025-10-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2960",
+   "id": "HR 4550",
+   "title": "United States Grain Standards Reauthorization Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 263.",
+   "date": "2025-11-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4550",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3383",
-   "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
+   "id": "S 2296",
+   "title": "National Defense Authorization Act for Fiscal Year 2026",
+   "status": "Held at the desk.",
+   "date": "2025-11-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2296",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2290",
+   "title": "World War II Women's Memorial Location Act",
+   "status": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+   "date": "2026-12-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 225",
+   "title": "HUD Transparency Act of 2025",
    "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-   "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3383",
+   "date": "2025-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/225",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3348",
-   "title": "Accredited Investor Definition Review Act",
-   "status": "Placed on the Union Calendar, Calendar No. 103.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3348",
+   "id": "HR 3716",
+   "title": "Systemic Risk Authority Transparency Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+   "date": "2025-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3716",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3673",
-   "title": "Small Business Investor Capital Access Act",
-   "status": "Placed on the Union Calendar, Calendar No. 211.",
-   "date": "2025-09-08",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3673",
+   "id": "HR 1163",
+   "title": "Prove It Act",
+   "status": "Placed on the Union Calendar, Calendar No. 552.",
+   "date": "2026-05-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1163",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2978",
-   "title": "Designating the Russian Federation as a State Sponsor of Terrorism Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 246.",
-   "date": "2025-10-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2978",
+   "id": "HR 3015",
+   "title": "National Coal Council Reestablishment Act",
+   "status": "Committee on Energy and Natural Resources. Hearings held.",
+   "date": "2026-12-09",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3015",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3190",
-   "title": "BRAVE Burma Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
-   "date": "2026-02-11",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3190",
+   "id": "S 222",
+   "title": "Whole Milk for Healthy Kids Act of 2025",
+   "status": "Became Public Law No: 119-69.",
+   "date": "2026-01-14",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/222",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3379",
-   "title": "HUMPS Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 136.",
-   "date": "2025-06-25",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3379",
+   "id": "HR 2027",
+   "title": "Returning SBA to Main Street Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 80.",
+   "date": "2025-05-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2027",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3668",
-   "title": "Improving Interagency Coordination for Pipeline Reviews Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-   "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3668",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 2950",
-   "title": "Scam Compound Accountability and Mobilization Act",
+   "id": "S 719",
+   "title": "Tribal Forest Protection Act Amendments Act of 2025",
    "status": "Held at the desk.",
-   "date": "2025-12-09",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2950",
+   "date": "2025-12-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/719",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 478",
-   "title": "Promoting New Bank Formation Act",
-   "status": "Placed on the Union Calendar, Calendar No. 64.",
-   "date": "2025-05-06",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/478",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3645",
-   "title": "ACCESS Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 166.",
-   "date": "2025-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3645",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 2319",
-   "title": "A bill to designate the Federal building located at 300 West Congress Street in Tucson, Arizona, as the \"Raul M. Grijalva Federal Building\".",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 227.",
-   "date": "2025-10-29",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2319",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1829",
-   "title": "STOP CSAM Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 106.",
-   "date": "2025-06-26",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1829",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 872",
-   "title": "Stop Secret Spending Act of 2025",
+   "id": "S 414",
+   "title": "ADS for Mental Health Services Act",
    "status": "Held at the desk.",
-   "date": "2026-06-15",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/872",
+   "date": "2025-12-10",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/414",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 632",
+   "title": "IHS Workforce Parity Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 74.",
+   "date": "2025-05-12",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/632",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 237",
+   "title": "Honoring Our Fallen Heroes Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 78.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/237",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1731",
+   "title": "COUNTER Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 96.",
+   "date": "2025-06-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1731",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 855",
+   "title": "Royalty Transparency Act",
+   "status": "Held at the desk.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1563",
+   "title": "Retired Law Enforcement Officers Continuing Service Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 83.",
+   "date": "2025-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1563",
    "watch": false
   },
   {
@@ -849,92 +642,47 @@
   },
   {
    "jur": "US",
-   "id": "S 287",
-   "title": "Marcella LeBeau Recognition Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 223.",
-   "date": "2025-10-29",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/287",
+   "id": "HR 478",
+   "title": "Promoting New Bank Formation Act",
+   "status": "Placed on the Union Calendar, Calendar No. 64.",
+   "date": "2025-05-06",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/478",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3628",
-   "title": "State Planning for Reliability and Affordability Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+   "id": "HR 3383",
+   "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
    "date": "2025-12-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3628",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3383",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 5349",
-   "title": "TAS Act",
-   "status": "Message on Senate action sent to the House.",
-   "date": "2026-12-09",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5349",
+   "id": "HR 3174",
+   "title": "Made in America Manufacturing Finance Act",
+   "status": "Committee on Small Business and Entrepreneurship. Hearings held.",
+   "date": "2026-05-13",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3174",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2388",
-   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
-   "status": "Became Public Law No: 119-128.",
-   "date": "2026-10-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2388",
+   "id": "HJRES 59",
+   "title": "Disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
+   "status": "Placed on the Union Calendar, Calendar No. 16.",
+   "date": "2025-03-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/59",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 5346",
-   "title": "Fair and Accountable IRS Reviews Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-   "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5346",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 1744",
-   "title": "PORCUPINE Act",
-   "status": "Presented to President.",
-   "date": "2026-12-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 4423",
-   "title": "No New Burma Funds Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
-   "date": "2025-12-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4423",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3187",
-   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-   "status": "Message on Senate action sent to the House.",
-   "date": "2026-12-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 2657",
-   "title": "STOP China and Russia Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-   "date": "2025-10-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "HR 3672",
-   "title": "Securities Research Modernization Act",
-   "status": "Placed on the Union Calendar, Calendar No. 167.",
-   "date": "2025-07-15",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3672",
+   "id": "HR 3348",
+   "title": "Accredited Investor Definition Review Act",
+   "status": "Placed on the Union Calendar, Calendar No. 103.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3348",
    "watch": false
   },
   {
@@ -948,20 +696,74 @@
   },
   {
    "jur": "US",
-   "id": "S 2018",
-   "title": "A bill to modify certain limitations and exclusions regarding defense articles and requirements regarding security assistance and sales with respect to the Republic of Cyprus.",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 234.",
-   "date": "2025-10-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2018",
+   "id": "HR 3379",
+   "title": "HUMPS Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 136.",
+   "date": "2025-06-25",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3379",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 761",
-   "title": "Truth and Healing Commission on Indian Boarding School Policies Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 139.",
-   "date": "2025-07-31",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/761",
+   "id": "S 2319",
+   "title": "A bill to designate the Federal building located at 300 West Congress Street in Tucson, Arizona, as the \"Raul M. Grijalva Federal Building\".",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 227.",
+   "date": "2025-10-29",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2319",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2441",
+   "title": "Improving Disclosure for Investors Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 105.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2441",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3673",
+   "title": "Small Business Investor Capital Access Act",
+   "status": "Placed on the Union Calendar, Calendar No. 211.",
+   "date": "2025-09-08",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3673",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 287",
+   "title": "Marcella LeBeau Recognition Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 223.",
+   "date": "2025-10-29",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/287",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1555",
+   "title": "Made in America Manufacturing Finance Act of 2025",
+   "status": "Committee on Small Business and Entrepreneurship. Hearings held.",
+   "date": "2026-05-13",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1555",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2293",
+   "title": "Cormorant Relief Act of 2025",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+   "date": "2025-12-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2293",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3187",
+   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+   "status": "Message on Senate action sent to the House.",
+   "date": "2026-12-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
    "watch": false
   },
   {
@@ -975,11 +777,47 @@
   },
   {
    "jur": "US",
+   "id": "S 2950",
+   "title": "Scam Compound Accountability and Mobilization Act",
+   "status": "Held at the desk.",
+   "date": "2025-12-09",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2950",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1829",
+   "title": "STOP CSAM Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 106.",
+   "date": "2025-06-26",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1829",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "HR 3323",
    "title": "Helping Startups Continue To Grow Act",
    "status": "Placed on the Union Calendar, Calendar No. 102.",
    "date": "2025-06-04",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3323",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1276",
+   "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
+   "status": "Became Public Law No: 119-105.",
+   "date": "2026-09-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1276",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1949",
+   "title": "Unlocking our Domestic LNG Potential Act of 2025",
+   "status": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 286.",
+   "date": "2025-12-08",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1949",
    "watch": false
   },
   {
@@ -993,20 +831,110 @@
   },
   {
    "jur": "US",
-   "id": "S 1098",
-   "title": "Opioid Overdose Data Collection Enhancement Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 127.",
-   "date": "2025-07-28",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1098",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 2626",
    "title": "Strengthening United States Leadership at the IDB Act",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 240.",
    "date": "2025-10-30",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2626",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3668",
+   "title": "Improving Interagency Coordination for Pipeline Reviews Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "date": "2025-12-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3668",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 5346",
+   "title": "Fair and Accountable IRS Reviews Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+   "date": "2025-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5346",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3672",
+   "title": "Securities Research Modernization Act",
+   "status": "Placed on the Union Calendar, Calendar No. 167.",
+   "date": "2025-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3672",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2388",
+   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
+   "status": "Became Public Law No: 119-128.",
+   "date": "2026-10-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2388",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2960",
+   "title": "Deter PRC Aggression Against Taiwan Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2960",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 4285",
+   "title": "STARS Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+   "date": "2025-12-10",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4285",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 3628",
+   "title": "State Planning for Reliability and Affordability Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+   "date": "2025-12-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3628",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 761",
+   "title": "Truth and Healing Commission on Indian Boarding School Policies Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 139.",
+   "date": "2025-07-31",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/761",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2978",
+   "title": "Designating the Russian Federation as a State Sponsor of Terrorism Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 246.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2978",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2657",
+   "title": "STOP China and Russia Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1098",
+   "title": "Opioid Overdose Data Collection Enhancement Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 127.",
+   "date": "2025-07-28",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1098",
    "watch": false
   },
   {
@@ -1020,29 +948,47 @@
   },
   {
    "jur": "US",
-   "id": "HR 6506",
-   "title": "Taxpayer Due Process Enhancement Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-   "date": "2026-05-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6506",
+   "id": "S 872",
+   "title": "Stop Secret Spending Act of 2025",
+   "status": "Held at the desk.",
+   "date": "2026-06-15",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/872",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 3380",
-   "title": "TAILOR Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 104.",
-   "date": "2025-06-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3380",
+   "id": "HR 976",
+   "title": "1071 Repeal to Protect Small Business Lending Act",
+   "status": "Placed on the Union Calendar, Calendar No. 65.",
+   "date": "2025-05-06",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/976",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 2189",
-   "title": "To modernize Federal firearms laws to account for advancements in technology and less-than-lethal weapons, and for other purposes.",
-   "status": "Received in the Senate.",
-   "date": "2026-02-24",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2189",
+   "id": "HR 3645",
+   "title": "ACCESS Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 166.",
+   "date": "2025-07-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3645",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 2493",
+   "title": "Improving Care in Rural America Reauthorization Act of 2025",
+   "status": "Presented to President.",
+   "date": "2026-12-18",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2493",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 197",
+   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
+   "status": "Message on Senate action sent to the House.",
+   "date": "2026-12-17",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
    "watch": false
   },
   {
@@ -1056,47 +1002,38 @@
   },
   {
    "jur": "US",
-   "id": "HR 3484",
-   "title": "Business Owners Protection Act of 2025",
-   "status": "Placed on the Union Calendar, Calendar No. 315.",
-   "date": "2025-11-04",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3484",
+   "id": "HR 3190",
+   "title": "BRAVE Burma Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+   "date": "2026-02-11",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3190",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 5788",
-   "title": "504 Program Risk Oversight Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-   "date": "2026-01-26",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5788",
+   "id": "HR 6506",
+   "title": "Taxpayer Due Process Enhancement Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+   "date": "2026-05-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6506",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 1958",
-   "title": "Deporting Fraudsters Act of 2026",
-   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-   "date": "2026-03-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1958",
+   "id": "S 1744",
+   "title": "PORCUPINE Act",
+   "status": "Presented to President.",
+   "date": "2026-12-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2398",
-   "title": "Kay Hagan Tick Reauthorization Act",
-   "status": "Became Public Law No: 119-118.",
-   "date": "2026-09-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2398",
-   "watch": false
-  },
-  {
-   "jur": "US",
-   "id": "S 875",
-   "title": "FIRM Act",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 32.",
-   "date": "2025-03-18",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/875",
+   "id": "HR 3380",
+   "title": "TAILOR Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 104.",
+   "date": "2025-06-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3380",
    "watch": false
   },
   {
@@ -1110,38 +1047,38 @@
   },
   {
    "jur": "US",
-   "id": "HR 4626",
-   "title": "Home Appliance Protection and Affordability Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-   "date": "2026-02-25",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4626",
+   "id": "S 875",
+   "title": "FIRM Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 32.",
+   "date": "2025-03-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/875",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 6495",
-   "title": "Taxpayer Notification and Privacy Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-   "date": "2026-04-28",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6495",
+   "id": "HR 5788",
+   "title": "504 Program Risk Oversight Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+   "date": "2026-01-26",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5788",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 556",
-   "title": "Protecting Access for Hunters and Anglers Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-   "date": "2026-03-19",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/556",
+   "id": "HR 4242",
+   "title": "Innovate Less Lethal to De-Escalate Tax Modernization Act",
+   "status": "Placed on the Union Calendar, Calendar No. 407.",
+   "date": "2026-02-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4242",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2550",
-   "title": "Critical Minerals Partnership Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 239.",
-   "date": "2025-10-30",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2550",
+   "id": "HR 4423",
+   "title": "No New Burma Funds Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+   "date": "2025-12-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4423",
    "watch": false
   },
   {
@@ -1155,11 +1092,38 @@
   },
   {
    "jur": "US",
-   "id": "HR 1681",
-   "title": "Expediting Federal Broadband Deployment Reviews Act",
-   "status": "Presented to President.",
-   "date": "2026-12-18",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
+   "id": "HR 556",
+   "title": "Protecting Access for Hunters and Anglers Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+   "date": "2026-03-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/556",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2398",
+   "title": "Kay Hagan Tick Reauthorization Act",
+   "status": "Became Public Law No: 119-118.",
+   "date": "2026-09-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2398",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 6495",
+   "title": "Taxpayer Notification and Privacy Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+   "date": "2026-04-28",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6495",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1376",
+   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 211.",
+   "date": "2025-10-27",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1376",
    "watch": false
   },
   {
@@ -1182,15 +1146,6 @@
   },
   {
    "jur": "US",
-   "id": "S 1376",
-   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2025",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 211.",
-   "date": "2025-10-27",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1376",
-   "watch": false
-  },
-  {
-   "jur": "US",
    "id": "S 2169",
    "title": "Rural Hospital Cybersecurity Enhancement Act",
    "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 309.",
@@ -1209,6 +1164,24 @@
   },
   {
    "jur": "US",
+   "id": "HR 3484",
+   "title": "Business Owners Protection Act of 2025",
+   "status": "Placed on the Union Calendar, Calendar No. 315.",
+   "date": "2025-11-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3484",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 2018",
+   "title": "A bill to modify certain limitations and exclusions regarding defense articles and requirements regarding security assistance and sales with respect to the Republic of Cyprus.",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 234.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2018",
+   "watch": false
+  },
+  {
+   "jur": "US",
    "id": "HR 5184",
    "title": "Affordable HOMES Act",
    "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
@@ -1218,20 +1191,20 @@
   },
   {
    "jur": "US",
-   "id": "HR 2702",
-   "title": "FIRM Act",
-   "status": "Placed on the Union Calendar, Calendar No. 131.",
-   "date": "2025-06-20",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2702",
+   "id": "HR 5349",
+   "title": "TAS Act",
+   "status": "Message on Senate action sent to the House.",
+   "date": "2026-12-09",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5349",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "HR 197",
-   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
-   "status": "Message on Senate action sent to the House.",
-   "date": "2026-12-17",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
+   "id": "S 2550",
+   "title": "Critical Minerals Partnership Act of 2025",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 239.",
+   "date": "2025-10-30",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2550",
    "watch": false
   },
   {
@@ -1245,11 +1218,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 2493",
-   "title": "Improving Care in Rural America Reauthorization Act of 2025",
-   "status": "Presented to President.",
-   "date": "2026-12-18",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2493",
+   "id": "HR 2702",
+   "title": "FIRM Act",
+   "status": "Placed on the Union Calendar, Calendar No. 131.",
+   "date": "2025-06-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2702",
    "watch": false
   },
   {
@@ -1263,11 +1236,11 @@
   },
   {
    "jur": "US",
-   "id": "HR 4242",
-   "title": "Innovate Less Lethal to De-Escalate Tax Modernization Act",
-   "status": "Placed on the Union Calendar, Calendar No. 407.",
-   "date": "2026-02-02",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4242",
+   "id": "HR 681",
+   "title": "To amend the Act of August 9, 1955 (commonly known as the \u201cLong-Term Leasing Act\u201d), to authorize leases of up to 99 years for land in the Mashpee Wampanoag Tribe Reservation and land held in trust for the Wampanoag Tribe of Gay Head (Aquinnah), and for other purposes",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 555.",
+   "date": "2026-09-14",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/681",
    "watch": false
   },
   {
@@ -1281,29 +1254,29 @@
   },
   {
    "jur": "US",
-   "id": "HR 979",
-   "title": "AM Radio for Every Vehicle Act of 2025",
-   "status": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 622.",
-   "date": "2026-09-16",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/979",
+   "id": "HR 5344",
+   "title": "Kleptocracy Asset Recovery Rewards Program Act",
+   "status": "Placed on the Union Calendar, Calendar No. 322.",
+   "date": "2025-11-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5344",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 3095",
-   "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
-   "date": "2025-11-03",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
+   "id": "S 272",
+   "title": "Protect Infant Formula from Contamination Act",
+   "status": "Held at the desk.",
+   "date": "2026-05-04",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/272",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 3249",
-   "title": "Strategic Subsea Cables Act of 2026",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 327.",
-   "date": "2026-02-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3249",
+   "id": "HR 2072",
+   "title": "To require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
+   "status": "Placed on the Union Calendar, Calendar No. 408.",
+   "date": "2026-02-02",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2072",
    "watch": false
   },
   {
@@ -1317,11 +1290,11 @@
   },
   {
    "jur": "US",
-   "id": "S 1262",
-   "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
-   "status": "Message on Senate action sent to the House.",
-   "date": "2026-12-14",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+   "id": "S 1579",
+   "title": "PARTNER with ASEAN, CERN, and PIF Act",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 95.",
+   "date": "2025-06-18",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1579",
    "watch": false
   },
   {
@@ -1335,20 +1308,56 @@
   },
   {
    "jur": "US",
-   "id": "HR 6431",
-   "title": "New Opportunities for Business Ownership and Self-Sufficiency Act",
-   "status": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-   "date": "2026-04-28",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6431",
+   "id": "HR 4626",
+   "title": "Home Appliance Protection and Affordability Act",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+   "date": "2026-02-25",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4626",
    "watch": false
   },
   {
    "jur": "US",
-   "id": "S 2904",
-   "title": "SHADOW Fleet Sanctions Act of 2026",
-   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 326.",
-   "date": "2026-02-10",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904",
+   "id": "S 3095",
+   "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+   "status": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
+   "date": "2025-11-03",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 5910",
+   "title": "To authorize leases of up to 99 years for land held in trust for federally recognized Indian Tribes.",
+   "status": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
+   "date": "2026-03-04",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5910",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "HR 1958",
+   "title": "Deporting Fraudsters Act of 2026",
+   "status": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+   "date": "2026-03-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1958",
+   "watch": false
+  },
+  {
+   "jur": "US",
+   "id": "S 1876",
+   "title": "Stratton Ridge Air Force Memorial Act",
+   "status": "Held at the desk.",
+   "date": "2026-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1876",
+   "watch": false
+  },
+  {
+   "jur": "TX",
+   "id": "SCR 5",
+   "title": "Designating the Thursday of Holy Week as Christianity Appreciation Day for a 10-year period ending in 2037.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "url": "https://openstates.org/tx/bills/90R/SCR5/",
    "watch": false
   },
   {
@@ -1358,15 +1367,6 @@
    "status": "Filed",
    "date": "2026-12-18",
    "url": "https://openstates.org/tx/bills/90R/SB601/",
-   "watch": false
-  },
-  {
-   "jur": "TX",
-   "id": "SCR 5",
-   "title": "Designating the Thursday of Holy Week as Christianity Appreciation Day.",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "url": "https://openstates.org/tx/bills/90R/SCR5/",
    "watch": false
   },
   {
