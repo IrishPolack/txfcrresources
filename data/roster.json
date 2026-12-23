@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:01:21.222966+00:00",
+ "updated": "2026-12-23T16:46:02.516373+00:00",
  "federal": [
   {
    "name": "John Cornyn",
@@ -643,6 +643,17 @@
    "url": "https://openstates.org/person/cesar-blanco-1t6P6FAKteIokjU90fp0hk/"
   },
   {
+   "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
+   "name": "David Cook",
+   "last": "Cook",
+   "chamber": "upper",
+   "district": 22,
+   "party": "Republican",
+   "email": "david.cook@senate.texas.gov",
+   "phone": "512-463-0122",
+   "url": "https://openstates.org/person/david-cook-1NcFF8KHbc3WePAjghYFba/"
+  },
+  {
    "id": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
    "name": "Donna Campbell",
    "last": "Campbell",
@@ -1073,14 +1084,14 @@
   },
   {
    "id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
-   "name": "Caroline Dunmoyer",
-   "last": "Dunmoyer",
+   "name": "Caroline Fairly",
+   "last": "Fairly",
    "chamber": "lower",
    "district": 87,
    "party": "Republican",
    "email": "caroline.fairly@house.texas.gov",
    "phone": "512-463-0470",
-   "url": "https://openstates.org/person/caroline-dunmoyer-2o4tA3aohdr1OeuxSVioMY/"
+   "url": "https://openstates.org/person/caroline-fairly-2o4tA3aohdr1OeuxSVioMY/"
   },
   {
    "id": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56",
@@ -1259,17 +1270,6 @@
    "url": "https://openstates.org/person/daniel-alders-7UDK36WVSLMv2YhaIQ4KLm/"
   },
   {
-   "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
-   "name": "David Cook",
-   "last": "Cook",
-   "chamber": "lower",
-   "district": 96,
-   "party": "Republican",
-   "email": "david.cook@house.texas.gov",
-   "phone": "512-463-0374",
-   "url": "https://openstates.org/person/david-cook-1NcFF8KHbc3WePAjghYFba/"
-  },
-  {
    "id": "ocd-person/15ce6502-645c-4031-994d-b228e1c69bb4",
    "name": "David Lowe",
    "last": "Lowe",
@@ -1444,17 +1444,6 @@
    "email": "gina.hinojosa@house.texas.gov",
    "phone": "512-463-0668",
    "url": "https://openstates.org/person/gina-hinojosa-xfLWJ5Zor5hbGpZ6gzLVx/"
-  },
-  {
-   "id": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee",
-   "name": "Giovanni Capriglione",
-   "last": "Capriglione",
-   "chamber": "lower",
-   "district": 98,
-   "party": "Republican",
-   "email": "giovanni.capriglione@house.texas.gov",
-   "phone": "512-463-0690",
-   "url": "https://openstates.org/person/giovanni-capriglione-1yVnj32RILyVrsmUCTc8PW/"
   },
   {
    "id": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616",
